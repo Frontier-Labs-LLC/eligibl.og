@@ -1,0 +1,267 @@
+/**
+ * Utah benefit screening catalog.
+ * Drafted 2026-12-13 from official agency pages. Screening draft only —
+ * an agency decision is required. Not an eligibility determination.
+ */
+
+const catalog = {
+  stateCode: 'UT',
+  stateName: 'Utah',
+  drafted: '2026-12-13',
+  agencies: [
+    {
+      id: 'ut-dhhs',
+      name: 'Utah Department of Health and Human Services',
+      scope: 'state',
+      city: null,
+      website: 'https://dhhs.utah.gov/',
+      phone: '1-866-608-9422',
+    },
+    {
+      id: 'ut-dws',
+      name: 'Utah Department of Workforce Services',
+      scope: 'state',
+      city: null,
+      website: 'https://jobs.utah.gov/',
+      phone: '1-866-435-7414',
+    },
+    {
+      id: 'slc-public-utilities',
+      name: 'Salt Lake City Public Utilities',
+      scope: 'city',
+      city: 'Salt Lake City',
+      website: 'https://www.slc.gov/utilities/',
+      phone: '801-483-6900',
+    },
+    {
+      id: 'slc-housing-stability',
+      name: 'Salt Lake City Housing Stability Division',
+      scope: 'city',
+      city: 'Salt Lake City',
+      website: 'https://www.slc.gov/housingstability/',
+      phone: '801-535-7712',
+    },
+    {
+      id: 'wvc-community-grants',
+      name: 'West Valley City Community Grants Division',
+      scope: 'city',
+      city: 'West Valley City',
+      website: 'https://www.wvc-ut.gov/government/department_list/community_development/community_grants_division/index.php',
+      phone: '801-963-3369',
+    },
+    {
+      id: 'provo-development-services',
+      name: 'Provo City Development Services',
+      scope: 'city',
+      city: 'Provo',
+      website: 'https://www.provo.org/departments/development/cdbg-home',
+      phone: '801-852-6400',
+    },
+    {
+      id: 'provo-housing-authority',
+      name: 'Provo City Housing Authority',
+      scope: 'city',
+      city: 'Provo',
+      website: 'https://provohousing.org/',
+      phone: '801-900-5676',
+    },
+  ],
+  programs: [
+    {
+      id: 'ut-medicaid',
+      name: 'Utah Medicaid',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'ut-dhhs',
+      summary:
+        'Utah Medicaid pays for medical care for people who meet a coverage category and the income rules for that category. Adult Expansion Medicaid can cover adults ages 19 through 64, with or without children, when income is within the limit the state describes as up to 138% of the federal poverty level. Children, pregnant people, seniors, and people with disabilities may be screened under other Medicaid categories. The Department of Workforce Services takes the application in myCase and decides eligibility. Screening draft only; the agency decides.',
+      whoMayQualify: [
+        'Utah residents who are U.S. citizens or qualified non-citizens',
+        'Adults ages 19 through 64, including adults without dependent children, for Adult Expansion Medicaid when household income is within the expansion limit',
+        'Children, pregnant people, seniors, and people with disabilities under other Medicaid categories with their own income rules',
+        'People who may be required to enroll in employer-sponsored insurance when it is available, with Medicaid paying the employee premium if the state requires that enrollment',
+      ],
+      applyUrl: 'https://jobs.utah.gov/mycase/',
+      phone: '1-866-435-7414',
+    },
+    {
+      id: 'ut-chip',
+      name: "Children's Health Insurance Program (CHIP)",
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'ut-dhhs',
+      summary:
+        "CHIP is Utah's health insurance plan for children in working families who do not have other health insurance and whose income may be above Medicaid but still within CHIP guidelines. CHIP says enrollment is open year-round. The Department of Workforce Services processes the application. One medical application is also considered for Medicaid. Screening draft only; the agency decides.",
+      whoMayQualify: [
+        'Children under age 19',
+        'Children who are U.S. citizens or legal residents',
+        'Children not currently covered by other health insurance',
+        'Households whose income is within the CHIP guidelines Utah publishes by family size',
+      ],
+      applyUrl: 'https://jobs.utah.gov/mycase/',
+      phone: '1-877-543-7669',
+    },
+    {
+      id: 'ut-snap',
+      name: 'Supplemental Nutrition Assistance Program (SNAP)',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'ut-dws',
+      summary:
+        'SNAP, also called Food Stamps, helps eligible Utah households buy food. Approved households get an EBT card (Horizon Card) for groceries at authorized stores. The Department of Workforce Services accepts applications in myCase, in person, or by mail. Households with little or no money may be screened for benefits within 7 days. Screening draft only; the agency decides.',
+      whoMayQualify: [
+        'Households whose income, expenses, and resources meet Utah SNAP rules',
+        'Households that include a U.S. citizen or other person who meets SNAP immigration rules',
+        'Households with little or no money, who may be screened for expedited benefits',
+      ],
+      applyUrl: 'https://jobs.utah.gov/mycase/',
+      phone: '1-866-435-7414',
+    },
+    {
+      id: 'ut-fep',
+      name: 'Family Employment Program (FEP)',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'ut-dws',
+      summary:
+        "The Family Employment Program is Utah's temporary cash assistance program for families and the state's TANF program. The Department of Workforce Services says it can provide up to 36 months of financial support in a lifetime. A two-parent household in which both adults can work may be screened for the Family Employment Program Two-Parent program. Participation includes an employment plan and cooperation with the Office of Recovery Services on child support, unless a safety exception applies. Screening draft only; the agency decides.",
+      whoMayQualify: [
+        'Families with minor children and household income low enough to meet the Family Employment Program income test',
+        'Parents who can take part in employment activities with a Department of Workforce Services employment counselor',
+        'Two-parent families in which both adults are able to work, for the two-parent program',
+      ],
+      applyUrl: 'https://jobs.utah.gov/mycase/',
+      phone: '1-866-435-7414',
+    },
+    {
+      id: 'ut-heat',
+      name: 'Home Energy Assistance Target (HEAT)',
+      scope: 'state',
+      city: null,
+      category: 'utilities',
+      agencyId: 'ut-dws',
+      summary:
+        "HEAT is Utah's LIHEAP program. It provides energy assistance for eligible households that pay home energy costs. The Department of Workforce Services says applications are accepted year-round, or until federal funds run out. Households with a member who is disabled, age 60 or older, or under age 6 are accepted from October 1; other households from November 1. A household facing shut-off can ask the local HEAT office about crisis assistance. Screening draft only; the agency decides.",
+      whoMayQualify: [
+        'Households with income at or below 150% of the federal poverty level',
+        'Households responsible for paying home energy costs',
+        'Households with at least one adult (age 18 or older, or emancipated)',
+        'Households with at least one U.S. citizen or qualified non-citizen',
+      ],
+      applyUrl: 'https://jobs.utah.gov/mycase/web/heat/app',
+      phone: '1-866-205-4357',
+    },
+    {
+      id: 'ut-child-care',
+      name: 'Employment Support Child Care',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'ut-dws',
+      summary:
+        'Employment Support Child Care is the Department of Workforce Services subsidy that can pay all or part of child care while a parent works or attends approved school or training. The parent chooses an approved provider. Apply in myCase or at a Workforce Services employment center. Screening draft only; the agency decides.',
+      whoMayQualify: [
+        'Parents, foster parents, approved relatives, or legal guardians of the child who needs care',
+        'Children under age 13, or under age 18 if the child has special needs',
+        'Children who are U.S. citizens, authorized non-citizens, refugees, or permanent residents',
+        'Households within the income limits Workforce Services publishes for child care',
+        'Adults working an average of at least 15 hours a week at minimum wage; in a two-parent household, one parent at least 15 hours and the other at least 30 hours, unless a published exception applies',
+        'Families who need care for employment or Workforce Services-approved training and who use an approved provider',
+      ],
+      applyUrl: 'https://jobs.utah.gov/mycase/',
+      phone: '1-866-435-7414',
+    },
+    {
+      id: 'slc-water-assist',
+      name: 'Project Water ASSIST',
+      scope: 'city',
+      city: 'Salt Lake City',
+      category: 'utilities',
+      agencyId: 'slc-public-utilities',
+      summary:
+        'Project Water ASSIST is Salt Lake City Public Utilities bill help for city utility customers. The Salt Lake City Chapter of the Salvation Army manages applications. The city says assistance is considered case by case as donated funds allow. There is no separate online application; the city says to call to apply. Screening draft only; the agency decides.',
+      whoMayQualify: [
+        'Salt Lake City Public Utilities customers',
+        'Households with income at or below 150% of the federal poverty level',
+        'Households with an active disconnection notice',
+      ],
+      applyUrl: 'https://www.slc.gov/utilities/pay-my-bill/water-bill-assistance/',
+      phone: '801-969-0526',
+    },
+    {
+      id: 'slc-minor-repairs',
+      name: 'Minor Repairs Program',
+      scope: 'city',
+      city: 'Salt Lake City',
+      category: 'housing',
+      agencyId: 'slc-housing-stability',
+      summary:
+        'Salt Lake City Housing Stability says the Minor Repairs program can pay for small repairs, up to $1,500, for eligible owner-occupied homes. The city says applications are currently closed and that the application page explains how to apply when the program reopens. Screening draft only; the agency decides.',
+      whoMayQualify: [
+        'Homeowners who occupy a home inside Salt Lake City limits',
+        'Households with income at or below 80% of Salt Lake metro area median income',
+        'Households with a resident who is at least 62 or who meets the federal definition of disability',
+      ],
+      applyUrl: 'https://www.slc.gov/housingstability/minor-repairs-application/',
+      phone: '801-535-7233',
+    },
+    {
+      id: 'wvc-emergency-repair',
+      name: 'Emergency Repair Program',
+      scope: 'city',
+      city: 'West Valley City',
+      category: 'housing',
+      agencyId: 'wvc-community-grants',
+      summary:
+        'The Emergency Repair Program is a West Valley City grant for emergency repairs that prevent further damage to a home. The Community Grants Division says it is accepting applications for the 2026-2027 funding cycle. The city tells applicants to contact the division for the application. Screening draft only; the agency decides.',
+      whoMayQualify: [
+        'Homeowners in West Valley City',
+        'Households the city describes as extremely low-income (its CDBG chart labels extremely low-income as 30% of area median income)',
+        'Owners who need emergency repairs to prevent further or more extensive damage to the home',
+      ],
+      applyUrl: 'https://www.wvc-ut.gov/government/department_list/community_development/community_grants_division/index.php',
+      phone: '801-963-3369',
+    },
+    {
+      id: 'provo-emergency-home-repair',
+      name: 'Emergency Home Repair Grant',
+      scope: 'city',
+      city: 'Provo',
+      category: 'housing',
+      agencyId: 'provo-development-services',
+      summary:
+        'Provo City publishes an Emergency Home Repair Grant for owner-occupied homes of people it describes as very low- or low-income. Development Services lists the grant with its community development programs. Provo City says it does not offer rental assistance or housing vouchers through this office. Screening draft only; the agency decides.',
+      whoMayQualify: [
+        'People who own and occupy a home in Provo',
+        'Households Provo describes as very low-income or low-income',
+      ],
+      applyUrl: 'https://www.provo.org/departments/development/cdbg-home',
+      phone: '801-852-6400',
+    },
+    {
+      id: 'provo-housing-assistance',
+      name: 'Public Housing and Housing Choice Vouchers',
+      scope: 'city',
+      city: 'Provo',
+      category: 'housing',
+      agencyId: 'provo-housing-authority',
+      summary:
+        'The Provo City Housing Authority uses one application for Public Housing and the Housing Choice Voucher program (formerly Section 8). The authority keeps separate waiting lists. Reaching the top of a list means the application is reviewed; it does not guarantee help. The authority gives priority to people who live or work in Provo. Screening draft only; the agency decides.',
+      whoMayQualify: [
+        'Low-income families, seniors, and people with disabilities',
+        'Housing Choice Voucher applicants with income under 50% of area median income, adjusted for household size',
+        'Public housing applicants within the income limit for the development (50% or 80% of area median income, depending on when it was built or acquired)',
+        'People living or working in Provo, who receive a residency priority',
+        'For a Housing Choice Voucher, a household that qualifies as a family, elderly, or disabled; the authority says single applicants who are not elderly or disabled do not advance on that waiting list',
+      ],
+      applyUrl: 'https://provohousing.org/apply/',
+      phone: '801-900-5676',
+    },
+  ],
+};
+
+export default catalog;

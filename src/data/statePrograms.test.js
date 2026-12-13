@@ -226,22 +226,34 @@ test('catalogs target the public agencies from the owner request', () => {
 });
 
 test('a fixture catalog adds a city program, and a state with no catalog keeps headlines', () => {
-  expect(Array.isArray(presentCatalogs)).toBe(true);
+  expect(presentCatalogs.map((catalog) => String(catalog.stateCode).toUpperCase()).sort())
+    .toEqual(Object.keys(STATE_FACTS).sort());
 
-  const loadedCodes = new Set(presentCatalogs.map((catalog) => String(catalog.stateCode).toUpperCase()));
-  const bare = Object.keys(STATE_FACTS).find((code) => code !== 'NC' && !loadedCodes.has(code));
-  expect(bare).toBeTruthy();
-  const barePrograms = getStatePrograms(bare);
+  const barePrograms = getStatePrograms('WY', { catalogs: [] });
   expect(barePrograms).toHaveLength(6);
-  expect(barePrograms.map((program) => program.id)).toEqual(buildStatePrograms(bare).map((program) => program.id));
-  expect(getStatePrograms('WY')).toHaveLength(6);
-  expect(getStatePrograms('WY').some((program) => program.id === 'wy-cheyenne-emergency-housing')).toBe(false);
+  expect(barePrograms.map((program) => program.id)).toEqual(buildStatePrograms('WY').map((program) => program.id));
+  expect(barePrograms.some((program) => program.id === 'wy-cheyenne-emergency-housing')).toBe(false);
 
   const withCity = getStatePrograms('WY', { catalogs: [wyCatalog] });
   expect(withCity).toHaveLength(7);
   expect(withCity.slice(0, 6).map((program) => program.id)).toEqual(buildStatePrograms('WY').map((program) => program.id));
   expect(withCity.filter((program) => program.id === 'wy-snap')).toHaveLength(1);
   expect(withCity.find((program) => program.id === 'wy-snap').fromCatalog).toBeUndefined();
+
+  const sameName = getStatePrograms('WY', {
+    catalogs: [{
+      ...wyCatalog,
+      programs: [{
+        ...wyCatalog.programs[0],
+        id: 'wy-power-again',
+        name: buildStatePrograms('WY').find((program) => program.category === 'cash').name,
+        scope: 'state',
+        city: null,
+        category: 'cash',
+      }],
+    }],
+  });
+  expect(sameName.map((program) => program.id)).toEqual(buildStatePrograms('WY').map((program) => program.id));
 
   const cityProgram = withCity[6];
   expect(cityProgram.id).toBe('wy-cheyenne-emergency-housing');
@@ -280,5 +292,5 @@ test('a fixture catalog adds a city program, and a state with no catalog keeps h
   expect(ncPrograms).toHaveLength(NC_PROGRAMS.length + 1);
   expect(ncPrograms[ncPrograms.length - 1].city).toBe('Charlotte');
   expect(ncPrograms[ncPrograms.length - 1].state).toBe('NC');
-  expect(getStatePrograms('NC')).toBe(NC_PROGRAMS);
+  expect(getStatePrograms('NC', { catalogs: [] })).toBe(NC_PROGRAMS);
 });

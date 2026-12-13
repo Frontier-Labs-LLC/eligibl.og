@@ -37,11 +37,111 @@
  * city programs, and the matcher does not treat them as an approval.
  */
 
-// import alCatalog from './state-catalogs/al';
+import akCatalog from './state-catalogs/ak';
+import alCatalog from './state-catalogs/al';
+import arCatalog from './state-catalogs/ar';
+import azCatalog from './state-catalogs/az';
+import caCatalog from './state-catalogs/ca';
+import coCatalog from './state-catalogs/co';
+import ctCatalog from './state-catalogs/ct';
+import dcCatalog from './state-catalogs/dc';
+import deCatalog from './state-catalogs/de';
+import flCatalog from './state-catalogs/fl';
+import gaCatalog from './state-catalogs/ga';
+import hiCatalog from './state-catalogs/hi';
+import iaCatalog from './state-catalogs/ia';
+import idCatalog from './state-catalogs/id';
+import ilCatalog from './state-catalogs/il';
+import inCatalog from './state-catalogs/in';
+import ksCatalog from './state-catalogs/ks';
+import kyCatalog from './state-catalogs/ky';
+import laCatalog from './state-catalogs/la';
+import maCatalog from './state-catalogs/ma';
+import mdCatalog from './state-catalogs/md';
+import meCatalog from './state-catalogs/me';
+import miCatalog from './state-catalogs/mi';
+import mnCatalog from './state-catalogs/mn';
+import moCatalog from './state-catalogs/mo';
+import msCatalog from './state-catalogs/ms';
+import mtCatalog from './state-catalogs/mt';
+import ncCatalog from './state-catalogs/nc';
+import ndCatalog from './state-catalogs/nd';
+import neCatalog from './state-catalogs/ne';
+import nhCatalog from './state-catalogs/nh';
+import njCatalog from './state-catalogs/nj';
+import nmCatalog from './state-catalogs/nm';
+import nvCatalog from './state-catalogs/nv';
+import nyCatalog from './state-catalogs/ny';
+import ohCatalog from './state-catalogs/oh';
+import okCatalog from './state-catalogs/ok';
+import orCatalog from './state-catalogs/or';
+import paCatalog from './state-catalogs/pa';
+import riCatalog from './state-catalogs/ri';
+import scCatalog from './state-catalogs/sc';
+import sdCatalog from './state-catalogs/sd';
+import tnCatalog from './state-catalogs/tn';
+import txCatalog from './state-catalogs/tx';
+import utCatalog from './state-catalogs/ut';
+import vaCatalog from './state-catalogs/va';
+import vtCatalog from './state-catalogs/vt';
+import waCatalog from './state-catalogs/wa';
+import wiCatalog from './state-catalogs/wi';
+import wvCatalog from './state-catalogs/wv';
+import wyCatalog from './state-catalogs/wy';
 
-/** Catalog objects present in this worktree. Empty until a state file is imported. */
+/** Catalog objects present in this worktree, one file per state and DC. */
 export const presentCatalogs = [
-  // alCatalog,
+  akCatalog,
+  alCatalog,
+  arCatalog,
+  azCatalog,
+  caCatalog,
+  coCatalog,
+  ctCatalog,
+  dcCatalog,
+  deCatalog,
+  flCatalog,
+  gaCatalog,
+  hiCatalog,
+  iaCatalog,
+  idCatalog,
+  ilCatalog,
+  inCatalog,
+  ksCatalog,
+  kyCatalog,
+  laCatalog,
+  maCatalog,
+  mdCatalog,
+  meCatalog,
+  miCatalog,
+  mnCatalog,
+  moCatalog,
+  msCatalog,
+  mtCatalog,
+  ncCatalog,
+  ndCatalog,
+  neCatalog,
+  nhCatalog,
+  njCatalog,
+  nmCatalog,
+  nvCatalog,
+  nyCatalog,
+  ohCatalog,
+  okCatalog,
+  orCatalog,
+  paCatalog,
+  riCatalog,
+  scCatalog,
+  sdCatalog,
+  tnCatalog,
+  txCatalog,
+  utCatalog,
+  vaCatalog,
+  vtCatalog,
+  waCatalog,
+  wiCatalog,
+  wvCatalog,
+  wyCatalog,
 ];
 
 /**
@@ -79,6 +179,53 @@ const SCREENING_RULES = {
 
 function stateCodeOf(catalog) {
   return String(catalog && catalog.stateCode ? catalog.stateCode : '').trim().toUpperCase();
+}
+
+function normalizeBenefitName(value) {
+  return String(value || '')
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/\bprogram\b/g, ' ')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function benefitAcronyms(value) {
+  const found = [];
+  for (const match of String(value || '').matchAll(/\(([^)]+)\)/g)) {
+    match[1].split(/[^A-Za-z0-9]+/).forEach((token) => {
+      if (/^[A-Za-z][A-Za-z0-9]{1,}$/.test(token)) found.push(token.toLowerCase());
+    });
+  }
+  return found;
+}
+
+/**
+ * A state-scoped catalog row repeats a headline when the names are the same
+ * benefit under a different id. City rows are kept even when the name is close,
+ * because the headline list has no city programs.
+ */
+function repeatsHeadline(program, headlines) {
+  if (!program || program.scope === 'city') return false;
+  const name = normalizeBenefitName(program.name);
+  const words = new Set(name.split(' ').filter(Boolean));
+  const programAcronyms = new Set(benefitAcronyms(program.name));
+  return (headlines || []).some((headline) => {
+    if (!headline) return false;
+    if (program.category && headline.category && program.category !== headline.category) return false;
+    const headlineName = normalizeBenefitName(headline.name);
+    if (!name || !headlineName) return false;
+    if (name === headlineName) return true;
+    const shorter = name.length <= headlineName.length ? name : headlineName;
+    const longer = name.length <= headlineName.length ? headlineName : name;
+    if (shorter.length >= 6 && longer.includes(shorter)) return true;
+    const headlineWords = new Set(headlineName.split(' ').filter(Boolean));
+    const headlineAcronyms = benefitAcronyms(headline.name);
+    if (headlineAcronyms.some((token) => words.has(token) || programAcronyms.has(token))) return true;
+    if ([...programAcronyms].some((token) => headlineWords.has(token))) return true;
+    return false;
+  });
 }
 
 function screeningCopy(program, agency, stateName) {
@@ -161,7 +308,7 @@ export function toScreeningProgram(catalog, program) {
 
 /**
  * Screening records for one state, in catalog order, after dropping rows
- * that repeat a headline id or omit an id or name.
+ * that repeat a headline id or name, or omit an id or name.
  */
 export function screeningProgramsFromCatalogs(stateCode, catalogs, headlines = []) {
   const code = String(stateCode || '').trim().toUpperCase();
@@ -173,7 +320,7 @@ export function screeningProgramsFromCatalogs(stateCode, catalogs, headlines = [
     if (!catalog || stateCodeOf(catalog) !== code || !Array.isArray(catalog.programs)) return;
     catalog.programs.forEach((program) => {
       if (!program || !program.id || !program.name) return;
-      if (taken.has(program.id)) return;
+      if (taken.has(program.id) || repeatsHeadline(program, headlines)) return;
       taken.add(program.id);
       extras.push(toScreeningProgram(catalog, program));
     });

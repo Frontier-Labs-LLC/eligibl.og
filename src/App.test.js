@@ -3,6 +3,7 @@ import userEvent from '@testing-library/user-event';
 import App from './App';
 import NC_PROGRAMS from './data/nc-programs';
 import NC_CAMP_PARKING from './data/nc-camp-parking';
+import { getStatePrograms } from './data/statePrograms';
 import { resetCityStore } from './cityConfig';
 import useOnboardingStore from './store/useOnboardingStore';
 
@@ -122,7 +123,8 @@ test('the form asks which state you live in before anything else', () => {
   expect(screen.getByRole('button', { name: /continue to step 2/i })).toBeDisabled();
 
   userEvent.selectOptions(picker, 'TX');
-  expect(screen.getByText(/Texas: we'll check 6 Texas programs plus/i)).toBeInTheDocument();
+  const texasCount = getStatePrograms('TX').length;
+  expect(screen.getByText(new RegExp(`Texas: we'll check ${texasCount} Texas programs plus`, 'i'))).toBeInTheDocument();
   expect(screen.getByRole('button', { name: /continue to step 2/i })).toBeEnabled();
 });
 
