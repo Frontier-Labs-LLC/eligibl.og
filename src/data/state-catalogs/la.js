@@ -1,0 +1,250 @@
+/**
+ * Louisiana benefit catalog. Screening draft dated 2026-12-13.
+ * Not an eligibility decision. Phones and URLs are the ones each agency publishes.
+ * City entries are included only when that city publishes the program.
+ */
+
+const catalog = {
+  stateCode: 'LA',
+  stateName: 'Louisiana',
+  drafted: '2026-12-13',
+  agencies: [
+    {
+      id: 'la-ldh-medicaid',
+      name: 'Louisiana Department of Health',
+      scope: 'state',
+      city: null,
+      website: 'https://ldh.la.gov/medicaid',
+      phone: '1-888-342-6207',
+    },
+    {
+      id: 'la-ldh-economic-stability',
+      name: 'Louisiana Department of Health, Office of Economic Stability',
+      scope: 'state',
+      city: null,
+      website: 'https://ldh.la.gov/page/family-support',
+      phone: '1-888-524-3578',
+    },
+    {
+      id: 'la-lhc',
+      name: 'Louisiana Housing Corporation',
+      scope: 'state',
+      city: null,
+      website: 'https://www.lhc.la.gov/',
+      phone: '225-763-8700',
+    },
+    {
+      id: 'la-ldoe',
+      name: 'Louisiana Department of Education',
+      scope: 'state',
+      city: null,
+      website: 'https://doe.louisiana.gov/families-and-students/early-childhood-families/child-care-assistance-program-(ccap)',
+      phone: '1-877-453-2721',
+    },
+    {
+      id: 'la-new-orleans-ocd',
+      name: 'City of New Orleans Office of Community Development',
+      scope: 'city',
+      city: 'New Orleans',
+      website: 'https://nola.gov/next/community-development/home/',
+      phone: '504-658-4200',
+    },
+    {
+      id: 'la-baton-rouge-social-services',
+      name: 'East Baton Rouge Parish Office of Social Services',
+      scope: 'city',
+      city: 'Baton Rouge',
+      website: 'https://www.brla.gov/501/Office-of-Social-Services/',
+      phone: '225-358-4561',
+    },
+    {
+      id: 'la-shreveport-community-development',
+      name: 'City of Shreveport Department of Community Development',
+      scope: 'city',
+      city: 'Shreveport',
+      website: 'https://shreveportla.gov/3276/Community-Development',
+      phone: '318-673-5900',
+    },
+  ],
+  programs: [
+    {
+      id: 'la-medicaid',
+      name: 'Louisiana Medicaid',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'la-ldh-medicaid',
+      summary:
+        'Louisiana Medicaid pays for covered medical care for people who qualify. Adults found eligible usually receive care through a Healthy Louisiana health plan. LDH screens adults ages 19 through 64 without Medicare at or below 138% of the federal poverty level, and it has separate categories for children, pregnant people, parents, seniors, and people with disabilities. Apply online at MyMedicaid.LA.gov, by phone, by mail, or at a Medicaid office. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Adults ages 19 through 64 who live in Louisiana, are not on Medicare, and have household income at or below 138% of the federal poverty level',
+        'Children, pregnant people, parents with very low income, seniors, and people with disabilities, under the separate categories LDH publishes',
+        'U.S. citizens and some non-citizens who meet Louisiana residency rules',
+      ],
+      applyUrl: 'https://mymedicaid.la.gov',
+      phone: '1-888-342-6207',
+    },
+    {
+      id: 'la-lachip',
+      name: 'LaCHIP (Louisiana Children\'s Health Insurance Program)',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'la-ldh-medicaid',
+      summary:
+        'LaCHIP is Louisiana\'s no-cost children\'s health insurance program for uninsured children under 19 whose household income is under the limit LDH publishes. The March 2026 Medicaid policy chart screens no-cost LaCHIP at or below 217% of the federal poverty guidelines, including the 5% disregard. LDH also publishes LaCHIP Affordable Plan for children above that limit, up to 255%. The same Medicaid application is used. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Children under age 19 who live in Louisiana',
+        'Children who do not currently have health insurance',
+        'Households with income under the LaCHIP limit LDH publishes',
+        'U.S. citizen children and some non-citizen children',
+      ],
+      applyUrl: 'https://mymedicaid.la.gov',
+      phone: '1-888-342-6207',
+    },
+    {
+      id: 'la-snap',
+      name: 'Supplemental Nutrition Assistance Program (SNAP)',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'la-ldh-economic-stability',
+      summary:
+        'SNAP, administered by the Louisiana Department of Health Office of Economic Stability, provides a monthly EBT benefit for groceries. Most households must meet both a gross-income screen at 130% of poverty and a net-income screen at 100% of poverty. Broad-based categorically eligible households are screened at 200% of poverty for gross income. Households with a member age 60 or older, or with certain disability payments, are screened on net income only. Apply in the CAFÉ portal LDH links from its SNAP page, by phone at 1-888-LAHELP-U, or with a paper application. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Louisiana households whose gross monthly income is at or below 130% of poverty, or 200% of poverty if the household is broad-based categorically eligible',
+        'Households that also meet the net-income test, generally 100% of poverty, after allowable deductions',
+        'Households with a person age 60 or older, or with certain disability payments, which are screened on net income only',
+        'Households within the resource limit LDH publishes, unless the household is exempt because a member receives SSI, FITAP, KCSP, or STEP',
+      ],
+      applyUrl: 'https://sspweb.ie.dcfs.la.gov/selfservice/',
+      phone: '1-888-524-3578',
+    },
+    {
+      id: 'la-fitap',
+      name: 'Family Independence Temporary Assistance Program (FITAP)',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'la-ldh-economic-stability',
+      summary:
+        'FITAP is Louisiana\'s Temporary Assistance for Needy Families cash program. It provides a monthly cash grant, paid by EBT, for children who live with a qualified relative and do not have enough parental support. Countable income cannot exceed the flat grant for the assistance-unit size, and work-eligible adults generally must take part in the Strategies to Empower People (STEP) program unless exempt. A parent in the assistance unit is subject to a 60-month lifetime limit, and the family is ineligible if a parent has already received benefits for 24 of the prior 60 months. Apply through the same CAFÉ portal as SNAP. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Families living in Louisiana with a child under 18, or age 18 and in secondary school or equivalent training full time, who lives with a qualified relative',
+        'U.S. citizens, non-citizen nationals, or qualified non-citizens',
+        'Households whose countable monthly income does not exceed the FITAP flat grant for the number of people in the assistance unit',
+        'Work-eligible adults who can participate in STEP, or who LDH finds exempt',
+      ],
+      applyUrl: 'https://sspweb.ie.dcfs.la.gov/selfservice/',
+      phone: '1-888-524-3578',
+    },
+    {
+      id: 'la-liheap',
+      name: 'Low-Income Home Energy Assistance Program (LIHEAP)',
+      scope: 'state',
+      city: null,
+      category: 'utilities',
+      agencyId: 'la-lhc',
+      summary:
+        'LIHEAP, run by the Louisiana Housing Corporation, may help with a heating or cooling bill, a crisis energy bill, or heating and cooling equipment repair or replacement. The household must be responsible for an active heating or cooling account, and a household may receive only one LIHEAP benefit each season. LHC\'s energy assistance page lists a 60% of estimated state median income screen for the 2027 season. Help depends on funding. Online applications for the 2027 heating season are closed; local parish agencies take applications, and the statewide page lists those agencies. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Households responsible for a home energy bill with an active heating or cooling utility account',
+        'Households with income at or below the 60% of estimated state median income screen LHC publishes for the season',
+        'Households that have not already received a LIHEAP benefit for that season',
+        'Applicants applying through the local parish agency while funds remain',
+      ],
+      applyUrl: 'https://www.lhc.la.gov/energy-assistance',
+      phone: '225-763-8700',
+    },
+    {
+      id: 'la-ccap',
+      name: 'Child Care Assistance Program (CCAP)',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'la-ldoe',
+      summary:
+        'CCAP helps eligible Louisiana families pay an approved child care provider so a parent or guardian can work, attend school, or take part in job training. Payments go to the provider. The Louisiana Department of Education screens age, household income, and work or school activity, and its CAFÉ portal says applications can be placed on a wait list until a seat or funds are available. Apply in the Department of Education CAFÉ portal or with the paper application. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Families responsible for child care costs for a child under 13, or under 18 with a disability, who lives with them',
+        'Parents or guardians who work at least 20 hours a week, attend school or training, combine work and school, are actively seeking work, are in a transitional living program, or are experiencing homelessness, as LDOE lists those activities',
+        'Households whose income is within the CCAP limits LDOE publishes',
+        'Children who are U.S. citizens or eligible non-citizens living in Louisiana',
+      ],
+      applyUrl: 'https://cafe-cp.doe.louisiana.gov/edselfservice/',
+      phone: '1-877-453-2721',
+    },
+    {
+      id: 'la-new-orleans-homebuyer',
+      name: 'Direct Homebuyer Assistance Program',
+      scope: 'city',
+      city: 'New Orleans',
+      category: 'housing',
+      agencyId: 'la-new-orleans-ocd',
+      summary:
+        'The City of New Orleans Office of Community Development publishes a Direct Homebuyer Soft Second Mortgage Assistance Program for first-time homebuyers in Orleans Parish. The city says Community Development Block Grant funds may provide up to $55,000 toward the gap between the purchase price and the first mortgage, or up to $5,000 toward closing costs, for buyers at or below 80% of area median income. The city\'s ended pandemic rental and utility programs are not open. Contact the office; the program page names Cedrica Sartin at 504-658-4244. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'First-time homebuyers, including buyers who have not owned a home in the past 3 years',
+        'Households with income at or below 80% of area median income',
+        'Buyers who complete a HUD-approved homebuyer education course and can qualify for a first mortgage through an approved lender',
+        'Buyers purchasing a home in Orleans Parish',
+      ],
+      applyUrl: 'https://nola.gov/next/community-development/programs/direct-homebuyer-assistance-program/',
+      phone: '504-658-4244',
+    },
+    {
+      id: 'la-baton-rouge-emergency-rent',
+      name: 'Federal Emergency Rent/Mortgage Assistance Program',
+      scope: 'city',
+      city: 'Baton Rouge',
+      category: 'housing',
+      agencyId: 'la-baton-rouge-social-services',
+      summary:
+        'The East Baton Rouge Parish Office of Social Services publishes a Federal Emergency Rent/Mortgage Assistance Program for people facing eviction or foreclosure after an unforeseen crisis. The city says help is limited to one payment in a 12-month period and depends on funds. Rental applications are not submitted online; call the office or ask for an appointment. The city\'s separate COVID Emergency Rental Assistance Program is no longer accepting applications. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'East Baton Rouge residents facing eviction or foreclosure because of an unforeseen crisis',
+        'Households that can provide proof of income, picture identification, Social Security cards for all household members, and proof of residency',
+        'Households that have not already received this payment in the past 12 months, while funds remain',
+      ],
+      applyUrl: 'https://www.brla.gov/509/Federal-Emergency-RentMortgage-Assistanc',
+      phone: '225-358-4561',
+    },
+    {
+      id: 'la-shreveport-emergency-repair',
+      name: 'Emergency Repair Program',
+      scope: 'city',
+      city: 'Shreveport',
+      category: 'housing',
+      agencyId: 'la-shreveport-community-development',
+      summary:
+        'The City of Shreveport Department of Community Development says it is accepting applications for a one-time Emergency Repair grant, up to $5,000, for owner-occupied single-family homes with an imminent threat to health, safety, or welfare. It is not a remodeling program, and mobile homes and life estates are excluded. Grants are first-come, first-served on a completed application. Call the Bureau of Housing and Business Development. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Owners who live in a single-family home inside the Shreveport city limits',
+        'Households with income that does not exceed 80% of the area median income the city publishes',
+        'Owners whose deed is in their name and who have a homestead exemption on the property',
+        'Homes with a condition the city treats as an imminent threat to health, safety, or welfare',
+      ],
+      applyUrl: 'https://www.shreveportla.gov/2243/27060/Emergency-Repair-Program',
+      phone: '318-673-7523',
+    },
+    {
+      id: 'la-shreveport-happi',
+      name: 'Home Buyers Assistance Program Participation Initiative (HAPPI)',
+      scope: 'city',
+      city: 'Shreveport',
+      category: 'housing',
+      agencyId: 'la-shreveport-community-development',
+      summary:
+        'HAPPI is the City of Shreveport program that helps first-time homebuyers with down payment, buydown, and closing costs through approved private lenders. The city describes it for buyers at or below 80% of HUD area median income who complete an approved homebuyer education class. Assistance is not a direct online cash payment from the city. The Community Development page says to call 318-673-5900 to learn more. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'First-time homebuyers who have not owned a home or held title to a property for three years',
+        'Households with income at or below 80% of the HUD area median income for Shreveport',
+        'Buyers who complete an approved homebuyer education class and can qualify with a HUD-approved participating lender',
+      ],
+      applyUrl: 'https://www.shreveportla.gov/715/Home-Ownership-Assistance',
+      phone: '318-673-5900',
+    },
+  ],
+};
+
+export default catalog;
