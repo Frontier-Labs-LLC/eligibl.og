@@ -4,7 +4,7 @@
  * This is a screening draft, not an eligibility decision.
  */
 
-export default {
+const catalog = {
   stateCode: 'OK',
   stateName: 'Oklahoma',
   drafted: '2026-12-13',
@@ -199,3 +199,5 @@ export default {
     },
   ],
 };
+
+export default catalog;

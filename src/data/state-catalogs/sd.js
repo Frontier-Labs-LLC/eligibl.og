@@ -4,7 +4,7 @@
  * Phones and URLs are taken from South Dakota Department of Social Services
  * pages and from city pages for Sioux Falls and Rapid City.
  */
-export default {
+const catalog = {
   stateCode: 'SD',
   stateName: 'South Dakota',
   drafted: '2026-12-13',
@@ -195,3 +195,5 @@ export default {
     },
   ],
 };
+
+export default catalog;

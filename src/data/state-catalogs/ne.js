@@ -6,7 +6,7 @@
  * Screening draft. The agency that runs each program decides eligibility.
  */
 
-export default {
+const catalog = {
   stateCode: 'NE',
   stateName: 'Nebraska',
   drafted: '2026-12-13',
@@ -177,3 +177,5 @@ export default {
     },
   ],
 };
+
+export default catalog;

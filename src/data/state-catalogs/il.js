@@ -3,7 +3,7 @@
  * Describes who may qualify. It is not an eligibility decision.
  */
 
-export default {
+const catalog = {
   stateCode: 'IL',
   stateName: 'Illinois',
   drafted: '2026-12-13',
@@ -252,3 +252,5 @@ export default {
     },
   ],
 };
+
+export default catalog;

@@ -4,7 +4,7 @@
  * District pages. The District government is both the state and the city,
  * so these programs are listed once at District scope. No ward programs.
  */
-export default {
+const catalog = {
   stateCode: 'DC',
   stateName: 'District of Columbia',
   drafted: '2026-12-13',
@@ -235,3 +235,5 @@ export default {
     },
   ],
 };
+
+export default catalog;

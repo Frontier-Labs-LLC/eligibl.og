@@ -3,7 +3,7 @@
  * Not an eligibility decision. Names, phones, and URLs are from
  * official state and city pages.
  */
-export default {
+const catalog = {
   stateCode: 'DE',
   stateName: 'Delaware',
   drafted: '2026-12-13',
@@ -174,3 +174,5 @@ export default {
     },
   ],
 };
+
+export default catalog;
