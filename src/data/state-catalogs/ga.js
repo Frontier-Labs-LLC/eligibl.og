@@ -1,0 +1,242 @@
+/**
+ * Georgia screening catalog.
+ *
+ * Drafted 2026-12-13 from official state and city pages.
+ * Screening draft only. The administering agency decides whether someone qualifies.
+ */
+
+const GA_CATALOG = {
+  stateCode: 'GA',
+  stateName: 'Georgia',
+  drafted: '2026-12-13',
+  agencies: [
+    {
+      id: 'ga-dch',
+      name: 'Georgia Department of Community Health',
+      scope: 'state',
+      city: null,
+      website: 'https://dch.georgia.gov/',
+      phone: '1-877-423-4746',
+    },
+    {
+      id: 'ga-dfcs',
+      name: 'Georgia Department of Human Services, Division of Family and Children Services',
+      scope: 'state',
+      city: null,
+      website: 'https://dfcs.georgia.gov/',
+      phone: '1-877-423-4746',
+    },
+    {
+      id: 'ga-decal',
+      name: 'Georgia Department of Early Care and Learning',
+      scope: 'state',
+      city: null,
+      website: 'https://caps.decal.ga.gov/',
+      phone: '1-833-442-2277',
+    },
+    {
+      id: 'ga-atlanta-dgcd',
+      name: 'City of Atlanta Department of Grants and Community Development',
+      scope: 'city',
+      city: 'Atlanta',
+      website: 'https://www.atlantaga.gov/government/departments/grants-and-community-development',
+      phone: '1-404-330-6390',
+    },
+    {
+      id: 'ga-augusta-hcd',
+      name: 'Augusta-Richmond County Housing and Community Development',
+      scope: 'city',
+      city: 'Augusta',
+      website: 'https://www.augustaga.gov/68/Housing-Community-Development',
+      phone: '1-706-821-1797',
+    },
+    {
+      id: 'ga-columbus-crd',
+      name: 'Columbus Community Reinvestment Department',
+      scope: 'city',
+      city: 'Columbus',
+      website: 'https://columbusga.gov/communityreinvestment',
+      phone: '1-706-225-4613',
+    },
+    {
+      id: 'ga-savannah-housing',
+      name: 'City of Savannah Housing Services Department',
+      scope: 'city',
+      city: 'Savannah',
+      website: 'https://www.savannahga.gov/484/Housing-Services',
+      phone: '1-912-651-6926',
+    },
+  ],
+  programs: [
+    {
+      id: 'ga-medicaid',
+      name: 'Georgia Medicaid',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'ga-dch',
+      summary:
+        'Georgia Medicaid is the medical assistance program administered by the Department of Community Health. Applications are taken through Georgia Gateway and the Division of Family and Children Services. Georgia has not adopted full Medicaid expansion. The same Medical Assistance application places children who are under the Medicaid income limits into Medicaid. Adults ages 19 through 64 who are not eligible for another Medicaid category may be screened for Georgia Pathways to Coverage when household income is up to 100 percent of the federal poverty level and they complete at least 80 hours a month of qualifying activities, such as employment, job training, education, vocational rehabilitation, or community service. This entry is a screen, not a decision.',
+      whoMayQualify: [
+        'Lives in Georgia',
+        'Is a U.S. citizen or a lawfully residing non-citizen in a status the program accepts',
+        'Is a child whose household income falls under the Medicaid limit for that child',
+        'Is age 19 through 64, is not eligible for another Medicaid category, is not incarcerated, has household income up to 100 percent of the federal poverty level, and completes at least 80 hours a month of qualifying activities under Georgia Pathways to Coverage',
+        'May be reviewed for another Medicaid category DFCS administers, such as pregnancy, a parent or caretaker relative, age 65 or older, or a disability. This screen does not restate those income limits.',
+      ],
+      applyUrl: 'https://gateway.ga.gov/',
+      phone: '1-877-423-4746',
+    },
+    {
+      id: 'ga-peachcare',
+      name: 'PeachCare for Kids',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'ga-dch',
+      summary:
+        'PeachCare for Kids is the Georgia CHIP program for uninsured children living in Georgia. The Department of Community Health describes primary, preventive, specialist, dental, and vision care. There is no separate PeachCare application. A Medical Assistance application on Georgia Gateway is used, and a child whose household is within the Medicaid limits is enrolled in Medicaid instead. The DCH PeachCare fact sheet describes coverage through the day before the 19th birthday for a child in a family with income at or below 247 percent of the federal poverty level who does not have other major medical insurance. Premiums or copayments may apply. This entry is a screen, not a decision.',
+      whoMayQualify: [
+        'Lives in Georgia',
+        'Is a U.S. citizen or a qualified immigrant',
+        'Is under 19 and is covered until the 19th birthday',
+        'Does not have other major medical insurance and is not placed in Medicaid',
+        'Family income is at or below the PeachCare limit DCH publishes. The program fact sheet describes that limit as 247 percent of the federal poverty level.',
+      ],
+      applyUrl: 'https://gateway.ga.gov/',
+      phone: '1-877-427-3224',
+    },
+    {
+      id: 'ga-snap',
+      name: 'Supplemental Nutrition Assistance Program (SNAP)',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'ga-dfcs',
+      summary:
+        'SNAP, formerly called Food Stamps, provides monthly benefits that help low-income households buy food. DFCS defines a household as one person, a family, or unrelated people who live together and buy and prepare meals together. Anyone may apply. DFCS Form 47 says a household may be eligible when members are U.S. citizens or have a qualifying immigration status, monthly income is within the limit for the household size, required work rules are met, and proof of the household situation is provided. Households already receiving SNAP must report when gross monthly income exceeds 130 percent of the federal poverty level. People age 60 and older may use Senior SNAP. Apply on Georgia Gateway or by phone, then complete the DFCS interview. This entry is a screen, not a decision.',
+      whoMayQualify: [
+        'Lives in Georgia and is applying for a household that buys and prepares food together',
+        'Is a U.S. citizen or has an immigration status SNAP accepts',
+        'Household monthly income is within the limit DFCS uses for that household size',
+        'Household members who must meet SNAP work rules can meet them. DFCS requires work registration for recipients ages 16 through 64 who are not exempt.',
+      ],
+      applyUrl: 'https://gateway.ga.gov/',
+      phone: '1-877-423-4746',
+    },
+    {
+      id: 'ga-tanf',
+      name: 'Temporary Assistance for Needy Families (TANF)',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'ga-dfcs',
+      summary:
+        'Temporary Assistance for Needy Families is the Georgia monthly cash assistance program for low-income families, and it includes employment services. DFCS describes it for a family with a child under 18, a child who is 18 and attending school full time, and a pregnant woman. Cooperation with the Division of Child Support Services is required unless good cause is established. Apply on Georgia Gateway or by calling the Customer Contact Center. This entry is a screen, not a decision.',
+      whoMayQualify: [
+        'Lives in Georgia',
+        'The family has a child under 18, a child who is 18 and attending school full time, or the applicant is pregnant',
+        'Household income is within the TANF standard DFCS applies',
+        'The adult will cooperate with child support enforcement unless good cause is established',
+      ],
+      applyUrl: 'https://gateway.ga.gov/',
+      phone: '1-877-423-4746',
+    },
+    {
+      id: 'ga-liheap',
+      name: 'Low Income Home Energy Assistance Program (LIHEAP)',
+      scope: 'state',
+      city: null,
+      category: 'utilities',
+      agencyId: 'ga-dfcs',
+      summary:
+        'LIHEAP helps low-income households with home energy bills, energy crises, and weatherization. DFCS funds the program, and local Community Action Agencies take the applications. DFCS says the applicant must be a U.S. citizen or a legally admitted immigrant, gross annual household income must be at or below 60 percent of the state median income, and the applicant must be responsible for the primary home heating bill. A household whose energy bill has a credit of $1,000 or more is not eligible. Heating help generally opens on the first workday of December for residents age 65 or older or medically homebound, and on the first workday of January for other residents. Cooling help generally opens on the first workday of April for those priority groups and on the first workday of May for other residents. Assistance is first come, first served. Call 1-877-423-4746 for the agency that serves the county. This entry is a screen, not a decision.',
+      whoMayQualify: [
+        'Lives in Georgia',
+        'Is a U.S. citizen or a legally admitted immigrant',
+        'Gross annual household income is at or below 60 percent of the state median income',
+        'Is responsible for paying the primary home heating bill',
+        'The energy bill does not have a credit of $1,000 or more',
+        'Applies with the Community Action Agency for the county while funding for that season is still open',
+      ],
+      applyUrl: 'https://dfcs.georgia.gov/how-apply-energy-assistance',
+      phone: '1-877-423-4746',
+    },
+    {
+      id: 'ga-caps',
+      name: 'Childcare and Parent Services (CAPS)',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'ga-decal',
+      summary:
+        'Childcare and Parent Services helps families pay for child care so a parent can work, go to school, or take part in training. The Department of Early Care and Learning administers CAPS, and families apply on Georgia Gateway. For a first approval, DECAL requires Georgia residency, a child in the age range below, a state-approved activity, income at or below the initial limit, and a priority group. DECAL sets the initial income limit at 50 percent of state median income and publishes the dollar chart. Most parents must average at least 24 hours a week in an approved activity. Priority groups listed in CAPS policy include very low income, TANF, child welfare or court-ordered supervision, a child with a disability, domestic violence, lack of stable housing, grandparents raising grandchildren, a minor parent, a student parent, Georgia Pre-K, and a natural disaster. This entry is a screen, not a decision.',
+      whoMayQualify: [
+        'The parent lives in Georgia',
+        'The child who needs care is 12 or younger, or 17 or younger if the child has a disability or developmental delay that affects learning, or a court-ordered plan requires child care',
+        'The parent is in a state-approved activity. Most parents must average at least 24 hours a week.',
+        'Gross income is at or below the initial CAPS limit on the current DECAL chart, which is 50 percent of state median income for new families',
+        'The family meets a priority group DECAL requires before the first approval',
+      ],
+      applyUrl: 'https://gateway.ga.gov/',
+      phone: '1-833-442-2277',
+    },
+    {
+      id: 'ga-augusta-rehab',
+      name: 'Owner Occupied Housing Rehabilitation Program',
+      scope: 'city',
+      city: 'Augusta',
+      category: 'housing',
+      agencyId: 'ga-augusta-hcd',
+      summary:
+        'Augusta-Richmond County Housing and Community Development publishes an owner-occupied housing rehabilitation program for primary residences in Richmond County. The department inspects the house and interviews the owner before deciding whether a repair is feasible and whether any assistance will be a conditional deferred-payment loan, a low-interest loan, or an emergency grant. The department describes deferred-payment loans for an owner at or below 50 percent of area median income, with no monthly payment and collection when the home is sold or transferred. It describes loans at 3 percent for moderate-income households that can repay, with repayment periods of up to 20 years. Emergency grants are limited to emergency work and depend on severity and the department cost limit. This entry is a screen, not a decision.',
+      whoMayQualify: [
+        'Lives in Richmond County, Georgia, and occupies the house as a primary residence',
+        'Owns the property and can provide a deed in the owner name',
+        'Household income is within the low- or moderate-income limit the department uses for that type of assistance',
+        'The repair cost is within the department project cost limit, and an inspection finds the house feasible to repair',
+      ],
+      applyUrl: 'https://www.augustaga.gov/1405/Rehabilitation-Programs',
+      phone: '1-706-821-1797',
+    },
+    {
+      id: 'ga-columbus-sweet-home',
+      name: 'Sweet Home Columbus',
+      scope: 'city',
+      city: 'Columbus',
+      category: 'housing',
+      agencyId: 'ga-columbus-crd',
+      summary:
+        'Sweet Home Columbus is the down-payment assistance program published by the Columbus Consolidated Government Community Reinvestment Department for buyers in the Muscogee County area. The department describes a zero-percent deferred loan of up to $49,999 that must go to the down payment and cannot be returned as cash to the buyer. The buyer or the seller pays closing costs. The home must remain the owner principal residence for up to 15 years, depending on the amount of assistance. The buyer completes an 8-hour HUD-approved housing counseling seminar, then a certified lender pre-approves a fixed-rate mortgage and starts the assistance file. Call the department at 1-706-225-4613. This entry is a screen, not a decision.',
+      whoMayQualify: [
+        'Is buying a home in the Muscogee County, Georgia area to use as a principal residence',
+        'Household income is at or below 80 percent of area median income. The department posts the dollar limits by household size.',
+        'Does not currently own a home. A home that is owned must be sold before applying and cannot be kept as a rental.',
+        'Completes an 8-hour HUD-approved housing counseling seminar within 12 months before purchase and is pre-approved by a certified lender for a fixed-rate mortgage',
+      ],
+      applyUrl: 'https://columbusga.gov/communityreinvestment/HOME-Program/Sweet-Home-Columbus',
+      phone: '1-706-225-4613',
+    },
+    {
+      id: 'ga-savannah-home-repair',
+      name: 'Home Repair Assistance Program',
+      scope: 'city',
+      city: 'Savannah',
+      category: 'housing',
+      agencyId: 'ga-savannah-housing',
+      summary:
+        'The City of Savannah Housing Services Department publishes a Home Repair Assistance application for a homeowner who owns and lives in a house in the city. The application says a loan officer reviews it and decides whether any help is available from the city or a partner. It describes a possible grant of up to $2,000 for eligible repairs when funds are available, and a possible loan of up to $15,000 every three years at 2 percent for 20 years, with no payments during the owner lifetime while the owner still lives in the home. Repairs are generally limited to one or two major problems, such as a roof, weatherproofing, or a structural, electrical, plumbing, or heating and cooling failure. Submit the city application or call 1-912-651-6926. This entry is a screen, not a decision.',
+      whoMayQualify: [
+        'Owns, or is buying, and occupies a house in the Savannah city limits',
+        'The house can be made generally safe and habitable by the repair',
+        'For assistance that has an income test, gross household income is at or below the limit set by that funding source',
+        'City and county tax accounts and existing mortgages are current',
+        'Funds are still available. A loan officer makes the determination.',
+      ],
+      applyUrl: 'https://www.savannahga.gov/DocumentCenter/View/36831/Home-Repair-Assistance-Application-rev-4126_1',
+      phone: '1-912-651-6926',
+    },
+  ],
+};
+
+export default GA_CATALOG;

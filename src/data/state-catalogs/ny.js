@@ -1,0 +1,276 @@
+/**
+ * New York screening catalog.
+ * Drafted 2026-12-13 from official state and city pages.
+ * A record here is a screening draft. It is not an eligibility decision.
+ */
+
+const catalog = {
+  stateCode: 'NY',
+  stateName: 'New York',
+  drafted: '2026-12-13',
+  agencies: [
+    {
+      id: 'nys-doh',
+      name: 'New York State Department of Health',
+      scope: 'state',
+      city: null,
+      website: 'https://www.health.ny.gov/',
+      phone: '1-800-541-2831',
+    },
+    {
+      id: 'nys-otda',
+      name: 'New York State Office of Temporary and Disability Assistance',
+      scope: 'state',
+      city: null,
+      website: 'https://otda.ny.gov/',
+      phone: '1-800-342-3009',
+    },
+    {
+      id: 'nys-ocfs',
+      name: 'New York State Office of Children and Family Services',
+      scope: 'state',
+      city: null,
+      website: 'https://ocfs.ny.gov/',
+      phone: '1-518-474-9454',
+    },
+    {
+      id: 'nyc-hra',
+      name: 'New York City Human Resources Administration',
+      scope: 'city',
+      city: 'New York City',
+      website: 'https://www.nyc.gov/site/hra/index.page',
+      phone: '1-718-557-1399',
+    },
+    {
+      id: 'nyc-acs',
+      name: "New York City Administration for Children's Services",
+      scope: 'city',
+      city: 'New York City',
+      website: 'https://www.nyc.gov/site/acs/index.page',
+      phone: '1-212-835-7610',
+    },
+    {
+      id: 'buffalo-dss',
+      name: 'Erie County Department of Social Services',
+      scope: 'city',
+      city: 'Buffalo',
+      website: 'https://www3.erie.gov/socialservices/',
+      phone: '1-716-858-8000',
+    },
+    {
+      id: 'rochester-dhs',
+      name: 'Monroe County Department of Human Services',
+      scope: 'city',
+      city: 'Rochester',
+      website: 'https://www.monroecounty.gov/hs/',
+      phone: '1-585-753-6998',
+    },
+    {
+      id: 'yonkers-dss',
+      name: 'Westchester County Department of Social Services',
+      scope: 'city',
+      city: 'Yonkers',
+      website: 'https://socialservices.westchestercountyny.gov/',
+      phone: '1-914-995-3333',
+    },
+    {
+      id: 'syracuse-dss',
+      name: 'Onondaga County Department of Social Services',
+      scope: 'city',
+      city: 'Syracuse',
+      website: 'https://onondaga.gov/dss/',
+      phone: '1-315-435-2700',
+    },
+  ],
+  programs: [
+    {
+      id: 'ny-medicaid',
+      name: 'New York Medicaid',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'nys-doh',
+      summary:
+        'New York Medicaid can pay for doctor visits, hospital care, prescriptions, and other health services. The Department of Health tells most applicants, including many New York City residents, to apply through NY State of Health. Some people still apply through a local department of social services. In New York City that office is the Human Resources Administration, on ACCESS HRA. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'Adults 19 to 64 who are not eligible for Medicare, children, pregnant people, and parents or caretaker relatives may be screened through NY State of Health.',
+        'New York expanded Medicaid, so many adults with lower incomes may be screened. Income rules differ for children, pregnant people, seniors, and people with disabilities.',
+        'The Department of Health says some people who are blind or disabled and need personal care, and some people who need long-term care, still use a local department of social services. The state decides which door applies.',
+      ],
+      applyUrl: 'https://nystateofhealth.ny.gov/',
+      phone: '1-855-355-5777',
+    },
+    {
+      id: 'ny-child-health-plus',
+      name: 'Child Health Plus',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'nys-doh',
+      summary:
+        "Child Health Plus is New York's Children's Health Insurance Program. It can cover children who do not qualify for Medicaid and do not have other health insurance. Families apply through NY State of Health. A monthly premium, if any, depends on household income. There is no separate New York City application. This is a screening draft, not an eligibility decision.",
+      whoMayQualify: [
+        'Children 18 and under who live in New York may be screened.',
+        'The Department of Health says a child must not be eligible for Medicaid and must not already have health insurance.',
+        'NY State of Health decides. The Child Health Plus line is 1-800-698-4543.',
+      ],
+      applyUrl: 'https://nystateofhealth.ny.gov/',
+      phone: '1-855-355-5777',
+    },
+    {
+      id: 'ny-snap',
+      name: 'Supplemental Nutrition Assistance Program (SNAP)',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'nys-otda',
+      summary:
+        'SNAP helps households buy food with an EBT card. The Office of Temporary and Disability Assistance oversees it, and local social services districts administer it. Outside New York City, apply online at myBenefits. OTDA says myBenefits no longer processes SNAP applications for New York City residents. Those residents use ACCESS HRA. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'Households living outside New York City may be screened on income, household size, and expenses such as rent and child care.',
+        'Households with a person age 60 or older, or with a disability, may be screened under different income rules.',
+        'The local department of social services decides after an interview. Some households with very little income may be reviewed for expedited benefits.',
+      ],
+      applyUrl: 'https://mybenefits.ny.gov/',
+      phone: '1-800-342-3009',
+    },
+    {
+      id: 'ny-family-assistance',
+      name: 'Family Assistance',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'nys-otda',
+      summary:
+        'Family Assistance is the New York TANF cash program for families with a minor child living with a parent or caretaker relative. It is one part of Temporary Assistance. Safety Net Assistance is the separate cash program for people who do not qualify for Family Assistance. Outside New York City, apply at myBenefits or a local department of social services. New York City residents apply for Cash Assistance, which includes Family Assistance, on ACCESS HRA. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A family with a minor child living with a parent or caretaker relative may be screened for Family Assistance.',
+        'OTDA says eligible adults have a 60-month lifetime limit, and adults who can work must meet work requirements.',
+        'Income and resource rules are strict. The local department of social services decides.',
+      ],
+      applyUrl: 'https://mybenefits.ny.gov/',
+      phone: '1-800-342-3009',
+    },
+    {
+      id: 'ny-heap',
+      name: 'Home Energy Assistance Program (HEAP)',
+      scope: 'state',
+      city: null,
+      category: 'utilities',
+      agencyId: 'nys-otda',
+      summary:
+        'HEAP is the New York Low Income Home Energy Assistance Program. It can help with heating costs and, in some seasons, cooling or an emergency heat shutoff. Regular HEAP is seasonal and closes when funds run out. Outside New York City, apply at myBenefits while the season is open. OTDA tells New York City residents to apply online through ACCESS HRA. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'Households outside New York City that pay for heat, or whose heat is included in the rent, may be screened.',
+        'OTDA says a household may be reviewed when income is within the guidelines for that program year, or when the household receives SNAP, federally funded Temporary Assistance, or certain SSI.',
+        'A household member generally must be a U.S. citizen or a qualified non-citizen. The local HEAP district decides.',
+      ],
+      applyUrl: 'https://mybenefits.ny.gov/',
+      phone: '1-800-342-3009',
+    },
+    {
+      id: 'ny-ccap',
+      name: 'Child Care Assistance Program',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'nys-ocfs',
+      summary:
+        'The Child Care Assistance Program helps families pay for child care. The Office of Children and Family Services oversees it, and local social services districts run it. Outside New York City, families can apply on the state Child Care Assistance Application. OCFS says New York City residents must apply through MyCity, and Schenectady County residents must use that county site. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'Families who need child care because of work, education or training, or a job search may be screened.',
+        'Income limits are set with the local district. Families receiving Temporary Assistance may be reviewed as well.',
+        'The local district decides. A district can place an eligible family on a waitlist when funding is short.',
+      ],
+      applyUrl: 'https://hs.ocfs.ny.gov/childcareassistance/',
+      phone: '1-518-474-9454',
+    },
+    {
+      id: 'ny-nyc-snap',
+      name: 'Supplemental Nutrition Assistance Program (SNAP)',
+      scope: 'city',
+      city: 'New York City',
+      category: 'food',
+      agencyId: 'nyc-hra',
+      summary:
+        'The New York City Human Resources Administration administers SNAP for city residents. Apply online on ACCESS HRA, by mail, or at an HRA SNAP Center. OTDA says myBenefits no longer takes New York City SNAP applications. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'People living in New York City may be screened on household income and household size.',
+        'HRA says a person can apply for eligible household members even when some members are not eligible because of immigration status.',
+        'HRA decides after an interview. A decision can take up to 30 days.',
+      ],
+      applyUrl: 'https://a069-access.nyc.gov/accesshra/',
+      phone: '1-718-557-1399',
+    },
+    {
+      id: 'ny-nyc-cash-assistance',
+      name: 'Cash Assistance',
+      scope: 'city',
+      city: 'New York City',
+      category: 'cash',
+      agencyId: 'nyc-hra',
+      summary:
+        'Cash Assistance is the New York City application for Temporary Assistance. It includes Family Assistance, the state TANF program, and Safety Net Assistance for people who do not qualify for Family Assistance. The Human Resources Administration administers it. Apply on ACCESS HRA. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'New York City families with a minor child living with a parent or caretaker relative may be screened for Family Assistance.',
+        'Adults and families who do not qualify for Family Assistance may be screened for Safety Net Assistance on the same application.',
+        'Income is very limited, and adults who can work may have work requirements. HRA decides.',
+      ],
+      applyUrl: 'https://a069-access.nyc.gov/accesshra/',
+      phone: '1-718-557-1399',
+    },
+    {
+      id: 'ny-nyc-heap',
+      name: 'Home Energy Assistance Program (HEAP)',
+      scope: 'city',
+      city: 'New York City',
+      category: 'utilities',
+      agencyId: 'nyc-hra',
+      summary:
+        'The New York City Human Resources Administration administers HEAP for city residents. HRA says the regular benefit can be requested on ACCESS HRA while the season is open. Emergency heat help goes through a HEAP office, not the state website. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'New York City households may be screened when income is within the current HEAP guidelines, or when they receive SNAP, Temporary Assistance, or certain SSI.',
+        'HRA says a household member must be a U.S. citizen or a qualified non-citizen.',
+        'HRA decides. Regular HEAP is one benefit per program year and closes when funds run out.',
+      ],
+      applyUrl: 'https://a069-access.nyc.gov/accesshra/',
+      phone: '1-718-557-1399',
+    },
+    {
+      id: 'ny-nyc-medicaid',
+      name: 'Medicaid',
+      scope: 'city',
+      city: 'New York City',
+      category: 'healthcare',
+      agencyId: 'nyc-hra',
+      summary:
+        'The New York City Human Resources Administration accepts some Medicaid applications on ACCESS HRA. The Department of Health tells many other city residents, including most children, pregnant people, parents, and adults 19 to 64, to apply through NY State of Health instead. This record is only the HRA door. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'New York City residents whom the Department of Health sends to a local department of social services may apply with HRA. That can include some people who are blind or disabled and need personal care.',
+        'People in the groups NY State of Health handles should use the state Medicaid application, not this door.',
+        'HRA or NY State of Health decides which office takes the application.',
+      ],
+      applyUrl: 'https://a069-access.nyc.gov/accesshra/',
+      phone: '1-718-557-1399',
+    },
+    {
+      id: 'ny-nyc-child-care',
+      name: 'Child Care Vouchers',
+      scope: 'city',
+      city: 'New York City',
+      category: 'childcare',
+      agencyId: 'nyc-acs',
+      summary:
+        "The Administration for Children's Services administers New York City child care vouchers, the city door for the Child Care Assistance Program. ACS says to apply on MyCity. Families receiving Cash Assistance are told to apply through an HRA Benefits Access Center instead. ACS also says that, because funding is short, families not on Cash Assistance who meet the rules may be placed on a voucher waitlist. This is a screening draft, not an eligibility decision.",
+      whoMayQualify: [
+        'New York City families with income below 85 percent of state median income and a reason for care may be screened. ACS lists work of at least 10 hours a week, school or training, job search, temporary housing, domestic violence services, or substance abuse treatment.',
+        'Families on Cash Assistance should use an HRA Benefits Access Center rather than applying only on MyCity.',
+        'ACS decides. Meeting the income and care rules does not mean a voucher is open.',
+      ],
+      applyUrl: 'https://mycity.nyc.gov/',
+      phone: '1-212-835-7610',
+    },
+  ],
+};
+
+export default catalog;

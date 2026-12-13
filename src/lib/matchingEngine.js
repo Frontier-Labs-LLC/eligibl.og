@@ -341,6 +341,7 @@ export function evaluateProgram(profile, program) {
   } else if (incomeResult.result === 'pass') {
     reasons.push(incomeResult.reason);
   }
+  // 'unspecified' adds neither a pass nor a gap. Catalog programs use it.
 
   // ── 11. CURRENTLY RECEIVING THIS PROGRAM ────────────────────────────────
   const benefitKey = program.benefitKey || mapBenefitKey(program.id);
@@ -381,6 +382,13 @@ function checkIncome(profile, program) {
 
   if (rules.incomeLimitType === 'none') {
     return { result: 'pass', reason: 'No income limit for this program' };
+  }
+
+  // A state catalog names the agency and who may qualify. It does not carry
+  // a numeric income test. Leave income out of the screen instead of inventing
+  // a limit or claiming there is none.
+  if (rules.incomeLimitType === 'unspecified') {
+    return { result: 'unspecified' };
   }
 
   // Income not provided

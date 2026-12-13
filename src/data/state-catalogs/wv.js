@@ -1,0 +1,241 @@
+/**
+ * West Virginia benefits screening draft, dated 2026-12-13.
+ * Names, phones, and URLs come from official state and city pages.
+ * This is not an eligibility decision.
+ */
+
+const catalog = {
+  stateCode: 'WV',
+  stateName: 'West Virginia',
+  drafted: '2026-12-13',
+  agencies: [
+    {
+      id: 'wv-bms',
+      name: 'West Virginia Bureau for Medical Services',
+      scope: 'state',
+      city: null,
+      website: 'https://bms.wv.gov/',
+      phone: '1-877-716-1212',
+    },
+    {
+      id: 'wv-chip',
+      name: "West Virginia Children's Health Insurance Program",
+      scope: 'state',
+      city: null,
+      website: 'https://chip.wv.gov/',
+      phone: '1-877-982-2447',
+    },
+    {
+      id: 'wv-bfa',
+      name: 'West Virginia Bureau for Family Assistance',
+      scope: 'state',
+      city: null,
+      website: 'https://bfa.wv.gov/',
+      phone: '1-877-716-1212',
+    },
+    {
+      id: 'charleston-moecd',
+      name: "Mayor's Office of Economic and Community Development",
+      scope: 'city',
+      city: 'Charleston',
+      website: 'https://www.charlestonwv.gov/government/city-departments/moecd',
+      phone: '(304) 348-8035',
+    },
+    {
+      id: 'huntington-development',
+      name: 'City of Huntington Development Department',
+      scope: 'city',
+      city: 'Huntington',
+      website: 'https://www.cityofhuntington.com/city-government/city-departments/planning-development/',
+      phone: '(304) 696-5540',
+    },
+  ],
+  programs: [
+    {
+      id: 'wv-medicaid',
+      name: 'West Virginia Medicaid',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'wv-bms',
+      summary:
+        'West Virginia Medicaid is health coverage for people with low income, including children, pregnant people, adults, and people who are older or who have a disability. The Bureau for Medical Services says WV PATH is the recommended way to apply for most types of coverage. People who receive Supplemental Security Income should already get a medical card. The Department of Human Services decides eligibility.',
+      whoMayQualify: [
+        'Lives in West Virginia',
+        'Is a U.S. citizen or a qualified immigrant',
+        'May be a child under 19, an adult age 19 to 65, pregnant, in a family with dependent children, over age 65, or blind or disabled',
+        'Household size, income, and other factors meet the Medicaid category the Department of Human Services uses',
+        'People who receive Supplemental Security Income are generally covered',
+      ],
+      applyUrl: 'https://www.wvpath.wv.gov/application',
+      phone: '1-877-716-1212',
+    },
+    {
+      id: 'wv-chip',
+      name: "West Virginia Children's Health Insurance Program (WVCHIP)",
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'wv-chip',
+      summary:
+        'WVCHIP covers children and some pregnant people who are not eligible for Medicaid and do not have other group coverage. Plans are grouped as Gold, Blue, and Premium, and the Premium plan can require a monthly premium. Apply through WV PATH or with help from the WVCHIP helpline. WVCHIP decides enrollment.',
+      whoMayQualify: [
+        'Lives in West Virginia',
+        'Is a child under 19, or a pregnant person age 19 or older',
+        'Is a U.S. citizen, or an immigrant who entered as a lawful permanent resident, as WVCHIP describes that rule',
+        'Is not eligible for West Virginia Medicaid',
+        'Does not have other group health coverage, unless a WVCHIP exception applies',
+        'Household income and family size fall within the Gold, Blue, or Premium guidelines WVCHIP publishes',
+      ],
+      applyUrl: 'https://www.wvpath.wv.gov/application',
+      phone: '1-877-982-2447',
+    },
+    {
+      id: 'wv-snap',
+      name: 'Supplemental Nutrition Assistance Program (SNAP)',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'wv-bfa',
+      summary:
+        'SNAP, run by the Bureau for Family Assistance, puts monthly benefits on an EBT card for food and for seeds or plants that grow food. Most households must pass a gross income test and then a net income test after deductions. Apply at WV PATH. The Department of Human Services decides eligibility.',
+      whoMayQualify: [
+        'Household size, income, assets, and certain expenses meet the federal tests the state applies',
+        'Most households must pass a gross income test and a net income test. Deductions can include 20 percent of earned income, child care, excess shelter and utility costs, and court-ordered child support paid',
+        'A household with a person age 60 or older, or with a disability, skips the gross income test and can deduct medical expenses over $35 a month',
+        'The published asset limit is $3,000, or $4,750 if someone is at least 60 or disabled. The state says most households are not subject to the asset limit',
+      ],
+      applyUrl: 'https://www.wvpath.wv.gov/application',
+      phone: '1-877-716-1212',
+    },
+    {
+      id: 'wv-works',
+      name: 'WV WORKS',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'wv-bfa',
+      summary:
+        'WV WORKS is West Virginia\'s Temporary Assistance for Needy Families program. It provides monthly cash assistance to eligible families, and adults take part in orientation and a personal responsibility contract. A WV WORKS payment does not by itself guarantee SNAP or Medicaid. Apply at WV PATH or a local Department of Human Services office. The office decides eligibility.',
+      whoMayQualify: [
+        'The family gross income is below the amount the Department of Human Services sets for that family size',
+        'After that test, the state applies deductions that can include a share of earned income, child care, and a portion of redirected child support',
+        'Each adult or emancipated minor negotiates a personal responsibility contract, and applicants attend a WV WORKS orientation',
+        'Receipt of benefits has a 60-month lifetime limit',
+      ],
+      applyUrl: 'https://www.wvpath.wv.gov/application',
+      phone: '1-877-716-1212',
+    },
+    {
+      id: 'wv-lieap',
+      name: 'Low Income Energy Assistance Program (LIEAP)',
+      scope: 'state',
+      city: null,
+      category: 'utilities',
+      agencyId: 'wv-bfa',
+      summary:
+        'LIEAP is West Virginia\'s LIHEAP heating help. It pays eligible households for home heating, either in cash or directly to the utility, and it has a crisis component for households facing the loss of heat. The regular program is open for a short time each winter, and an emergency opening is announced separately. Apply at WV PATH while the program is open, or through a local Department of Human Services office or an outreach site. The office decides eligibility.',
+      whoMayQualify: [
+        'The household needs help with home heating costs, or is facing the loss of a heating source and has no resources for the crisis component',
+        'Countable income is at or below the household-size limits the Department of Human Services publishes for the open program year',
+        'Eligibility also depends on the type of heating payment and total heating costs',
+        'Applications are taken only while that program component is open',
+      ],
+      applyUrl: 'https://www.wvpath.wv.gov/application',
+      phone: '1-877-716-1212',
+    },
+    {
+      id: 'wv-child-care',
+      name: 'Child Care Assistance',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'wv-bfa',
+      summary:
+        'West Virginia\'s Child Care Program helps pay for certified family child care or licensed center care while a parent works, attends school, or takes part in another qualifying activity. A parent can start an intake in WV PATH, and the state requires a visit to the local Child Care Resource and Referral agency before assistance begins. The agency decides eligibility.',
+      whoMayQualify: [
+        'The family lives in West Virginia',
+        'Monthly gross income is within the guidelines for that family size',
+        'The parent is working, in school, or in WV WORKS at the level the state treats as a qualifying activity',
+        'The child lives with the family, is a U.S. citizen or qualified alien, and is under 13, or is age 13 through 18 and is under court supervision or meets the program\'s definition of special needs',
+        'The parent, not someone else, must finish the application in person at the local Child Care Resource and Referral agency',
+      ],
+      applyUrl: 'https://bfa.wv.gov/child-care-resource-and-referral',
+      phone: null,
+    },
+    {
+      id: 'charleston-home-blend',
+      name: 'HOME Blend Program',
+      scope: 'city',
+      city: 'Charleston',
+      category: 'housing',
+      agencyId: 'charleston-moecd',
+      summary:
+        'The City of Charleston\'s HOME Blend program offers very-low to moderate-income buyers a forgivable loan that reduces the amount financed. A lender participating with the City of Charleston/Kanawha County Consortium provides the mortgage. The city does not post a separate online application; the Mayor\'s Office of Economic and Community Development takes inquiries. The office decides eligibility.',
+      whoMayQualify: [
+        'Household income is in the very-low to moderate range the city uses for this program',
+        'The buyer uses a lender that participates with the City of Charleston/Kanawha County Consortium',
+        'The subsidy is a forgivable loan that lowers the payable loan amount',
+      ],
+      applyUrl: 'https://www.charlestonwv.gov/government/city-departments/moecd',
+      phone: '(304) 348-8035',
+    },
+    {
+      id: 'charleston-corp',
+      name: 'Charleston Owner-Occupied Rehab Program (CORP)',
+      scope: 'city',
+      city: 'Charleston',
+      category: 'housing',
+      agencyId: 'charleston-moecd',
+      summary:
+        'CORP is a city loan for income-qualified owner-occupants to repair a home so it meets Charleston City Code and HUD\'s Section 8 Existing House Code. The Mayor\'s Office says the loan currently provides up to $20,000. Contact that office to ask about applying. The office decides eligibility.',
+      whoMayQualify: [
+        'The applicant is an owner-occupant',
+        'Household income meets the limit the Mayor\'s Office of Economic and Community Development uses',
+        'The work is repair that brings the home up to Charleston City Code and HUD\'s Section 8 Existing House Code',
+      ],
+      applyUrl: 'https://www.charlestonwv.gov/government/city-departments/moecd',
+      phone: '(304) 348-8035',
+    },
+    {
+      id: 'huntington-project-shine',
+      name: 'Project Shine',
+      scope: 'city',
+      city: 'Huntington',
+      category: 'housing',
+      agencyId: 'huntington-development',
+      summary:
+        'Project Shine is the City of Huntington Development Department\'s no-cost program for certain exterior repairs, such as roofing, gutters, soffits, and fascia, for homeowners who qualify. The city posts a 2027 application and says accepting an application does not guarantee work. The city decides who is served.',
+      whoMayQualify: [
+        'The applicant owns and currently lives in the home. Land contracts are not recognized',
+        'The home is inside Huntington city limits',
+        'Municipal and refuse fees are current',
+        'Gross household income is within the 2025-26 HUD limits printed on the 2027 application: $46,700 for 1 person, $53,350 for 2, $60,000 for 3, $66,650 for 4, $72,000 for 5, $77,350 for 6, $82,650 for 7, and $88,000 for 8',
+      ],
+      applyUrl: 'https://www.cityofhuntington.com/assets/pdf/Project_Shine_2027.pdf',
+      phone: '(304) 696-5540 ext. 2110',
+    },
+    {
+      id: 'huntington-homebuyer',
+      name: 'Cabell-Huntington-Wayne Homebuyer Assistance Program',
+      scope: 'city',
+      city: 'Huntington',
+      category: 'housing',
+      agencyId: 'huntington-development',
+      summary:
+        'The City of Huntington administers HOME funds for the Cabell-Huntington-Wayne Housing Consortium. The program offers a no-interest loan for down payment and closing costs on an owner-occupied single-family home in Huntington, Cabell County, or Wayne County. The application the Development Department currently links tells the buyer to mail or email it and then call the HOME Program Manager. The dollar income table on that posted form is dated June 1, 2023, so the office has to confirm the current HUD limits. The consortium decides eligibility.',
+      whoMayQualify: [
+        'First-time homebuyer who has not owned a home in the last three years, or a displaced homemaker as HUD defines it',
+        'Gross annual household income does not exceed 80 percent of area median income as HUD determines it',
+        'Employed for at least one year with stable income, and prequalified by a mortgage lender',
+        'Has completed counseling with a certified HUD housing counselor',
+        'Will buy an owner-occupied single-family home in Huntington, Cabell County, or Wayne County and contribute at least $500',
+        'Will live in the home as the principal residence for the life of the loan',
+      ],
+      applyUrl: 'https://www.cityofhuntington.com/assets/pdf/2024_DPA_Application.pdf',
+      phone: '(304) 696-5540 ext. 2103',
+    },
+  ],
+};
+
+export default catalog;

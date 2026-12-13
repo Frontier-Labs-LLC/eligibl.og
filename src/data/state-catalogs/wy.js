@@ -1,0 +1,155 @@
+/**
+ * Wyoming benefits screening catalog.
+ * Drafted 2026-12-13 from Wyoming Department of Health and Department of
+ * Family Services pages. A screen for who may qualify — not an eligibility
+ * decision. Cheyenne and Casper do not publish a city-run benefit here;
+ * their departments are listed so local offices are on record.
+ */
+
+const WY_CATALOG = {
+  stateCode: 'WY',
+  stateName: 'Wyoming',
+  drafted: '2026-12-13',
+  agencies: [
+    {
+      id: 'wy-department-of-health',
+      name: 'Wyoming Department of Health',
+      scope: 'state',
+      city: null,
+      website: 'https://health.wyo.gov',
+      phone: '1-855-294-2127',
+    },
+    {
+      id: 'wy-department-of-family-services',
+      name: 'Wyoming Department of Family Services',
+      scope: 'state',
+      city: null,
+      website: 'https://dfs.wyo.gov',
+      phone: '307-777-7564',
+    },
+    {
+      id: 'cheyenne-housing-community-development',
+      name: 'City of Cheyenne Housing & Community Development Division',
+      scope: 'city',
+      city: 'Cheyenne',
+      website: 'https://www.cheyennecity.org/Your-Government/Departments/City-Treasurer/Housing-Community-Development-Division',
+      phone: '(307) 637-6255',
+    },
+    {
+      id: 'casper-utilities',
+      name: 'City of Casper Utilities',
+      scope: 'city',
+      city: 'Casper',
+      website: 'https://www.casperwy.gov/services/utilities/',
+      phone: '307-235-8400',
+    },
+  ],
+  programs: [
+    {
+      id: 'wy-medicaid',
+      name: 'Wyoming Medicaid',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'wy-department-of-health',
+      summary: 'Wyoming Medicaid is the state health coverage program run by the Department of Health. The programs page lists children, pregnant people, parents and caretaker relatives, people who receive Supplemental Security Income, and several aged, blind, disabled, and waiver groups. It does not list a general category for adults without children. Apply by phone, online through the Wyoming Eligibility System, or with a paper application. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Wyoming residents who are U.S. citizens or lawful permanent residents who have lived in the United States for at least five years, for the categories that use that rule',
+        'Children ages 0–5 with family income at or below 154% of the federal poverty level',
+        'Children ages 6–18 with family income at or below 133% of the federal poverty level',
+        'Pregnant people with income at or below 154% of the federal poverty level, including coverage through 12 months postpartum',
+        'Parents or caretaker relatives of a Medicaid-eligible child under 18 with income at or below the Family Care income guidelines',
+        'People who are eligible for Supplemental Security Income, whom the Department of Health says are automatically eligible for Medicaid',
+      ],
+      applyUrl: 'https://www.wesystem.wyo.gov',
+      phone: '1-855-294-2127',
+    },
+    {
+      id: 'wy-kid-care-chip',
+      name: 'Kid Care CHIP',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'wy-department-of-health',
+      summary: 'Kid Care CHIP is Wyoming’s Children’s Health Insurance Program for children who are not eligible for Medicaid. The Department of Health says it covers children in households with income below 200% of the federal poverty level, with free preventive care and small copays for other services. The same application is used for Medicaid and Kid Care CHIP. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Children under 19 who live in Wyoming',
+        'Children whose household income is below 200% of the federal poverty level and who are not eligible for Wyoming Medicaid',
+        'U.S. citizens, or lawful permanent residents who have lived in the United States for at least five years',
+        'Children who generally have not had other health insurance for the past 30 days; the Department of Health says some exceptions apply',
+      ],
+      applyUrl: 'https://www.wesystem.wyo.gov',
+      phone: '1-855-294-2127',
+    },
+    {
+      id: 'wy-snap',
+      name: 'Supplemental Nutrition Assistance Program (SNAP)',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'wy-department-of-family-services',
+      summary: 'SNAP is Wyoming’s food assistance program. Households that qualify get a monthly benefit based on household size and net income, used to buy groceries. Wyoming uses a paper application that can be turned in at a local Department of Family Services office or sent by mail, fax, or email. Each application is reviewed under federal rules, and the department says no two households are alike. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Households living in Wyoming',
+        'Households with gross monthly income generally at or below 130% of the federal poverty level and net income at or below 100%, using the Department of Family Services SNAP income table',
+        'Households with a member age 60 or older, or with a disability, which may be screened under the higher gross-income standard on that table',
+        'Households within the resource limits the department publishes: generally $3,000, or $4,500 if a member is 60 or older or disabled. Households receiving SSI or POWER/Tribal TANF are exempt from the resource limit',
+      ],
+      applyUrl: 'https://dfs.wyo.gov/assistance-programs/food-assistance/supplemental-nutrition-assistance-program-snap/',
+      phone: '307-473-3948',
+    },
+    {
+      id: 'wy-power',
+      name: 'Personal Opportunities with Employment Responsibilities (POWER)',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'wy-department-of-family-services',
+      summary: 'POWER is Wyoming’s Temporary Assistance for Needy Families cash program. POWER Work pairs cash assistance with case management and work activities. POWER Caretaker Relative pays cash assistance to relatives, such as grandparents, aunts, or uncles, who are the primary caregivers for children whose parents are not in the home. The department publishes an example of $781 a month for a POWER Work family of three with no income, and $259 for one child with no income on the Caretaker Relative program. Apply with the assistance application and a local office appointment. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Wyoming residents responsible for the daily care of a child under 18',
+        'People who meet the citizenship or immigration-status requirements for POWER',
+        'Households that meet POWER income rules and have $5,000 or less in counted resources',
+        'For POWER Work, adults who take part in the work program. For the Caretaker Relative program, relatives caring for a child whose parents are not in the home; that program counts the child’s income and resources',
+      ],
+      applyUrl: 'https://dfs.wyo.gov/assistance-programs/cash-assistance/',
+      phone: '307-473-3948',
+    },
+    {
+      id: 'wy-lieap',
+      name: 'Low Income Energy Assistance Program (LIEAP)',
+      scope: 'state',
+      city: null,
+      category: 'utilities',
+      agencyId: 'wy-department-of-family-services',
+      summary: 'LIEAP is Wyoming’s Low Income Home Energy Assistance program. It can help with part of a winter heating bill, a heating emergency, and weatherization. A new application is required each heating season. The department is accepting seasonal applications from October 1, 2026, through April 30, 2027, online or by phone. Payment goes to the fuel vendor and may not cover the full bill. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'People who live in Wyoming',
+        'Households with total income at or below 60% of the state median income',
+        'Homeowners, renters, and people living in a permanently parked RV',
+        'Households applying during the published heating season for bill payment or crisis help; weatherization applications are accepted year-round on the same form',
+      ],
+      applyUrl: 'https://dfsgovcloud.my.site.com/UtilityAssistanceOnlinePortal/s/',
+      phone: '800-246-4221',
+    },
+    {
+      id: 'wy-child-care-subsidy',
+      name: 'Child Care Subsidy Program',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'wy-department-of-family-services',
+      summary: 'The Child Care Subsidy Program helps pay part of the cost of child care while a parent is working, looking for work, or in school or training. Families may have to pay a share of the cost. Parents apply in ECARES, the Early Childhood Access Resources and Eligibility System, and the local Department of Family Services office makes the decision. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Families living in Wyoming who need child care',
+        'A parent or caretaker who is working or attending an employment-related education or training program. Help while searching for work is also described on the program page; the local office decides which activities count',
+        'In a two-parent household, both parents or caretakers participating in an approved activity during the same hours',
+        'Households whose income is within the Child Care Subsidy financial criteria chart published by the Department of Family Services',
+      ],
+      applyUrl: 'https://childcare.dfs.wyo.gov/home/',
+      phone: '800-457-3659',
+    },
+  ],
+};
+
+export default WY_CATALOG;
