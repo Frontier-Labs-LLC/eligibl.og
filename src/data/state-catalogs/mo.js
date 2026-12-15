@@ -1,20 +1,21 @@
 /**
- * Missouri screening draft, dated 2026-12-13.
- * Not an eligibility decision. Phones and URLs are copied from the agency
- * pages named below. Where a page says only "the current income limit,"
- * this file does not fill in a number.
+ * Missouri screening draft, dated 2026-12-15.
+ * Not an eligibility decision. Phones, limits, and URLs are copied from the
+ * agency pages named in each summary. Where a page does not publish a
+ * number or an applicant line, this file leaves it blank.
  *
- * State programs: Missouri Department of Social Services (dss.mo.gov) and
- * the Department of Elementary and Secondary Education child care subsidy
- * (dese.mo.gov). City programs are included only where the city publishes
- * one. Kansas City home-repair applications are closed, so that department
- * is listed as an agency and not as a benefit.
+ * Kansas City's City Home Repair page says new applications are closed
+ * until spring 2027, so that department stays as an agency and is not
+ * given a home-repair program. Springfield's Homeowner Emergency Loan
+ * Program page says it is not accepting new applications, so it is not
+ * listed. The Department of Natural Resources has announced home energy
+ * rebates and says no resident application is open yet.
  */
 
 const catalog = {
   stateCode: 'MO',
   stateName: 'Missouri',
-  drafted: '2026-12-13',
+  drafted: '2026-12-15',
   agencies: [
     {
       id: 'mo-dss',
@@ -33,6 +34,102 @@ const catalog = {
       phone: '573-751-4212',
     },
     {
+      id: 'mo-dhss',
+      name: 'Missouri Department of Health and Senior Services',
+      scope: 'state',
+      city: null,
+      website: 'https://health.mo.gov/',
+      phone: null,
+    },
+    {
+      id: 'mo-dmh',
+      name: 'Missouri Department of Mental Health',
+      scope: 'state',
+      city: null,
+      website: 'https://dmh.mo.gov/',
+      phone: '800-575-7480',
+    },
+    {
+      id: 'mo-dnr',
+      name: 'Missouri Department of Natural Resources',
+      scope: 'state',
+      city: null,
+      website: 'https://dnr.mo.gov/',
+      phone: null,
+    },
+    {
+      id: 'mo-dor',
+      name: 'Missouri Department of Revenue',
+      scope: 'state',
+      city: null,
+      website: 'https://dor.mo.gov/',
+      phone: null,
+    },
+    {
+      id: 'mo-dps',
+      name: 'Missouri Department of Public Safety',
+      scope: 'state',
+      city: null,
+      website: 'https://dps.mo.gov/',
+      phone: '573-526-6006',
+    },
+    {
+      id: 'mo-dhewd',
+      name: 'Missouri Department of Higher Education and Workforce Development',
+      scope: 'state',
+      city: null,
+      website: 'https://dhewd.mo.gov/',
+      phone: '800-473-6757',
+    },
+    {
+      id: 'mo-mvc',
+      name: 'Missouri Veterans Commission',
+      scope: 'state',
+      city: null,
+      website: 'https://mvc.dps.mo.gov/',
+      phone: '573-522-1403',
+    },
+    {
+      id: 'mo-mhdc',
+      name: 'Missouri Housing Development Commission',
+      scope: 'state',
+      city: null,
+      website: 'https://mhdc.com/',
+      phone: '816-759-6600',
+    },
+    {
+      id: 'mo-psc',
+      name: 'Missouri Public Service Commission',
+      scope: 'state',
+      city: null,
+      website: 'https://psc.mo.gov/',
+      phone: '800-392-4211',
+    },
+    {
+      id: 'mo-ded',
+      name: 'Missouri Department of Economic Development',
+      scope: 'state',
+      city: null,
+      website: 'https://ded.mo.gov/',
+      phone: '573-751-4539',
+    },
+    {
+      id: 'mo-mda',
+      name: 'Missouri Department of Agriculture',
+      scope: 'state',
+      city: null,
+      website: 'https://agriculture.mo.gov/',
+      phone: null,
+    },
+    {
+      id: 'mo-ship',
+      name: 'Missouri SHIP',
+      scope: 'state',
+      city: null,
+      website: 'https://www.missouriship.org/',
+      phone: '800-390-3330',
+    },
+    {
       id: 'kc-water',
       name: 'KC Water',
       scope: 'city',
@@ -49,12 +146,28 @@ const catalog = {
       phone: '816-513-3200',
     },
     {
+      id: 'kc-health',
+      name: 'Kansas City Health Department',
+      scope: 'city',
+      city: 'Kansas City',
+      website: 'https://www.kcmo.gov/city-hall/departments/health',
+      phone: '816-513-6048',
+    },
+    {
       id: 'stl-human-services',
       name: 'Department of Human Services',
       scope: 'city',
       city: 'St. Louis',
       website: 'https://www.stlouis-mo.gov/government/departments/human-services/index.cfm',
       phone: '314-612-5900',
+    },
+    {
+      id: 'stl-cda',
+      name: 'Community Development Administration',
+      scope: 'city',
+      city: 'St. Louis',
+      website: 'https://www.stlouis-mo.gov/government/departments/community-development/home-repair.cfm',
+      phone: '314-657-3888',
     },
     {
       id: 'springfield-planning',
@@ -74,7 +187,7 @@ const catalog = {
       category: 'healthcare',
       agencyId: 'mo-dss',
       summary:
-        'MO HealthNet is Missouri Medicaid. The Family Support Division accepts applications online, by phone, or on paper. Coverage groups include expansion adults, parents and caretakers, seniors, people with disabilities, and pregnant women. A child can be screened on the same application. This is a screening draft, not an eligibility decision.',
+        'MO HealthNet is Missouri Medicaid. The Family Support Division accepts applications online, by phone, or on paper. Coverage groups include expansion adults, parents and caretakers, seniors, people with disabilities, and pregnant women. A child can be screened on the same application. This is a screening draft, not an eligibility decision. The Family Support Division decides who qualifies.',
       whoMayQualify: [
         'Adults age 19-64 who live in Missouri, are U.S. citizens or qualified non-citizens, and are under the annual income limit DSS publishes',
         'Parents or caretakers of a child under 19 who live in Missouri and are under the published income limit',
@@ -93,7 +206,7 @@ const catalog = {
       category: 'healthcare',
       agencyId: 'mo-dss',
       summary:
-        'MO HealthNet for Kids is Missouri health coverage for children, including the Children\'s Health Insurance Program (CHIP). Families use the same MO HealthNet application. DSS publishes a CHIP premium chart, and some households pay a monthly premium. This is a screening draft, not an eligibility decision.',
+        'MO HealthNet for Kids is Missouri health coverage for children, including the Children\'s Health Insurance Program (CHIP). Families use the same MO HealthNet application. DSS publishes a CHIP premium chart, and some households pay a monthly premium. This is a screening draft, not an eligibility decision. The Family Support Division decides who qualifies.',
       whoMayQualify: [
         'A child age 18 or under who lives in Missouri',
         'The child has, or will apply for, a Social Security number',
@@ -104,6 +217,180 @@ const catalog = {
       phone: '855-373-9994',
     },
     {
+      id: 'mo-show-me-healthy-women',
+      name: 'Show Me Healthy Women',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'mo-dhss',
+      summary:
+        'Show Me Healthy Women is Missouri\'s breast and cervical cancer screening program. The Department of Health and Senior Services says screenings are free for women who meet the age, income, and insurance rules, and that women apply by contacting a local provider. The program page says income must be at or below 250 percent of the federal poverty level. The income guidelines page, revised June 30, 2026, lists $39,900 a year for a one-person household and a full table for larger households. The program page says to call 866-726-9926 to find a provider. The department decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'Women age 21 to 64, or older than 64 if they do not have Medicare Part B',
+        'Household income at or below 250 percent of the federal poverty level, using the table on the Show Me Healthy Women income guidelines page',
+        'No insurance that covers the screening services, or unable to pay the deductible or copayment',
+      ],
+      applyUrl: 'https://health.mo.gov/conditions-diseases/chronic-diseases/show-me-healthy-women',
+      phone: '866-726-9926',
+    },
+    {
+      id: 'mo-show-me-healthy-babies',
+      name: 'Show Me Healthy Babies',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'mo-dss',
+      summary:
+        'Show Me Healthy Babies is a MO HealthNet coverage group for pregnancy, including an unborn child. The Family Support Division eligibility page says the applicant must apply before delivery, live in Missouri, be under the published income limit, lack full maternity coverage, and not already qualify for another MO HealthNet program. That page says the income guidelines for ineligible aliens run from 0 percent up to 300 percent of the federal poverty level. Applications use the MO HealthNet application. The Family Support Division decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A pregnant person who applies before delivery',
+        'Lives in Missouri and is under the annual income limit DSS publishes',
+        'Does not have insurance that covers prenatal care, labor and delivery, and postpartum care',
+        'Does not have access to employer-sponsored or affordable private insurance that includes maternity benefits',
+        'Is not eligible for another MO HealthNet program',
+      ],
+      applyUrl: 'https://dss.mo.gov/healthcare/apply',
+      phone: '855-373-9994',
+    },
+    {
+      id: 'mo-family-planning',
+      name: 'MO HealthNet for Women Without Health Coverage',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'mo-dss',
+      summary:
+        'The Family Support Division eligibility page describes MO HealthNet family-planning coverage for women ages 18 to 55 who do not have insurance. The page says household income must be less than 201 percent of the federal poverty level and that the applicant must need help with family planning services. Applications use the MO HealthNet application. The Family Support Division decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A woman age 18 to 55 who lives in Missouri and is a U.S. citizen or qualified non-citizen',
+        'Has, or will apply for, a Social Security number',
+        'Does not have medical insurance or access to employer-sponsored insurance that includes family planning',
+        'Needs help with family planning services',
+        'Household income is less than 201 percent of the federal poverty level',
+        'Is not eligible for another MO HealthNet program',
+      ],
+      applyUrl: 'https://dss.mo.gov/healthcare/apply',
+      phone: '855-373-9994',
+    },
+    {
+      id: 'mo-breast-cervical-treatment',
+      name: 'MO HealthNet for Breast and Cervical Cancer Treatment',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'mo-dss',
+      summary:
+        'The Family Support Division eligibility page lists treatment coverage for breast or cervical cancer as its own MO HealthNet group. The page says the applicant must be a woman under 65, need treatment, and have a Department of Health and Senior Services Show Me Healthy Women screening and diagnosis. It also says she must not have insurance that covers that treatment. Applications use the MO HealthNet application. The Family Support Division decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A woman under age 65 who lives in Missouri and is a U.S. citizen or qualified non-citizen',
+        'Has, or will apply for, a Social Security number',
+        'Needs treatment for breast or cervical cancer',
+        'Has a Show Me Healthy Women screening and diagnosis',
+        'Does not have medical insurance, or does not have insurance that covers breast or cervical cancer treatment',
+      ],
+      applyUrl: 'https://dss.mo.gov/healthcare/apply',
+      phone: '855-373-9994',
+    },
+    {
+      id: 'mo-morx',
+      name: 'Missouri Rx Plan',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'mo-dss',
+      summary:
+        'MORx is Missouri\'s state pharmacy assistance program. The MO HealthNet Division\'s MORx FAQ says people who have both Medicare and MO HealthNet are enrolled automatically, and that MORx pays 50 percent of out-of-pocket costs for drugs covered by the member\'s Medicare Part D plan, up to a 31-day supply. The FAQ says a person with a spend-down must meet that spend-down at least once in the calendar year before MORx pays. There is no separate MORx application. The MO HealthNet Division decides who is enrolled. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'People who receive both Medicare and a MO HealthNet benefit, including full coverage, a spend-down, or payment of the Medicare Part B premium',
+        'People with a spend-down, after that spend-down is met at least once during the calendar year',
+      ],
+      applyUrl: 'https://dss.mo.gov/mhd/morx-general-faqs',
+      phone: null,
+    },
+    {
+      id: 'mo-ryan-white-adap',
+      name: 'Ryan White Part B and AIDS Drug Assistance',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'mo-dhss',
+      summary:
+        'The Department of Health and Senior Services says its Ryan White Part B program helps Missouri residents with HIV pay for medical care, medications, and support services. The care and case management page says the AIDS Drug Assistance Program can help with HIV medication and other prescription and medical costs for people who qualify, and that case managers enroll people. The page says household income must be at or below 300 percent of the federal poverty level. The department decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person with a positive HIV or AIDS diagnosis',
+        'A Missouri resident',
+        'Household income at or below 300 percent of the federal poverty level',
+      ],
+      applyUrl: 'https://health.mo.gov/conditions-diseases/communicable-diseases/hiv-stis-hepatitis/hiv-aids/care-case-management',
+      phone: '888-252-8045',
+    },
+    {
+      id: 'mo-behavioral-health',
+      name: 'Division of Behavioral Health Treatment',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'mo-dmh',
+      summary:
+        'The Department of Mental Health, Division of Behavioral Health, funds community mental health centers and substance-use treatment. Its treatment services page says anyone may contact a local contracted provider, that the provider determines eligibility, and that the cost is based on ability to pay. The page gives first priority for mental health services to people with a serious mental illness, families in crisis, people who are homeless and have a mental illness, people ordered by a court, and children with severe emotional disorders. For substance-use treatment it gives first priority to pregnant women, people who use intravenous drugs, and certain people referred by other state agencies. The provider decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'Children, teens, and adults seeking help with mental illness or substance use',
+        'Priority groups named on the Division of Behavioral Health treatment services page',
+      ],
+      applyUrl: 'https://dmh.mo.gov/behavioral-health/treatment-services',
+      phone: '800-575-7480',
+    },
+    {
+      id: 'mo-developmental-disability-waivers',
+      name: 'Developmental Disability Home and Community-Based Waivers',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'mo-dmh',
+      summary:
+        'The Division of Developmental Disabilities administers four Medicaid home and community-based waivers: Comprehensive, Community Support, Missouri Children with Developmental Disabilities (MOCDD), and Partnership for Hope. The division\'s waiver pages say Community Support has an annual service cost limit of $42,000 and Partnership for Hope has an annual limit of $12,362 and is limited to participating counties. The Department of Social Services participant page says every waiver requires Missouri residency, active MO HealthNet, and an intermediate-care level of care, and that people apply through a Division of Developmental Disabilities regional office. The division decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A Missouri resident with active MO HealthNet who has an intellectual disability before age 18 or a developmental disability before age 22',
+        'A person who meets an intermediate care facility level of care and needs a waiver service',
+        'For Partnership for Hope, a resident of a participating county who meets the county crisis or priority rules',
+        'For Community Support, a person whose waiver needs can be met within the published annual cost limit',
+      ],
+      applyUrl: 'https://dmh.mo.gov/dev-disabilities/programs/waiver/medicaid-hcb',
+      phone: null,
+    },
+    {
+      id: 'mo-aged-disabled-waiver',
+      name: 'Aged and Disabled and Adult Day Care Waivers',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'mo-dhss',
+      summary:
+        'The Department of Social Services waiver page says the Aged and Disabled Waiver serves people age 65 and older, and people with physical disabilities who are 63 or 64, who meet a nursing-facility level of care. It says the Adult Day Care Waiver serves people with a disability ages 18 through 63 who meet that level of care and have fee-for-service MO HealthNet. Home and community-based services include help with daily living, and the aged and disabled waiver can include homemaker, chore, respite, home-delivered meals, and adult day care. The Department of Health and Senior Services takes the referral online or at 1-866-835-3505 and decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A Missouri resident with active MO HealthNet',
+        'A person age 65 or older, or a person with a physical disability age 63 or 64, who meets nursing-facility level of care, for the Aged and Disabled Waiver',
+        'A person with a disability age 18 through 63 who meets nursing-facility level of care and has fee-for-service MO HealthNet, for the Adult Day Care Waiver',
+      ],
+      applyUrl: 'https://health.mo.gov/senior-disability-services/home-community-based-services/apply-home-community-based-services',
+      phone: '866-835-3505',
+    },
+    {
+      id: 'mo-ship',
+      name: 'Missouri SHIP Medicare Counseling',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'mo-ship',
+      summary:
+        'Missouri SHIP is the state health insurance assistance program. Its services page says counselors give free, confidential Medicare help, including enrollment, Medicare Advantage, Part D, Medigap, and checks for savings programs. The page says SHIP does not sell insurance. A counselor returns the call. Missouri SHIP decides how to schedule help. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'People with Medicare questions, including people who want to enroll or see whether they qualify for a Medicare savings program',
+      ],
+      applyUrl: 'https://www.missouriship.org/about/our-services/',
+      phone: '800-390-3330',
+    },
+    {
       id: 'mo-snap',
       name: 'Supplemental Nutrition Assistance Program (SNAP)',
       scope: 'state',
@@ -111,7 +398,7 @@ const catalog = {
       category: 'food',
       agencyId: 'mo-dss',
       summary:
-        'SNAP is a monthly food benefit loaded to an EBT card. Missouri accepts the application online or on paper, then may require an interview. You typically hear whether you are approved within 30 days. In some emergency cases, benefits can arrive in seven days or less. This is a screening draft, not an eligibility decision.',
+        'SNAP is a monthly food benefit loaded to an EBT card. Missouri accepts the application online or on paper, then may require an interview. You typically hear whether you are approved within 30 days. In some emergency cases, benefits can arrive in seven days or less. This is a screening draft, not an eligibility decision. The Family Support Division decides who qualifies.',
       whoMayQualify: [
         'People who live in Missouri',
         'Households at or below the current SNAP income limit',
@@ -122,6 +409,137 @@ const catalog = {
       phone: '1-855-373-4636',
     },
     {
+      id: 'mo-wic',
+      name: 'Women, Infants and Children (WIC)',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'mo-dhss',
+      summary:
+        'Missouri WIC provides supplemental food, nutrition education, breastfeeding support, and health referrals. The WIC page says applicants must live in Missouri, meet a category, and meet the income guidelines, unless they already receive SNAP, Temporary Assistance, or income-qualifying MO HealthNet. The income guidelines page, effective June 1, 2026, is based on 185 percent of poverty and lists $29,526 a year for a one-person household, with a full table for larger households. A pregnant woman may count as two household members. Certification is in person at a local agency. The local WIC agency decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A Missouri resident who is pregnant, breastfeeding until the infant\'s first birthday, or postpartum up to six months after the pregnancy ends',
+        'An infant or a child until the fifth birthday',
+        'A foster child under 5, who the WIC page says is automatically eligible',
+        'A household at or below the income guidelines, or a household that already receives SNAP, Temporary Assistance, or income-qualifying MO HealthNet',
+      ],
+      applyUrl: 'https://health.mo.gov/living/families/wic/',
+      phone: '800-392-8209',
+    },
+    {
+      id: 'mo-csfp',
+      name: 'Commodity Supplemental Food Program',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'mo-dhss',
+      summary:
+        'The Commodity Supplemental Food Program provides a monthly USDA food package and nutrition education. The Department of Health and Senior Services page says it serves people age 60 or older with income at or below 150 percent of the federal poverty guidelines, and that income is self-declared. The page\'s table, effective February 10, 2026, lists $23,940 a year for a one-person household and a full table for larger households. Food banks and local sites take the application. The local site decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A Missouri resident age 60 or older',
+        'Income at or below 150 percent of the federal poverty guidelines on the CSFP page',
+        'A woman, infant, or child certified for CSFP on or before February 6, 2014, under the older program rules the page describes',
+      ],
+      applyUrl: 'https://health.mo.gov/food-nutrition/food-programs/commodity-supplemental-food-program',
+      phone: null,
+    },
+    {
+      id: 'mo-senior-farmers-market',
+      name: 'Senior Farmers Market Nutrition Program',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'mo-mda',
+      summary:
+        'The Department of Agriculture says the Senior Farmers Market Nutrition Program gives low-income seniors age 60 or older $50 in benefits a year for fresh fruit, vegetables, honey, and herbs from an authorized farmer. The department\'s farmers market page and the senior customer flyer say the person must live in one of 47 participating counties and have gross household income at or below 185 percent of the federal poverty level, or show current SNAP or SSI. Benefits are issued May 1 through September 30 and can be redeemed through October 31. The local issuing agency decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person age 60 or older',
+        'A resident of a participating Missouri county listed on the Senior Farmers Market Nutrition Program flyer',
+        'Gross household income at or below 185 percent of the federal poverty level, or current participation in SNAP or SSI',
+      ],
+      applyUrl: 'https://agriculture.mo.gov/abd/fmkt/',
+      phone: null,
+    },
+    {
+      id: 'mo-wic-farmers-market',
+      name: 'WIC Farmers Market Nutrition Program',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'mo-mda',
+      summary:
+        'The Department of Agriculture farmers market page says the WIC Farmers Market Nutrition Program provides $20 in benefits a year to WIC participants over 4 months old who live in a county where a participating WIC agency issues the benefit. Benefits buy fresh fruit, vegetables, and herbs from an authorized farmer. The WIC agency decides who receives the benefit. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A WIC participant older than 4 months',
+        'A resident of a county with a WIC agency that issues farmers market benefits',
+      ],
+      applyUrl: 'https://agriculture.mo.gov/abd/fmkt/',
+      phone: null,
+    },
+    {
+      id: 'mo-summer-meals',
+      name: 'Summer Food Service Program',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'mo-dhss',
+      summary:
+        'The Summer Food Service Program pays community sponsors to serve meals when school is out. The department\'s family flyer, "Food That\'s In When School Is Out," says children and teens age 18 and under can eat at an approved site at no cost, with no application, and that meals are also available to people with disabilities over 18 who participate in a school program for the mentally or physically disabled. The department decides which sites are approved. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A child or teen age 18 or under at an approved summer meal site',
+        'A person over 18 with a disability who participates in a school program for the mentally or physically disabled',
+      ],
+      applyUrl: 'https://health.mo.gov/food-nutrition/food-programs/summer-food-service-program',
+      phone: '888-435-1464',
+    },
+    {
+      id: 'mo-double-up-food-bucks',
+      name: 'Double Up Food Bucks',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'mo-dhss',
+      summary:
+        'The Department of Health and Senior Services "Find Food in Missouri" page says Double Up Food Bucks matches every $1 of SNAP benefits spent at participating farmers\' markets, farm stands, and grocery stores with another $1 for fruits and vegetables, up to $25 a day. The participating site decides whether a purchase qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person spending SNAP benefits at a participating farmers\' market, farm stand, or grocery store',
+      ],
+      applyUrl: 'https://health.mo.gov/partners-providers/area-agencies-aging/find-food-missouri',
+      phone: null,
+    },
+    {
+      id: 'mo-food-pantries',
+      name: 'Missouri Food Pantry Locator',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'mo-dhss',
+      summary:
+        'The Department of Health and Senior Services "Find Food in Missouri" page says food resources can be searched by address or ZIP code on the Feeding Missouri pantry map, and that the listed pantries are supported by Missouri food banks. The page describes a food pantry as an organization that distributes food directly to people. Each pantry decides who it can serve. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'People looking for a food pantry, using the locator the Department of Health and Senior Services publishes',
+      ],
+      applyUrl: 'https://health.mo.gov/partners-providers/area-agencies-aging/find-food-missouri',
+      phone: null,
+    },
+    {
+      id: 'mo-senior-meals',
+      name: 'Area Agency on Aging Meals',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'mo-dhss',
+      summary:
+        'Area agencies on aging provide congregate meals and home-delivered meals. The Department of Health and Senior Services nutrition page says eligible people include Missourians age 60 or older, the spouse of a Missourian age 60 or older, and adults with disabilities in certain situations. The Missouri Senior Resource Line connects callers to the local agency. The area agency decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A Missourian age 60 or older',
+        'The spouse of a Missourian age 60 or older',
+        'An adult with a disability in the situations the nutrition page describes',
+      ],
+      applyUrl: 'https://health.mo.gov/partners-providers/area-agencies-aging/nutrition',
+      phone: '800-235-5503',
+    },
+    {
       id: 'mo-temporary-assistance',
       name: 'Temporary Assistance',
       scope: 'state',
@@ -129,7 +547,7 @@ const catalog = {
       category: 'cash',
       agencyId: 'mo-dss',
       summary:
-        'Temporary Assistance (TA) is Missouri\'s monthly cash benefit for low-income families with children and is the state\'s TANF program. Approved adults take part in the Missouri Work Assistance program. Applicants watch an orientation before applying. This is a screening draft, not an eligibility decision.',
+        'Temporary Assistance (TA) is Missouri\'s monthly cash benefit for low-income families with children and is the state\'s TANF program. Approved adults take part in the Missouri Work Assistance program. Applicants watch an orientation before applying. This is a screening draft, not an eligibility decision. The Family Support Division decides who qualifies.',
       whoMayQualify: [
         'A parent or guardian of a child under 18, or of a child in high school who is expected to graduate before age 19',
         'The family lives in Missouri',
@@ -141,6 +559,142 @@ const catalog = {
       phone: '1-855-373-4636',
     },
     {
+      id: 'mo-working-family-tax-credit',
+      name: 'Missouri Working Family Tax Credit',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'mo-dor',
+      summary:
+        'The Department of Revenue says the Working Family Tax Credit equals a percentage of the federal earned income credit. Its FAQ says the credit is 20 percent of the federal credit for tax year 2024 and later, is not refundable, and cannot be carried forward. For tax year 2025 the FAQ says investment income must be under $4,400. The filer claims it on Form MO-WFTC with the Missouri return and a copy of the federal return. The Department of Revenue decides the claim. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A Missouri resident who is allowed a federal earned income credit for the same tax year',
+        'A filing status of single, head of household, qualifying widow or widower, or married filing combined',
+        'Investment income under the amount the Department of Revenue lists for that tax year',
+        'Missouri income tax liability remaining after other credits, because the credit is not refundable',
+      ],
+      applyUrl: 'https://dor.mo.gov/faq/taxation/individual/missouri-working-family-tax-credit.html',
+      phone: null,
+    },
+    {
+      id: 'mo-property-tax-credit',
+      name: 'Missouri Property Tax Credit',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'mo-dor',
+      summary:
+        'The Property Tax Credit, also called the circuit breaker, helps certain seniors and disabled people with real-estate tax or rent. The Department of Revenue property tax credit page says the maximum credit is $750 for renters and $1,100 for owners who owned and occupied their home. The 2025 qualification chart says a renter or part-year owner must have household income of $27,200 or less if single, or $29,200 or less if married filing combined. An owner who occupied the home all year must have $30,000 or less if single, or $34,000 or less if married filing combined. The chart says a claimant or spouse must have been 65 by December 31, 2025, and a Missouri resident all year, or 100 percent disabled. Rent from a facility that does not pay property tax does not qualify. The Department of Revenue decides the claim. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A renter, or a homeowner who occupied the home, who meets the income limit on the Property Tax Credit qualification chart',
+        'A person, or spouse, who was 65 by December 31, 2025, and lived in Missouri the entire year',
+        'A person, or spouse, who is 100 percent disabled',
+      ],
+      applyUrl: 'https://dor.mo.gov/taxation/individual/tax-types/property-tax-credit/',
+      phone: null,
+    },
+    {
+      id: 'mo-child-support',
+      name: 'Child Support Services',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'mo-dss',
+      summary:
+        'The Family Support Division child support program can locate a parent, establish paternity, and start or enforce a child support or medical support order. Services are available to the parent the child lives with and the parent the child does not live with. The department\'s Missouri Resource Guide lists the child support line as 800-859-7999. The Family Support Division decides what action it can take. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A parent or caretaker who needs help establishing paternity or a support order',
+        'A parent who needs help enforcing or changing a child support or medical support order',
+      ],
+      applyUrl: 'https://dss.mo.gov/child-support',
+      phone: '800-859-7999',
+    },
+    {
+      id: 'mo-blind-pension',
+      name: 'Blind Pension and Supplemental Aid to the Blind',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'mo-dss',
+      summary:
+        'Blind Pension and Supplemental Aid to the Blind are monthly cash grants with MO HealthNet coverage. The Family Support Division page says Blind Pension is for eligible blind adults who do not qualify for Supplemental Aid to the Blind or SSI, and that Supplemental Aid to the Blind is paid alongside it. Applicants who already have MO HealthNet file an addendum. Others apply for MO HealthNet and the blind benefit together. The page says the grant amount is on the division\'s eligibility chart and that the Blind Service Center answers questions. The Family Support Division decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'An adult age 18 or older who lives in Missouri, is a U.S. citizen or qualified non-citizen, and meets the blindness criteria',
+        'A person who is not eligible for Supplemental Aid to the Blind and SSI, for Blind Pension',
+        'A person under the resource limit for the household, who does not have a sighted spouse able to provide support, as the blind-assistance page describes',
+      ],
+      applyUrl: 'https://dss.mo.gov/blind-financial-assistance',
+      phone: '866-877-8155',
+    },
+    {
+      id: 'mo-supplemental-nursing-care',
+      name: 'Supplemental Nursing Care',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'mo-dss',
+      summary:
+        'Supplemental Nursing Care is a cash payment for aged, blind, and disabled adults who live in licensed residential care, assisted living, or certain nursing facilities. The seniors and disabled page says the grant includes a $50 monthly personal-needs allowance and a facility payment of $156 a month for residential care or $292 a month for assisted living, if income is below the facility\'s monthly cost and within the program limits. People who already have MO HealthNet file an addendum and check Supplemental Nursing Care. The Family Support Division decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person age 21 or older who lives in Missouri and is a U.S. citizen or qualified non-citizen',
+        'A person who lives in a licensed residential care facility, assisted living facility, or intermediate or skilled nursing facility',
+        'A person who is eligible for, or already has, MO HealthNet',
+        'A person whose income is less than the monthly cost of the facility and within the resource limits the page points to',
+      ],
+      applyUrl: 'https://dss.mo.gov/healthcare/seniors-disabled',
+      phone: '855-373-9994',
+    },
+    {
+      id: 'mo-child-care-subsidy',
+      name: 'Child Care Subsidy Program',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'mo-dese',
+      summary:
+        'The Missouri Child Care Subsidy Program helps pay for child care so a parent can work, look for work, attend job training, or go to school. Families apply in the Child Care Subsidy Parent Portal. The Childhood Resource and Referral Call Center can help with the application. This is a screening draft, not an eligibility decision. The Department of Elementary and Secondary Education decides who qualifies.',
+      whoMayQualify: [
+        'A child from birth to age 13, or a child with special needs, or a child receiving protective services',
+        'The family needs child care to work, search for work, attend job training, or attend school',
+        'Household income is at or below 150% of the federal poverty level',
+      ],
+      applyUrl: 'https://childcare.mo.gov/parent/s/programs',
+      phone: '573-415-8605',
+    },
+    {
+      id: 'mo-first-steps',
+      name: 'First Steps Early Intervention',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'mo-dese',
+      summary:
+        'First Steps is Missouri\'s early intervention program for infants and toddlers, birth to age 3, with a developmental delay or a diagnosed condition associated with a disability. The referral page says a parent can refer a child online, by the general referral form, or by calling 866-583-2392, extension 3, to reach the System Point of Entry for the child\'s area. Eligibility follows the First Steps criteria for a diagnosed condition or a delay of at least half the expected level in communication, adaptive, physical, cognitive, or social and emotional development. The early intervention program decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A child from birth to 36 months',
+        'A child with a diagnosed physical or mental condition associated with a developmental disability, or a condition with a high probability of delay',
+        'A child functioning at half the developmental level expected for that age in at least one area listed on the referral page',
+      ],
+      applyUrl: 'https://dese.mo.gov/childhood/early-intervention/first-steps/how-to-make-referral',
+      phone: '866-583-2392',
+    },
+    {
+      id: 'mo-parents-as-teachers',
+      name: 'Parents as Teachers',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'mo-dese',
+      summary:
+        'Missouri\'s Parent Education Program, Parents as Teachers, offers personal visits, group connections, developmental screenings, and referrals through the local school district. The parent information page says families, pregnant teens, and primary caregivers who are expecting a child or have a child under kindergarten entry may participate. The page does not publish an income limit. Families enroll with the school district. The district decides how to schedule services. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A family, pregnant teen, or primary caregiver expecting a child',
+        'A family with a child who has not yet entered kindergarten',
+      ],
+      applyUrl: 'https://dese.mo.gov/childhood/home-visiting/parent-education/parent-information',
+      phone: '573-522-2355',
+    },
+    {
       id: 'mo-liheap',
       name: 'Low Income Home Energy Assistance Program (LIHEAP)',
       scope: 'state',
@@ -148,7 +702,7 @@ const catalog = {
       category: 'utilities',
       agencyId: 'mo-dss',
       summary:
-        'LIHEAP can make a one-time Energy Assistance payment toward heating or cooling costs and, when funds allow, Energy Crisis Intervention Program help after a shutoff notice or a similar fuel emergency. Applications go to the contracted agency for the county. This is a screening draft, not an eligibility decision.',
+        'LIHEAP can make a one-time Energy Assistance payment toward heating or cooling costs and, when funds allow, Energy Crisis Intervention Program help after a shutoff notice or a similar fuel emergency. Applications go to the contracted agency for the county. This is a screening draft, not an eligibility decision. The contracted agency decides who qualifies.',
       whoMayQualify: [
         'Missouri residents who are responsible for home energy costs, including renters',
         'U.S. citizens, or people legally admitted for permanent residence',
@@ -159,21 +713,428 @@ const catalog = {
       phone: '855-373-4636',
     },
     {
-      id: 'mo-child-care-subsidy',
-      name: 'Child Care Subsidy Program',
+      id: 'mo-weatherization',
+      name: 'Low-Income Weatherization Assistance',
       scope: 'state',
       city: null,
-      category: 'childcare',
+      category: 'utilities',
+      agencyId: 'mo-dnr',
+      summary:
+        'The Department of Natural Resources funds 18 local weatherization agencies to install energy-saving measures in eligible homes. The low-income weatherization page says the household applies to the local agency, which checks income and then audits the home. The page points to the U.S. Department of Energy weatherization income guidance and does not print a Missouri dollar table. The local agency decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A household that contacts the local weatherization agency for its county',
+        'A household the local agency verifies as income-eligible under the weatherization guidance the department links',
+      ],
+      applyUrl: 'https://dnr.mo.gov/energy/weatherization/low-income-assistance',
+      phone: null,
+    },
+    {
+      id: 'mo-lifeline',
+      name: 'Lifeline Phone and Broadband Discount',
+      scope: 'state',
+      city: null,
+      category: 'community',
+      agencyId: 'mo-psc',
+      summary:
+        'The Public Service Commission publishes the Lifeline discount for voice or qualifying broadband. Its discount page says a participating landline company may discount voice, or voice plus broadband, by $24 a month, and broadband-only service by $9.25. For wireless, it lists $9.25 for broadband or broadband plus voice, and $5.25 for voice only. The page says a household can qualify through SNAP, MO HealthNet, SSI, a Veterans and Survivors Pension, federal public housing assistance, or income at or below 135 percent of the federal poverty level. It also says six months of emergency Lifeline is available to a qualifying domestic-violence survivor who needs a separate phone. The participating phone company decides enrollment. This is a screening draft, not an eligibility decision. The commission\'s consumer hotline is 800-392-4211.',
+      whoMayQualify: [
+        'A household receiving SNAP, MO HealthNet, SSI, a Veterans and Survivors Pension benefit, or federal public housing assistance',
+        'A household with annual income at or below 135 percent of the federal poverty level',
+        'A qualifying domestic-violence survivor who needs a phone separate from an account shared with the abuser, for the emergency benefit the page describes',
+      ],
+      applyUrl: 'https://psc.mo.gov/Telecommunications/Lifeline_and_Disabled_Programs_1',
+      phone: '800-392-4211',
+    },
+    {
+      id: 'mo-disabled-telephone-discount',
+      name: 'Disabled Telephone Discount',
+      scope: 'state',
+      city: null,
+      category: 'community',
+      agencyId: 'mo-psc',
+      summary:
+        'The Public Service Commission discount page describes a state disabled program that gives a $24 monthly discount on qualifying landline voice service, or voice plus broadband. It says the discount is not available for broadband-only service and cannot be combined with Lifeline. Eligibility on that page is a Veterans Administration disability benefit, Blind Pension, state aid to the blind, state supplemental disability assistance from the Family Support Division, or Social Security disability. The customer enrolls with a participating telephone company. The company decides enrollment. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A landline customer who receives VA disability benefits, Blind Pension, state aid to the blind, Family Support Division supplemental disability assistance, or Social Security disability',
+        'A customer whose telephone company participates in the disabled program',
+      ],
+      applyUrl: 'https://psc.mo.gov/Telecommunications/Lifeline_and_Disabled_Programs_1',
+      phone: '800-392-4211',
+    },
+    {
+      id: 'mo-first-place',
+      name: 'MHDC First Place Home Loan',
+      scope: 'state',
+      city: null,
+      category: 'housing',
+      agencyId: 'mo-mhdc',
+      summary:
+        'The Missouri Housing Development Commission homebuyer page says First Place offers down-payment assistance for qualified first-time homebuyers and veterans. The March 2026 First Place operations manual says qualified buyers can receive a forgivable second loan equal to 4 percent of the mortgage for down payment and closing costs, forgiven if the borrower keeps the home and the original loan for ten years. Buyers apply only through an MHDC certified lender. The manual says income and purchase-price limits vary by area. The certified lender decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A first-time homebuyer, or a qualified veteran, buying a home in Missouri',
+        'A buyer within the household income and purchase-price limits MHDC publishes for the area',
+        'A buyer who meets the credit and debt-to-income rules in the current First Place manual',
+      ],
+      applyUrl: 'https://www.mhdc.com/services/homebuyer-programs/',
+      phone: '816-759-6600',
+    },
+    {
+      id: 'mo-next-step',
+      name: 'MHDC Next Step Home Loan',
+      scope: 'state',
+      city: null,
+      category: 'housing',
+      agencyId: 'mo-mhdc',
+      summary:
+        'The Missouri Housing Development Commission says Next Step is down-payment assistance for first-time and repeat homebuyers whose incomes are outside the First Place limits. The Next Step page says certified lenders make the loans for an eligible Missouri home, MHDC sets the interest rate and allowable closing costs, and there is no minimum down payment or minimum loan amount. Cash assistance for down payment and closing costs is optional. The certified lender decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A first-time or repeat homebuyer whose income is outside the First Place limits',
+        'A buyer purchasing an eligible property in Missouri through an MHDC certified lender',
+        'A buyer within the income and purchase-price limits linked from the Next Step page',
+      ],
+      applyUrl: 'https://mhdc.com/services/homebuyer-programs/next-step/',
+      phone: '816-759-6600',
+    },
+    {
+      id: 'mo-hero-home-repair',
+      name: 'HeRO Home Repair',
+      scope: 'state',
+      city: null,
+      category: 'housing',
+      agencyId: 'mo-mhdc',
+      summary:
+        'The Missouri Housing Development Commission homeowner page says the HeRO program provides home repair grants for income-qualifying Missouri residents of single-family homes. The page says MHDC does not pay households directly and that the household applies through a participating agency. The participating agency decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'An income-qualifying Missouri resident of a single-family home',
+        'A household that applies through a HeRO participating agency',
+      ],
+      applyUrl: 'https://www.mhdc.com/services/housing-services/homeowners/',
+      phone: null,
+    },
+    {
+      id: 'mo-homelessness-assistance',
+      name: 'Homelessness and Homelessness-Prevention Assistance',
+      scope: 'state',
+      city: null,
+      category: 'shelter',
+      agencyId: 'mo-mhdc',
+      summary:
+        'The Missouri Housing Development Commission homelessness page says MHDC funds nonprofits, including through the Housing Emergency Solutions Program and the Missouri Housing Trust Fund, to help people who are homeless or at risk of homelessness. It tells unsheltered people to use the Missouri Balance of State Coordinated Entry contacts by county. It also says most counties have a community action agency that may help with rent, energy bills, or housing for people experiencing homelessness. MHDC does not take the household application. The local agency decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person or family that is homeless or at risk of homelessness',
+        'A household directed to Coordinated Entry or a community action agency on the MHDC homelessness page',
+      ],
+      applyUrl: 'https://mhdc.com/services/housing-services/homelessness/',
+      phone: null,
+    },
+    {
+      id: 'mo-foreclosure-counseling',
+      name: 'Foreclosure and Housing Counseling',
+      scope: 'state',
+      city: null,
+      category: 'housing',
+      agencyId: 'mo-mhdc',
+      summary:
+        'The Missouri Housing Development Commission homeowner page tells people who need advice on default, foreclosure avoidance, credit, or reverse mortgages to use a HUD-sponsored housing counseling agency. The HUD Missouri page says to call a HUD-approved housing counselor at 800-569-4287. The counseling agency decides what help it can give. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A Missouri homeowner facing default or foreclosure',
+        'A person who wants counseling on buying, renting, credit, or a reverse mortgage, as the HUD Missouri page describes',
+      ],
+      applyUrl: 'https://www.hud.gov/states/missouri',
+      phone: '800-569-4287',
+    },
+    {
+      id: 'mo-senior-in-home',
+      name: 'Area Agency on Aging In-Home Services',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
+      agencyId: 'mo-dhss',
+      summary:
+        'Area agencies on aging can provide in-home help for Missourians age 60 or older, including personal care, homemaker and chore services, respite, and home modification and repair. The in-home services page says people age 60 or over may qualify if they have Medicaid but do not meet a nursing-home level of care. The Missouri Senior Resource Line also lists family caregiver support, including supplies such as adult diapers, and senior legal assistance paid through the area agencies. Callers use 1-800-235-5503 and enter a ZIP code. The area agency decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A Missourian age 60 or older',
+        'A person age 60 or over who has Medicaid and does not meet a nursing-home level of care, for the in-home services the page describes',
+        'A family caregiver of an older adult, for the caregiver supplies and respite the Senior Resource Line lists',
+      ],
+      applyUrl: 'https://health.mo.gov/partners-providers/area-agencies-aging/home-services',
+      phone: '800-235-5503',
+    },
+    {
+      id: 'mo-access-missouri',
+      name: 'Access Missouri Financial Assistance',
+      scope: 'state',
+      city: null,
+      category: 'education',
+      agencyId: 'mo-dhewd',
+      summary:
+        'Access Missouri is the state need-based college grant. The Department of Higher Education and Workforce Development says eligibility uses the Student Aid Index on the FAFSA, and that an initial student must have an index of $12,000 or less, be a Missouri resident and a U.S. citizen or permanent resident, and enroll full time as an undergraduate at a participating Missouri school. The page says statutory annual awards range from $500 to $1,700 at a public two-year school and from $1,750 to $3,500 at a public four-year school, State Technical College, or a private or approved virtual school, and that actual awards can be lower. The priority FAFSA date listed for 2027-2028 is February 1, 2027. The department decides who receives an award. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A U.S. citizen or permanent resident who is a Missouri resident',
+        'An undergraduate enrolled full time at a participating Missouri school who has not already earned a bachelor\'s degree',
+        'A student with a Student Aid Index of $12,000 or less',
+        'A student who is not pursuing a degree or certificate in theology or divinity',
+      ],
+      applyUrl: 'https://dhewd.mo.gov/ppc/grants-scholarships/access-mo',
+      phone: '800-473-6757',
+    },
+    {
+      id: 'mo-a-plus',
+      name: 'A+ Scholarship',
+      scope: 'state',
+      city: null,
+      category: 'education',
+      agencyId: 'mo-dhewd',
+      summary:
+        'The A+ Scholarship pays tuition and fees for eligible graduates of A+ designated high schools who attend a participating public community college or vocational or technical school, or certain private two-year vocational schools. The department\'s A+ page says a student must sign an agreement, attend an A+ school for the required years, graduate with an unweighted grade-point average of at least 2.5, have 95 percent attendance, complete 50 hours of unpaid tutoring or mentoring, and meet the math exam rule. College students must file a FAFSA, or the Federal Student Aid Estimator if the school does not participate in federal student aid. The department decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A U.S. citizen or permanent resident who graduates from an A+ designated high school and meets the high school requirements on the A+ page',
+        'A student enrolled full time at a participating community college or vocational or technical school, seeking a degree or certificate other than theology or divinity',
+        'A student who does not already have an associate or bachelor\'s degree',
+      ],
+      applyUrl: 'https://dhewd.mo.gov/ppc/grants-scholarships/a-plus',
+      phone: '800-473-6757',
+    },
+    {
+      id: 'mo-fast-track',
+      name: 'Fast Track Workforce Incentive Grant',
+      scope: 'state',
+      city: null,
+      category: 'education',
+      agencyId: 'mo-dhewd',
+      summary:
+        'Fast Track helps adults pay tuition and fees for a high-demand certificate or degree, or the direct costs of an approved apprenticeship. The department\'s student page says the grant no longer turns into a loan. It says a student must be at least 25, or have been out of school for two years under the rules on that page, be a U.S. citizen or permanent resident and a Missouri resident, and have federal adjusted gross income of $80,000 or less if married filing jointly, or $40,000 or less for any other filing status. Students apply in the State Financial Aid Portal. The department decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'An adult who is at least 25, or who meets the two-year break-in-enrollment rule on the Fast Track student page',
+        'A U.S. citizen or permanent resident and a Missouri resident, with the residency period the page requires for students',
+        'Federal adjusted gross income of $80,000 or less if married filing jointly, or $40,000 or less for any other status',
+        'A student in an eligible program at least half time, or an apprentice in a U.S. Department of Labor-approved apprenticeship the department has designated',
+        'A person who has not yet received a bachelor\'s degree',
+      ],
+      applyUrl: 'https://dhewd.mo.gov/initiatives/fast-track-workforce-incentive-grant/students',
+      phone: '800-473-6757',
+    },
+    {
+      id: 'mo-skillup',
+      name: 'SkillUP',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
+      agencyId: 'mo-dss',
+      summary:
+        'SkillUP is free employment and training help for SNAP recipients. The Family Support Division page says a job coach can help pay for short-term training, resumes, work experience, employer connections, and clothing, books, supplies, or tools required for training or a job, and minor car repairs needed to get to training or work. People start by contacting a SkillUP provider. The provider decides who can participate. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A SNAP recipient in Missouri',
+      ],
+      applyUrl: 'https://dss.mo.gov/skillup-program',
+      phone: null,
+    },
+    {
+      id: 'mo-work-assistance',
+      name: 'Missouri Work Assistance',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
+      agencyId: 'mo-dss',
+      summary:
+        'Missouri Work Assistance helps Temporary Assistance recipients get ready for work, gain experience, and keep a job. The program page says it can help pay for short-term training, a resume, work experience, and clothing, books, supplies, or tools required for training or a job. It says Temporary Assistance recipients age 18 or older, and teen parents under 18, are required to participate unless a good-cause exemption applies. The local Missouri Work Assistance office decides the employment plan. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A Temporary Assistance recipient age 18 or older',
+        'A teen parent under 18 who receives Temporary Assistance',
+      ],
+      applyUrl: 'https://dss.mo.gov/missouri-work-assistance-program',
+      phone: null,
+    },
+    {
+      id: 'mo-missouri-works',
+      name: 'Missouri Works',
+      scope: 'state',
+      city: null,
+      category: 'business',
+      agencyId: 'mo-ded',
+      summary:
+        'Missouri Works is the Department of Economic Development incentive for a business that expands or keeps jobs in Missouri. The program page says a for-profit or nonprofit business can ask for a proposal or file a notice of intent, and that benefits can retain state withholding tax on new jobs or, at higher job counts, provide a percentage of new payroll. The page lists minimums such as 2 new jobs and $100,000 in new private investment for Zone Works and Rural Works, 10 new jobs for Statewide Works, and 100 new jobs for Mega Works, with wage rules tied to the county average. Some industries, including gambling, food and drinking places, and storefront retail outside a third or fourth class county, are not eligible. The department decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A for-profit or nonprofit business that is not in an excluded industry on the Missouri Works page',
+        'A business that is not delinquent on unprotested taxes and has not filed for bankruptcy, unless the page\'s exception applies',
+        'A project that meets the job, investment, and wage minimum for Zone Works, Rural Works, Statewide Works, or Mega Works',
+      ],
+      applyUrl: 'https://ded.mo.gov/programs/business/missouri-works',
+      phone: '573-751-4539',
+    },
+    {
+      id: 'mo-job-centers',
+      name: 'Missouri Job Centers',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
+      agencyId: 'mo-dhewd',
+      summary:
+        'Missouri Job Centers, listed by the Department of Higher Education and Workforce Development, help people look for work, explore careers, and build workplace skills. The department\'s contact page says 888-728-5627 routes the caller to the nearest Job Center by area code. The Job Center decides which services a person can use. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person seeking help with a job search, career planning, or workplace skills through a Missouri Job Center',
+      ],
+      applyUrl: 'https://jobs.mo.gov/career-centers',
+      phone: '888-728-5627',
+    },
+    {
+      id: 'mo-vocational-rehabilitation',
+      name: 'Vocational Rehabilitation',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
       agencyId: 'mo-dese',
       summary:
-        'The Missouri Child Care Subsidy Program helps pay for child care so a parent can work, look for work, attend job training, or go to school. Families apply in the Child Care Subsidy Parent Portal. The Childhood Resource and Referral Call Center can help with the application. This is a screening draft, not an eligibility decision.',
+        'Missouri Vocational Rehabilitation helps people with disabilities prepare for, find, and keep work. The vocational rehabilitation FAQ says a person must have a physical or mental impairment that is a barrier to employment and must need vocational rehabilitation services to work. A counselor decides eligibility and, with the person, writes an individualized plan for employment. Services can include counseling, training, assistive devices, tools, and job placement. Depending on income and resources, the person may have to pay part of the cost. The vocational rehabilitation office decides who qualifies. This is a screening draft, not an eligibility decision.',
       whoMayQualify: [
-        'A child from birth to age 13, or a child with special needs, or a child receiving protective services',
-        'The family needs child care to work, search for work, attend job training, or attend school',
-        'Household income is at or below 150% of the federal poverty level',
+        'A person of working age with a physical or mental impairment that creates a barrier to employment',
+        'A person who needs vocational rehabilitation services to reach employment',
+        'A person with a valid work permit, if not a U.S. citizen, as the FAQ states',
       ],
-      applyUrl: 'https://childcare.mo.gov/parent/s/programs',
-      phone: '573-415-8605',
+      applyUrl: 'https://dese.mo.gov/adult-learning-rehabilitation-services/vocational-rehabilitation',
+      phone: '877-222-8963',
+    },
+    {
+      id: 'mo-independent-living',
+      name: 'Centers for Independent Living',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
+      agencyId: 'mo-dese',
+      summary:
+        'The Department of Elementary and Secondary Education funds 21 Centers for Independent Living for people with disabilities. The independent living page says each center offers peer counseling, advocacy, information and referral, independent living skills training, and help moving from a nursing home or other institution into the community, or help for a young person moving to adult life. Centers may also help with housing, transportation, and education. The center decides which services it can provide. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person with a disability seeking independent living services from a Missouri Center for Independent Living',
+      ],
+      applyUrl: 'https://dese.mo.gov/adult-learning-rehabilitation-services/independent-living',
+      phone: '877-222-8963',
+    },
+    {
+      id: 'mo-veterans-service',
+      name: 'Veterans Service Officers',
+      scope: 'state',
+      city: null,
+      category: 'veterans',
+      agencyId: 'mo-mvc',
+      summary:
+        'The Missouri Veterans Commission says accredited Veterans Service Officers help veterans and dependents file claims for VA and state veterans benefits, including compensation, pension, education, burial, survivor benefits, health-care eligibility, and VA home-loan help. Offices are in almost every county. The service program page lists the program director at 573-522-1403 and a locator for local officers. The VA decides federal claims. The commission decides state services. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A veteran, or a dependent or survivor, seeking help with VA or Missouri veterans benefits',
+      ],
+      applyUrl: 'https://mvc.dps.mo.gov/service/',
+      phone: '573-522-1403',
+    },
+    {
+      id: 'mo-veterans-homes',
+      name: 'Missouri Veterans Homes',
+      scope: 'state',
+      city: null,
+      category: 'veterans',
+      agencyId: 'mo-mvc',
+      summary:
+        'Missouri Veterans Homes provide 24-hour skilled nursing care for veterans. The admissions page says the 2026 monthly rate is $2,773, adjusted each year, and that a hardship request can be filed with the first-choice home if the rate is not affordable. An applicant must meet VA veteran status, have lived in Missouri for 180 consecutive days immediately before applying, not be on a sex-offender registry, not have a disqualifying felony history, and have a physician\'s statement that 24-hour skilled nursing is required. The home\'s admission team decides. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A veteran who meets the VA veteran-status criteria',
+        'A Missouri resident for 180 consecutive days immediately before the application',
+        'A veteran with physician documentation of a need for 24-hour skilled nursing care',
+        'A veteran the home has the resources to care for, and who is not barred by the registry or felony rules on the admissions page',
+      ],
+      applyUrl: 'https://mvc.dps.mo.gov/homes/admissions/',
+      phone: null,
+    },
+    {
+      id: 'mo-homeless-veterans',
+      name: 'Homeless Veterans Assistance',
+      scope: 'state',
+      city: null,
+      category: 'veterans',
+      agencyId: 'mo-mvc',
+      summary:
+        'The Missouri Veterans Commission benefits guide says each VA medical center in Missouri has a homeless veterans coordinator, and it publishes the national VA homeless veterans line at 877-424-3838 for veterans who are homeless or at risk. The guide says the line is free and available all day. The VA decides what housing help is available. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A veteran who is homeless or at risk of homelessness',
+        'The family of a homeless veteran, as the commission\'s benefits guide describes the national line',
+      ],
+      applyUrl: 'https://mvc.dps.mo.gov/docs/veterans-benefits-guide.pdf',
+      phone: '877-424-3838',
+    },
+    {
+      id: 'mo-crime-victims',
+      name: 'Crime Victims\' Compensation',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'mo-dps',
+      summary:
+        'The Department of Public Safety Crime Victims\' Compensation Program can help pay crime-related costs for people who sustained traumatic physical, emotional, or mental injury from certain violent crimes. The program page says it is a payor of last resort and only considers expenses not covered by insurance, restitution, a civil lawsuit, or similar sources. The victim, an immediate family member, a survivor, or the victim\'s lawyer files the online application. Hospitals cannot file for a patient. The department decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person who sustained a traumatic injury from a violent crime covered by the program',
+        'An immediate family member, survivor, or the victim\'s legal counsel, filing for the victim',
+      ],
+      applyUrl: 'https://dps.mo.gov/dir/programs/cvc/crime-victims-compensation.php',
+      phone: '573-526-6006',
+    },
+    {
+      id: 'mo-legal-services',
+      name: 'Missouri Legal Services',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
+      agencyId: 'mo-dss',
+      summary:
+        'The Department of Social Services Missouri Resource Guide says Missouri Legal Services provides free legal help and lists 800-444-0514 for eastern Missouri, 816-474-6750 for western Missouri, 800-568-4931 for mid-Missouri, and 800-444-4863 for southern Missouri. The guide also lists Missouri Free Legal Answers for civil questions. The legal aid program decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person who needs free civil legal help and contacts the Missouri Legal Services office for that region, as the Department of Social Services resource guide describes',
+      ],
+      applyUrl: 'https://dss.mo.gov/sites/mydss/files/media/pdf/2026/04/missouri-resource-guide-3steps_0.pdf',
+      phone: '800-444-0514',
+    },
+    {
+      id: 'mo-domestic-violence-services',
+      name: 'Domestic Violence Shelter and Victim Services',
+      scope: 'state',
+      city: null,
+      category: 'shelter',
+      agencyId: 'mo-dss',
+      summary:
+        'The Department of Social Services community programs page says state domestic-violence funding pays for shelters, crisis intervention, case management, and court and hospital advocacy for victims of domestic violence or sexual abuse. The page lists the National Domestic Violence Hotline at 800-799-7233 and the National Sexual Assault Hotline at 800-656-4673. The local program decides whether it can shelter or serve someone. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person who is a victim of domestic violence or sexual abuse',
+      ],
+      applyUrl: 'https://dss.mo.gov/community-programs',
+      phone: '800-799-7233',
+    },
+    {
+      id: 'mo-alternatives-to-abortion',
+      name: 'Alternatives to Abortion',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'mo-dss',
+      summary:
+        'The Department of Social Services community programs page says Alternatives to Abortion helps pregnant women learn about local services and provides services and counseling. The page says the help is for pregnant women at or below 185 percent of the federal poverty level. The page does not publish one statewide application phone. The local provider decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A pregnant woman at or below 185 percent of the federal poverty level, as the community programs page states',
+      ],
+      applyUrl: 'https://dss.mo.gov/community-programs',
+      phone: null,
+    },
+    {
+      id: 'mo-nemt',
+      name: 'Non-Emergency Medical Transportation',
+      scope: 'state',
+      city: null,
+      category: 'community',
+      agencyId: 'mo-dss',
+      summary:
+        'Non-emergency medical transportation can take an eligible MO HealthNet participant to a covered appointment, or help with gas if that ride is approved ahead of time. The participant FAQ says fee-for-service participants call 866-269-5927 at least three days before a routine appointment, and that managed-care members use the number on the health plan card. The FAQ says rides are not for emergencies. The transportation broker or health plan decides the ride. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person who has MO HealthNet or MO HealthNet managed care on the day of the appointment',
+        'A person going to a covered service with a provider that accepts that coverage',
+        'A person whose benefit package includes non-emergency medical transportation',
+      ],
+      applyUrl: 'https://dss.mo.gov/non-emergency-medical-transportation-nemt-faqs-participants',
+      phone: '866-269-5927',
     },
     {
       id: 'kc-water-services-fund',
@@ -183,7 +1144,7 @@ const catalog = {
       category: 'utilities',
       agencyId: 'kc-water',
       summary:
-        'KC Water publishes a bill-payment fund run with the Mid America Assistance Coalition and local social-service agencies. Funds are first-come, first-served. The city points customers to the KC Water Services Fund FAQ for eligibility. KC Water does not process the application itself. This is a screening draft, not an eligibility decision.',
+        'KC Water publishes a bill-payment fund run with the Mid America Assistance Coalition and local social-service agencies. Funds are first-come, first-served. The city points customers to the KC Water Services Fund FAQ for eligibility. KC Water does not process the application itself. This is a screening draft, not an eligibility decision. The fund decides who qualifies.',
       whoMayQualify: [
         'KC Water customers who need help paying a water bill',
         'The account is in the customer\'s name, or the customer is an authorized user, according to the fund FAQ the city links',
@@ -194,6 +1155,40 @@ const catalog = {
       phone: '816-513-1313',
     },
     {
+      id: 'kc-lead-safe',
+      name: 'Lead Safe KC',
+      scope: 'city',
+      city: 'Kansas City',
+      category: 'housing',
+      agencyId: 'kc-health',
+      summary:
+        'Lead Safe KC, run by the Kansas City Health Department, tests pre-1978 homes for lead paint and can pay for lead repairs. The department page says homeowner repairs are free and that a rental owner pays 25 percent of the repair cost. The 2026 income guidelines on that page say family income must be less than $63,500 for one person and less than $90,700 for four people, and the page lists the other household sizes. The health department decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'An owner who lives in a Kansas City, Missouri home built before 1978',
+        'A household with a child under 6 who lives in or visits the home, or a pregnant occupant',
+        'Family income under the 2026 guidelines on the Childhood Lead Poisoning Prevention page',
+        'A landlord of a pre-1978 Kansas City rental with a lower-income tenant, under the landlord rules on that page',
+      ],
+      applyUrl: 'https://www.kcmo.gov/city-hall/departments/health/lead-poisoning',
+      phone: '816-513-6048',
+    },
+    {
+      id: 'kc-tenant-assistance',
+      name: 'Kansas City Tenant Assistance Referrals',
+      scope: 'city',
+      city: 'Kansas City',
+      category: 'housing',
+      agencyId: 'kc-housing',
+      summary:
+        'The Kansas City Housing and Community Development tenant page lists the city Rental Housing Assistance Unit at 816-513-8434 for information about rental and utility assistance and legal help in an eviction. The same page names local providers for homelessness prevention, rapid rehousing, rental arrears, and shelter, and publishes each provider\'s phone. The city unit gives information. Each listed provider decides who it can help. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A Kansas City tenant who needs information about rental assistance, utility assistance, or eviction',
+        'A person seeking homelessness prevention, rapid rehousing, or shelter from a provider the city page lists',
+      ],
+      applyUrl: 'https://www.kcmo.gov/city-hall/housing/tenant-resources/assistance-providers-for-tenants',
+      phone: '816-513-8434',
+    },
+    {
       id: 'stl-impacted-tenants-fund',
       name: 'Impacted Tenants Fund',
       scope: 'city',
@@ -201,7 +1196,7 @@ const catalog = {
       category: 'housing',
       agencyId: 'stl-human-services',
       summary:
-        'The City of St. Louis Department of Human Services, with Employment Connection, offers one-time help equal to one month of rent at the HUD fair-market rent for the unit being left. It is for renters displaced by a city condemnation or by the May 16 tornado, not general rent relief. Applications are first-come, first-served. This is a screening draft, not an eligibility decision.',
+        'The City of St. Louis Department of Human Services, with Employment Connection, offers one-time help equal to one month of rent at the HUD fair-market rent for the unit being left. It is for renters displaced by a city condemnation or by the May 16 tornado, not general rent relief. Applications are first-come, first-served. This is a screening draft, not an eligibility decision. The Department of Human Services decides who qualifies.',
       whoMayQualify: [
         'Renters who live in the City of St. Louis',
         'Renters forced to relocate because the City Building Division condemned the rented unit since January 1, 2025',
@@ -211,6 +1206,38 @@ const catalog = {
       phone: '314-333-5627',
     },
     {
+      id: 'stl-healthy-home-repair',
+      name: 'Healthy Home Repair',
+      scope: 'city',
+      city: 'St. Louis',
+      category: 'housing',
+      agencyId: 'stl-cda',
+      summary:
+        'The St. Louis Community Development Administration offers Healthy Home Repair for health and safety repairs in owner-occupied homes. The enrollment page says the owner must have lived in the home at least two years, have clear title, and be current on taxes and the mortgage. That page lists annual income limits of $56,250 for one person and $80,350 for four people, with a full table through eight people. The program overview page publishes a separate 2024 moderate-income table of $62,400 for one person and $89,100 for four people, and a 120 percent table for tornado-related assistance of $93,600 for one person and $133,650 for four people. The city decides which limit applies and who qualifies. Call 314-657-3888 to join the waiting list. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A homeowner who lives in the City of St. Louis and has owned and occupied the home for at least two years',
+        'An owner with clear title who is current on real-estate taxes and mortgage payments',
+        'A household within the income limit the Community Development Administration applies from its published tables',
+      ],
+      applyUrl: 'https://www.stlouis-mo.gov/government/departments/community-development/enroll-healthy-home-repair.cfm',
+      phone: '314-657-3888',
+    },
+    {
+      id: 'stl-emergency-shelter',
+      name: 'St. Louis Emergency Shelter Referrals',
+      scope: 'city',
+      city: 'St. Louis',
+      category: 'shelter',
+      agencyId: 'stl-human-services',
+      summary:
+        'The City of St. Louis housing-help page says a person who needs shelter immediately can call United Way at 211 or 800-427-4626. The page names local emergency and transitional shelters, including St. Patrick Center, City Hope St. Louis, and Gateway 180, and publishes their phones. The shelter decides whether a bed is available. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'A person in St. Louis who needs emergency, temporary, or transitional shelter',
+      ],
+      applyUrl: 'https://www.stlouis-mo.gov/live-work/community/help/housing.cfm',
+      phone: '800-427-4626',
+    },
+    {
       id: 'springfield-down-payment-assistance',
       name: 'Down Payment Assistance',
       scope: 'city',
@@ -218,7 +1245,7 @@ const catalog = {
       category: 'housing',
       agencyId: 'springfield-planning',
       summary:
-        'The City of Springfield offers a deferred, no-interest down-payment and closing-cost loan of up to $9,000 for a primary home inside the city limits. The loan is forgiven over ten years if the buyer keeps it as a primary residence. Buyers need a qualified first mortgage. This is a screening draft, not an eligibility decision.',
+        'The City of Springfield offers a deferred, no-interest down-payment and closing-cost loan of up to $9,000 for a primary home inside the city limits. The loan is forgiven over ten years if the buyer keeps it as a primary residence. Buyers need a qualified first mortgage. This is a screening draft, not an eligibility decision. The Planning and Development Department decides who qualifies.',
       whoMayQualify: [
         'First-time home buyers, or certain displaced persons, purchasing a primary residence',
         'The home is inside the Springfield city limits and the purchase price does not exceed $214,000',
@@ -227,6 +1254,23 @@ const catalog = {
       ],
       applyUrl: 'https://www.springfieldmo.gov/685/Down-Payment-Assistance/',
       phone: '417-864-1098',
+    },
+    {
+      id: 'springfield-sewer-connection',
+      name: 'Sewer Connection Assistance',
+      scope: 'city',
+      city: 'Springfield',
+      category: 'housing',
+      agencyId: 'springfield-planning',
+      summary:
+        'Springfield\'s Planning and Development Department offers a deferred no-interest loan to connect a house to the sanitary sewer, and a grant toward the sewer assessment, for low- and moderate-income owner-occupants. The sewer connection page says the department makes the final eligibility decision using household size and an income schedule, and that liquid assets cannot exceed $20,000 if the head of household is under 62, or $40,000 if the head of household is 62 or older. The loan is due when the property is sold. The department decides who qualifies. This is a screening draft, not an eligibility decision.',
+      whoMayQualify: [
+        'An owner who occupies the property to be connected, inside Springfield',
+        'A household within the income schedule the Planning and Development Department uses',
+        'A household whose liquid assets do not exceed the limit on the sewer connection page',
+      ],
+      applyUrl: 'https://www.springfieldmo.gov/692/Sewer-Connection-Assistance-Program',
+      phone: '417-864-1031',
     },
   ],
 };
