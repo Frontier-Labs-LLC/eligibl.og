@@ -1,13 +1,13 @@
 /**
  * Arizona (AZ) benefits screening catalog.
- * Official names, phones, and URLs were checked on 2026-12-13.
+ * Official names, phones, and URLs were checked on 2026-12-15.
  * Screening draft. The agency decides eligibility.
  */
 
-const azCatalog = {
+const catalog = {
   stateCode: 'AZ',
   stateName: 'Arizona',
-  drafted: '2026-12-13',
+  drafted: '2026-12-15',
   agencies: [
     {
       id: 'az-ahcccs',
@@ -26,6 +26,70 @@ const azCatalog = {
       phone: '1-855-432-7587',
     },
     {
+      id: 'az-adhs',
+      name: 'Arizona Department of Health Services',
+      scope: 'state',
+      city: null,
+      website: 'https://www.azdhs.gov/',
+      phone: '602-542-1025',
+    },
+    {
+      id: 'az-adoh',
+      name: 'Arizona Department of Housing',
+      scope: 'state',
+      city: null,
+      website: 'https://housing.az.gov/',
+      phone: '602-771-1000',
+    },
+    {
+      id: 'az-ador',
+      name: 'Arizona Department of Revenue',
+      scope: 'state',
+      city: null,
+      website: 'https://azdor.gov/',
+      phone: null,
+    },
+    {
+      id: 'az-advs',
+      name: 'Arizona Department of Veterans\' Services',
+      scope: 'state',
+      city: null,
+      website: 'https://dvs.az.gov/',
+      phone: '602-535-1215',
+    },
+    {
+      id: 'az-abor',
+      name: 'Arizona Board of Regents',
+      scope: 'state',
+      city: null,
+      website: 'https://www.azregents.edu/',
+      phone: '602-229-2500',
+    },
+    {
+      id: 'az-acjc',
+      name: 'Arizona Criminal Justice Commission',
+      scope: 'state',
+      city: null,
+      website: 'https://www.azcjc.gov/',
+      phone: null,
+    },
+    {
+      id: 'az-ftf',
+      name: 'First Things First',
+      scope: 'state',
+      city: null,
+      website: 'https://www.firstthingsfirst.org/',
+      phone: null,
+    },
+    {
+      id: 'az-valley-metro',
+      name: 'Valley Metro',
+      scope: 'state',
+      city: null,
+      website: 'https://www.valleymetro.org/',
+      phone: null,
+    },
+    {
       id: 'az-phoenix-human-services',
       name: 'City of Phoenix Human Services Department',
       scope: 'city',
@@ -42,6 +106,22 @@ const azCatalog = {
       phone: '602-262-6794',
     },
     {
+      id: 'az-phoenix-nsd',
+      name: 'City of Phoenix Neighborhood Services Department',
+      scope: 'city',
+      city: 'Phoenix',
+      website: 'https://www.phoenix.gov/administration/departments/nsd/housing-repairs/housing-rehabilitation.html',
+      phone: '602-534-4444',
+    },
+    {
+      id: 'az-phoenix-ohs',
+      name: 'City of Phoenix Office of Homeless Solutions',
+      scope: 'city',
+      city: 'Phoenix',
+      website: 'https://www.phoenix.gov/administration/departments/homeless-solutions.html',
+      phone: null,
+    },
+    {
       id: 'az-tucson-housing',
       name: 'City of Tucson Housing and Community Development',
       scope: 'city',
@@ -50,12 +130,28 @@ const azCatalog = {
       phone: '520-791-4171',
     },
     {
+      id: 'az-tucson-water',
+      name: 'Tucson Water',
+      scope: 'city',
+      city: 'Tucson',
+      website: 'https://www.tucsonaz.gov/Departments/Water/Your-Water-Bill/Financial-Assistance',
+      phone: '520-791-5443',
+    },
+    {
       id: 'az-mesa-housing',
       name: 'City of Mesa Housing and Community Development',
       scope: 'city',
       city: 'Mesa',
       website: 'https://www.mesaaz.gov/Resident-Resources/Housing',
       phone: '480-644-3536',
+    },
+    {
+      id: 'az-mesa-utilities',
+      name: 'City of Mesa Utilities',
+      scope: 'city',
+      city: 'Mesa',
+      website: 'https://www.mesaaz.gov/Utilities/Limited-Income-Senior-Rate-Program',
+      phone: '480-644-2221',
     },
     {
       id: 'az-chandler-housing',
@@ -75,7 +171,7 @@ const azCatalog = {
       category: 'healthcare',
       agencyId: 'az-ahcccs',
       summary:
-        'Arizona’s Medicaid program. AHCCCS pays for medical services for people who meet a coverage group and the income limit for that group. The AHCCCS eligibility chart effective February 1, 2026 lists income after deductions. Apply at Health-e-Arizona Plus or a DES Family Assistance office. An interview is not required for medical assistance.',
+        'Arizona’s Medicaid program. AHCCCS pays for medical services for people who meet a coverage group and the income limit for that group. The AHCCCS eligibility chart effective February 1, 2026 lists income after deductions. Apply at Health-e-Arizona Plus or a DES Family Assistance office. An interview is not required for medical assistance. This is a screening draft, not a decision. AHCCCS decides who qualifies.',
       whoMayQualify: [
         'Arizona residents who are U.S. citizens or qualified immigrants',
         'Children under 1, listed at 147% of the federal poverty level on the February 1, 2026 chart',
@@ -97,7 +193,7 @@ const azCatalog = {
       category: 'healthcare',
       agencyId: 'az-ahcccs',
       summary:
-        'Arizona’s Children’s Health Insurance Program for children under 19 who are not eligible for other AHCCCS coverage. The February 1, 2026 AHCCCS chart lists household income under 225% of the federal poverty level after deductions. The KidsCare page says monthly premiums are stopped until further notice. That same chart still lists a $10 to $70 monthly premium, so the current premium has to be confirmed with AHCCCS. Apply through Health-e-Arizona Plus.',
+        'Arizona’s Children’s Health Insurance Program for children under 19 who are not eligible for other AHCCCS coverage. The February 1, 2026 AHCCCS chart lists household income under 225% of the federal poverty level after deductions. The KidsCare page says monthly premiums are stopped until further notice. That same chart still lists a $10 to $70 monthly premium, so the current premium has to be confirmed with AHCCCS. Apply through Health-e-Arizona Plus. This is a screening draft, not a decision. AHCCCS decides who qualifies.',
       whoMayQualify: [
         'Arizona residents under age 19',
         'U.S. citizens or qualified immigrants who have a Social Security number or have applied for one',
@@ -116,7 +212,7 @@ const azCatalog = {
       category: 'food',
       agencyId: 'az-des',
       summary:
-        'Arizona’s Supplemental Nutrition Assistance Program, formerly called Food Stamps. Benefits help a household buy food. Apply at Health-e-Arizona Plus, or by mail, fax, or at a DES office. An interview is required. DES screens applications for emergency Nutrition Assistance, which can be issued within seven days when the household meets the emergency rules. DES says the way to know if a household qualifies is to apply.',
+        'Arizona’s Supplemental Nutrition Assistance Program, formerly called Food Stamps. Benefits help a household buy food. Apply at Health-e-Arizona Plus, or by mail, fax, or at a DES office. An interview is required. DES screens applications for emergency Nutrition Assistance, which can be issued within seven days when the household meets the emergency rules. DES says the way to know if a household qualifies is to apply. This is a screening draft, not a decision. DES decides who qualifies.',
       whoMayQualify: [
         'Arizona households that meet Nutrition Assistance income, resource, and citizenship or immigration rules',
         'Households that complete the required interview',
@@ -134,7 +230,7 @@ const azCatalog = {
       category: 'cash',
       agencyId: 'az-des',
       summary:
-        'Arizona’s Temporary Assistance for Needy Families program. It provides temporary cash help for families with children while adults meet work and personal-responsibility rules. Apply at Health-e-Arizona Plus. An interview is required. Health-e-Arizona Plus says Arizona limits Cash Assistance to 12 months in a lifetime unless the household qualifies for a hardship or an extension, and that a person who is eligible for a Tribal TANF program must receive that program instead.',
+        'Arizona’s Temporary Assistance for Needy Families program. It provides temporary cash help for families with children while adults meet work and personal-responsibility rules. Apply at Health-e-Arizona Plus. An interview is required. Health-e-Arizona Plus says Arizona limits Cash Assistance to 12 months in a lifetime unless the household qualifies for a hardship or an extension, and that a person who is eligible for a Tribal TANF program must receive that program instead. This is a screening draft, not a decision. DES decides who qualifies.',
       whoMayQualify: [
         'Arizona residents who are U.S. citizens or qualified noncitizens and are within the income limit',
         'A caretaker with a dependent child under 19 in the home',
@@ -153,7 +249,7 @@ const azCatalog = {
       category: 'utilities',
       agencyId: 'az-des',
       summary:
-        'Federally funded help, administered by DES, that can pay toward a household’s heating or cooling bill. Regular help and a separate crisis benefit are each limited to once in a 12-month period, and funding is first-come, first-served. DES says Power AZ funds are exhausted and that it cannot accept or process an application submitted after September 21, 2026. When the program is open, people apply through the A-to-Z Arizona portal or a paper application.',
+        'Federally funded help, administered by DES, that can pay toward a household’s heating or cooling bill. Regular help and a separate crisis benefit are each limited to once in a 12-month period, and funding is first-come, first-served. DES says Power AZ funds are exhausted and that it cannot accept or process an application submitted after September 21, 2026. When the program is open, people apply through the A-to-Z Arizona portal or a paper application. This is a screening draft, not a decision. DES decides who qualifies.',
       whoMayQualify: [
         'Households that need help paying an energy utility and meet citizenship or immigration requirements',
         'Households whose income is within the LIHEAP chart DES publishes',
@@ -171,7 +267,7 @@ const azCatalog = {
       category: 'childcare',
       agencyId: 'az-des',
       summary:
-        'DES pays a child care provider directly so a parent or guardian can work, attend school, or take part in another eligible activity. The family pays a copay based on family size and income, and the payment may not cover the full cost. DES has a waiting list for most families. As of December 11, 2026, DES reported 9,645 families and 15,934 children on that list. Apply or renew in the A-to-Z Arizona portal at desportal.az.gov.',
+        'DES pays a child care provider directly so a parent or guardian can work, attend school, or take part in another eligible activity. The family pays a copay based on family size and income, and the payment may not cover the full cost. DES has a waiting list for most families. As of December 11, 2026, DES reported 9,645 families and 15,934 children on that list. Apply or renew in the A-to-Z Arizona portal at desportal.az.gov. This is a screening draft, not a decision. DES decides who qualifies.',
       whoMayQualify: [
         'Families living in Arizona with children from birth through age 12 and income at or below 165% of the federal poverty level',
         'Parents or guardians who are working, in school, or in another activity DES counts',
@@ -184,6 +280,672 @@ const azCatalog = {
       phone: '1-833-947-6396',
     },
     {
+      id: 'az-well-woman',
+      name: 'Well Woman HealthCheck Program',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'az-adhs',
+      summary:
+        'Arizona\'s breast and cervical cancer screening program, run by the Arizona Department of Health Services as part of the CDC National Breast and Cervical Cancer Early Detection Program. The ADHS breast cancer screening page says uninsured or under-insured patients ages 40 to 65, and symptomatic patients ages 21 and older, can receive free clinical breast exams and mammograms, and that diagnostic tests can be covered after screening. The Arizona Cancer Control Plan says the program also helps with Pap tests and pelvic exams and can help connect uninsured women who are diagnosed with breast or cervical cancer to AHCCCS treatment. The AHCCCS Breast and Cervical Cancer Treatment page says screening under that CDC program has an income limit of 250% of the federal poverty level. This is a screening draft, not a decision. ADHS decides who can be screened.',
+      whoMayQualify: [
+        'Uninsured or under-insured patients ages 40 to 65 for breast screening, as the ADHS breast cancer screening page describes',
+        'Symptomatic patients ages 21 and older who are uninsured or under-insured, as that same page describes',
+        'Low-income, uninsured, and underinsured women seeking breast or cervical screening, as the Arizona Cancer Control Plan describes the program',
+      ],
+      applyUrl: 'https://www.azdhs.gov/prevention/chronic-disease/cancer-prevention-control/breast-cancer-screening-and-awareness/index.php',
+      phone: null,
+    },
+    {
+      id: 'az-bcctp',
+      name: 'Breast and Cervical Cancer Treatment Program',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'az-ahcccs',
+      summary:
+        'AHCCCS treatment coverage for a woman diagnosed with breast or cervical cancer, or a precancerous cervical lesion, through the Well Woman HealthCheck Program, the Hopi Women\'s Health Program, the Navajo Nation Breast and Cervical Cancer Prevention Program, or, for screening and diagnosis on or after August 2, 2012, an Arizona licensed provider recognized by Well Woman HealthCheck. The AHCCCS page "Women Who Want Screening for Breast or Cervical Cancer" says there is no Medicaid eligibility income limit for this treatment program, and that the requirement is screening under the CDC Breast and Cervical Cancer Early Detection program, which has an income limit of 250% of the federal poverty level. This is a screening draft, not a decision. AHCCCS decides who qualifies.',
+      whoMayQualify: [
+        'A woman screened and diagnosed through Well Woman HealthCheck, the Hopi program, or the Navajo Nation program',
+        'A woman whose screening and diagnosis on or after August 2, 2012 came from an Arizona licensed provider recognized by Well Woman HealthCheck',
+        'Applicants who meet the CDC screening-program rules the AHCCCS page describes, including the 250% federal poverty level screening limit',
+      ],
+      applyUrl: 'https://www.azahcccs.gov/Members/GetCovered/Categories/femalecancer.html',
+      phone: '1-800-654-8713',
+    },
+    {
+      id: 'az-adap',
+      name: 'AIDS Drug Assistance Program',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'az-adhs',
+      summary:
+        'ADHS help with HIV medications and related Ryan White care. The ADHS Joint Ryan White and ADAP eligibility policy says household income must be at or below 400% of the federal poverty level for Ryan White Part A, Part B, and ADAP, and that the person must have proof of an HIV diagnosis and Arizona residency. That policy says Part B clients must live outside Maricopa and Pinal counties, and that people under 150% of the federal poverty level must be screened for AHCCCS. The ADAP formulary updated October 26, 2026 lists 602-364-3610 and 1-800-334-1540 as ADAP contact numbers. This is a screening draft, not a decision. ADHS decides who qualifies.',
+      whoMayQualify: [
+        'Arizona residents with documented HIV',
+        'Households at or below 400% of the federal poverty level, as the ADHS eligibility policy states for ADAP and Ryan White Parts A and B',
+        'Part B applicants who live outside Maricopa and Pinal counties, as that policy states',
+        'Applicants under 150% of the federal poverty level who are screened for AHCCCS and other payers',
+      ],
+      applyUrl: 'https://www.azdhs.gov/preparedness/bureau-of-infectious-disease-and-services/hiv-hepatitis-c-services/index.php',
+      phone: '1-800-334-1540',
+    },
+    {
+      id: 'az-altcs',
+      name: 'Arizona Long Term Care System (ALTCS)',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'az-ahcccs',
+      summary:
+        'AHCCCS long-term care coverage for people who need a nursing-facility level of care because of age, a physical disability, or an intellectual or developmental disability. Services can be in a facility or at home. The AHCCCS ALTCS page says people who qualify do not have to live in a nursing home. The "Filing an Application for ALTCS" sheet, DE-828 revised December 2025, says a single applicant\'s countable resources cannot be more than $2,000 and the gross monthly income limit is $2,982 effective January 1, 2026. The February 1, 2026 AHCCCS eligibility chart lists the same long-term care figures. A share of cost may apply. Apply in Health-e-Arizona Plus or by calling ALTCS. This is a screening draft, not a decision. AHCCCS decides who qualifies.',
+      whoMayQualify: [
+        'Arizona residents who are citizens or qualified immigrants and have a Social Security number or have applied for one',
+        'People who need a nursing-home level of care, as AHCCCS determines it',
+        'People who live in an approved setting, such as their own home or an AHCCCS-certified nursing or assisted-living facility',
+        'Single applicants within the $2,000 resource limit and $2,982 gross monthly income limit on DE-828 and the February 1, 2026 chart',
+        'Married applicants, who DE-828 says should ask about community-spouse rules',
+      ],
+      applyUrl: 'https://www.azahcccs.gov/Members/GetCovered/Categories/ALTCS.html',
+      phone: '1-888-621-6880',
+    },
+    {
+      id: 'az-medicare-savings',
+      name: 'Medicare Savings Program',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'az-ahcccs',
+      summary:
+        'AHCCCS help paying Medicare costs. The AHCCCS page "Help with Paying Medicare Costs Only" says a person under the first income table can have Medicare Part A and Part B premiums, copayments, and deductibles paid. That table, effective February 1, 2026, lists $1,330 gross monthly income for the applicant only and $1,804 for the applicant and spouse. The same page says a person over that table but under a second table may qualify to have only the Part B premium paid. The second table lists $1,796 for the applicant only and $2,435 for the applicant and spouse. The page says AHCCCS may subtract an amount for work expenses. This is a screening draft, not a decision. AHCCCS decides who qualifies.',
+      whoMayQualify: [
+        'Arizona residents who are U.S. citizens or qualified immigrants',
+        'People who have a Social Security number or have applied for one',
+        'People entitled to Medicare Part A',
+        'People under the February 1, 2026 gross monthly income tables on the AHCCCS Medicare costs page',
+      ],
+      applyUrl: 'https://www.azahcccs.gov/Members/GetCovered/Categories/Medicare.html',
+      phone: '1-800-654-8713',
+    },
+    {
+      id: 'az-ship',
+      name: 'State Health Insurance Assistance Program (SHIP)',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'az-des',
+      summary:
+        'Free Medicare counseling from the DES Division of Aging and Adult Services. The DES Medicare Assistance page says SHIP helps Medicare beneficiaries, their families, and caregivers compare plans and understand benefits, and that it is not affiliated with the insurance industry. That page also says people with Medicare and limited income and resources may be able to get help paying the Medicare premium and prescription, doctor, and hospital costs. SHIP counselors can explain those programs. Medicare, AHCCCS, and Social Security decide the benefit. This is a screening draft, not a decision. DES decides what counseling it can give.',
+      whoMayQualify: [
+        'People with Medicare',
+        'Families and caregivers of a person with Medicare',
+        'People who want unbiased help comparing Medicare coverage',
+      ],
+      applyUrl: 'https://des.az.gov/medicare-assistance',
+      phone: '1-800-432-4040',
+    },
+    {
+      id: 'az-crisis-services',
+      name: 'Arizona Crisis Services',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'az-ahcccs',
+      summary:
+        'Behavioral health crisis help that AHCCCS says is available to any Arizona resident, whether or not the person has health insurance. The AHCCCS crisis page lists 24-hour phone lines, mobile teams, and facility-based crisis stabilization, including access to medication-assisted treatment. The statewide line on that page is 1-844-534-4673, and the page also lists 988. This is a screening draft, not a decision. The crisis provider decides the response.',
+      whoMayQualify: [
+        'Any Arizona resident in a behavioral health crisis, with or without insurance, as the AHCCCS crisis page states',
+      ],
+      applyUrl: 'https://www.azahcccs.gov/BehavioralHealth/crisis.html',
+      phone: '1-844-534-4673',
+    },
+    {
+      id: 'az-ddd',
+      name: 'Division of Developmental Disabilities',
+      scope: 'state',
+      city: null,
+      category: 'healthcare',
+      agencyId: 'az-des',
+      summary:
+        'DES services for people with developmental disabilities. The DES "Determine Eligibility" page says services depend on age and on federal eligibility rules. It says a person age 3 to 6 must voluntarily apply, live in Arizona, and have or be at risk for autism, cerebral palsy, intellectual disability, epilepsy, or Down syndrome, and it lists other accepted conditions. It says a person age 6 or older must voluntarily apply, live in Arizona, have a qualifying disability that developed before age 18 and is likely to continue, and have significant limits in daily-life skills. Children from birth to age 3 are referred to early intervention. This is a screening draft, not a decision. DES decides who qualifies.',
+      whoMayQualify: [
+        'Arizona residents who voluntarily apply',
+        'Children age 3 to 6 with or at risk for a qualifying developmental disability listed on the DES eligibility page',
+        'People age 6 or older with a qualifying disability that began before age 18 and with significant daily-life limits, as that page describes',
+        'Children from birth to age 3, who the page says start through the early intervention referral',
+      ],
+      applyUrl: 'https://des.az.gov/services/disabilities/developmental-disabilities/determine-eligibility',
+      phone: '1-844-770-9500',
+    },
+    {
+      id: 'az-azeip',
+      name: 'Arizona Early Intervention Program (AzEIP)',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'az-des',
+      summary:
+        'Arizona\'s Part C early intervention system for families of infants and toddlers. The DES AzEIP page says it supports children from birth to age 3 who have disabilities or delays, and that families can refer a child by phone at (888) 592-0140. The page says to call if there is a concern about how a child plays, learns, communicates, moves, sees, or hears. This is a screening draft, not a decision. AzEIP decides who is eligible.',
+      whoMayQualify: [
+        'Infants and toddlers under age 3',
+        'Children with a disability or developmental delay, as the DES AzEIP page describes',
+        'Families who are concerned a child is not meeting developmental milestones',
+      ],
+      applyUrl: 'https://des.az.gov/azeip',
+      phone: '888-592-0140',
+    },
+    {
+      id: 'az-wic',
+      name: 'Arizona WIC',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'az-adhs',
+      summary:
+        'Nutrition education, breastfeeding support, and food benefits from the Arizona Department of Health Services. The ADHS WIC page says WIC serves pregnant, breastfeeding, and postpartum women, infants, and children under age 5, and that fathers, grandparents, foster parents, and other guardians can apply for a child. The Arizona WIC policy manual, Chapter 2, Certification, says income is assessed at certification and that KidsCare does not make someone automatically income-eligible because that coverage can be above 185% of the federal poverty guidelines. The same chapter says an applicant can be adjunctively income-eligible with proof of SNAP, AHCCCS Title XIX, TANF, Section 8, or FDPIR. Call 1-800-252-5942 or find a clinic. This is a screening draft, not a decision. ADHS decides who qualifies.',
+      whoMayQualify: [
+        'Pregnant, breastfeeding, and postpartum women',
+        'Infants and children under age 5',
+        'Parents and guardians applying for a child, including fathers, grandparents, and foster parents',
+        'Households within the WIC income standard, or adjunctively eligible through a program named in Chapter 2 of the WIC policy manual',
+      ],
+      applyUrl: 'https://www.azdhs.gov/prevention/azwic/',
+      phone: '1-800-252-5942',
+    },
+    {
+      id: 'az-sfmnp',
+      name: 'Senior Farmers Market Nutrition Program',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'az-des',
+      summary:
+        'DES vouchers for Arizona-grown fruits, vegetables, and herbs. The DES Senior Farmers Market Nutrition Program page says a person must be at least 60, with income at or below 185% of the poverty guidelines, or must be in the Commodity Senior Food Program. That page says a qualifying senior may receive one $50 booklet of ten $5 vouchers once a year, first come, first served, and that vouchers are valid until November 15 of the year they are issued. The page\'s income table lists a maximum gross monthly income of $2,096 for a household of one and $2,823 for a household of two, and it lists larger households. Pickup is at authorized markets between February 15 and September 30. This is a screening draft, not a decision. DES decides who qualifies.',
+      whoMayQualify: [
+        'People at least 60 years old',
+        'People with income at or below 185% of the poverty guidelines on the DES senior farmers market page, or people already in the Commodity Senior Food Program',
+      ],
+      applyUrl: 'https://des.az.gov/senior-farmers-markets',
+      phone: null,
+    },
+    {
+      id: 'az-wic-fmnp',
+      name: 'WIC Farmers Market Nutrition Program',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'az-des',
+      summary:
+        'Farmers market vouchers for families already on WIC. The DES WIC Farmers Market Nutrition Program page says this federal program is for low-income families who are current WIC participants and are currently receiving benefits, and that the vouchers are for fresh fruits and vegetables. This is a screening draft, not a decision. DES decides who can receive vouchers.',
+      whoMayQualify: [
+        'Current Arizona WIC participants who are receiving WIC benefits',
+      ],
+      applyUrl: 'https://des.az.gov/wic-farmers-markets',
+      phone: null,
+    },
+    {
+      id: 'az-csfp',
+      name: 'Commodity Senior Food Program',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'az-des',
+      summary:
+        'A monthly USDA food package for older adults, also called the Commodity Supplemental Food Program or Food Plus. The DES Commodity Senior Food Program page says a person must live in Arizona, be at least 60, and have household income that does not exceed 130% of the federal poverty level. That page\'s table lists $20,748 a year, or $1,729 a month, for a household of one, and it lists larger households. The page says participation is limited and a new applicant may be wait-listed, and that packages are picked up at a distribution site with photo identification. This is a screening draft, not a decision. DES decides who qualifies.',
+      whoMayQualify: [
+        'Arizona residents at least 60 years old',
+        'Households that do not exceed 130% of the federal poverty level on the DES Commodity Senior Food Program table',
+      ],
+      applyUrl: 'https://des.az.gov/senior-food-program',
+      phone: null,
+    },
+    {
+      id: 'az-double-up',
+      name: 'Double Up Food Bucks',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'az-des',
+      summary:
+        'Extra Arizona-grown fruits and vegetables for people already receiving Nutrition Assistance. The DES Double Up Food Bucks page says spend $1 on eligible food with a Quest or EBT card and get $1 for Arizona-grown fruits and vegetables, up to $20 a day. That page says there is no separate application. Ask at a participating farmers market booth or grocery or corner store. This is a screening draft, not a decision. DES decides Nutrition Assistance, and the participating site decides how the match is given.',
+      whoMayQualify: [
+        'People who already qualify for Nutrition Assistance, as the DES Double Up Food Bucks page states',
+      ],
+      applyUrl: 'https://des.az.gov/double-food-bucks',
+      phone: null,
+    },
+    {
+      id: 'az-sun-bucks',
+      name: 'SUN Bucks',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'az-des',
+      summary:
+        'Summer grocery benefits for school-age children, run by the Arizona Department of Education with DES. The DES SUN Bucks page says eligible students receive a one-time payment of $120 when they lose access to free or reduced-price school meals during summer. The page says Summer 2026 benefits for the 2025-2026 school year are issued in June for students who are eligible. The hotline on that page is 1-833-648-4406. This is a screening draft, not a decision. DES decides who qualifies.',
+      whoMayQualify: [
+        'School-age children in low-income families who lose free or reduced-price school meals when school is closed, as the DES SUN Bucks page describes',
+      ],
+      applyUrl: 'https://des.az.gov/SUNBucks',
+      phone: '1-833-648-4406',
+    },
+    {
+      id: 'az-summer-meals',
+      name: 'Summer Food Service Program',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'az-adhs',
+      summary:
+        'Free summer meals for children at participating schools and community sites. The AZ Health Zone page, on an Arizona Department of Health Services site, says all Arizona kids and teens ages 18 and under can get a free meal and that no application or paperwork is required. The child must be present. Sites vary on whether they serve breakfast, lunch, dinner, or a snack. This is a screening draft, not a decision. The site sponsor decides meal service.',
+      whoMayQualify: [
+        'Children and teens ages 18 and under in Arizona, as the AZ Health Zone summer meals page states',
+      ],
+      applyUrl: 'https://azhealthzone.azdhs.gov/freesummermeals/',
+      phone: null,
+    },
+    {
+      id: 'az-hunger-hotline',
+      name: 'Arizona Hunger Hotline',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'az-adhs',
+      summary:
+        'The phone line the AZ Health Zone summer meals page publishes for food assistance now. That Arizona Department of Health Services page lists 602-528-3434 and 1-800-445-1914. The hotline connects people to local food help, which can include food banks. This is a screening draft, not a decision. The local food provider decides what it can give.',
+      whoMayQualify: [
+        'People in Arizona who need food assistance now and call the number published on the AZ Health Zone page',
+      ],
+      applyUrl: 'https://azhealthzone.azdhs.gov/freesummermeals/',
+      phone: '1-800-445-1914',
+    },
+    {
+      id: 'az-senior-meals',
+      name: 'Congregate and Home-Delivered Meals',
+      scope: 'state',
+      city: null,
+      category: 'food',
+      agencyId: 'az-des',
+      summary:
+        'Meals for older adults through the DES aging network. The DES congregate and home-delivered meals page says a congregate meal is a hot meal for eligible participants at a nutrition site, senior center, or group setting, and that home-delivered meals go to eligible people at home. The page says to contact the local Area Agency on Aging. The DES Home and Community Based Services page says Area Agency on Aging case managers determine eligibility. This is a screening draft, not a decision. The Area Agency on Aging decides.',
+      whoMayQualify: [
+        'Older adults the local Area Agency on Aging finds eligible for a congregate or home-delivered meal',
+      ],
+      applyUrl: 'https://des.az.gov/services/older-adults/healthy-living/congregate-home-delivered-meals',
+      phone: null,
+    },
+    {
+      id: 'az-child-support',
+      name: 'Division of Child Support Services',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'az-des',
+      summary:
+        'DES help establishing paternity, getting a support order, enforcing an order, and reviewing an order for a possible change. The DES apply page says an order can be established when the child is under 18 and paternity is established, including when parents were never married, are separated or divorced without an order, or a caretaker has custody. The Request for Title IV-D Child Support Services form says there is no fee to apply and that a $35 yearly fee may be charged after a case is open. Apply in the AZCARES portal or with the paper form. Customer service on the DES virtual services page is 602-252-4045. This is a screening draft, not a decision. DCSS decides which services a case can receive.',
+      whoMayQualify: [
+        'A parent or caretaker of a child under 18',
+        'A caretaker, agency, or other party with custody of the child, as the DES apply page describes',
+        'People who need an order established, enforced, or reviewed',
+      ],
+      applyUrl: 'https://des.az.gov/services/child-and-family/child-support/apply-for-child-support',
+      phone: '602-252-4045',
+    },
+    {
+      id: 'az-unemployment-insurance',
+      name: 'Unemployment Insurance Benefits',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'az-des',
+      summary:
+        'Weekly cash benefits for people who lost work. The DES eligibility page says a person must meet wage requirements, be unemployed through no fault of their own under state law, and meet the other eligibility rules. It says wages must be from an employer who paid unemployment taxes. Option 1 on that page is earnings of at least 390 times the Arizona minimum wage in the highest quarter and at least half that amount in the other three quarters combined. Option 2 is at least $8,000 in at least two base-period quarters, with at least $7,987.50 in one quarter. The page says the weekly amount is 4% of wages in the highest quarter and the current maximum weekly benefit is $320. The DES job seekers page lists 1-877-600-2722 for unemployment claim help. This is a screening draft, not a decision. DES decides who qualifies.',
+      whoMayQualify: [
+        'People unemployed through no fault of their own, including layoff for lack of work, a reduction in force, or a plant closing, as the DES eligibility page describes',
+        'People who meet one of the two base-period wage tests on that page',
+        'People whose wages were from an employer that paid Arizona unemployment taxes',
+        'People who left a job for another reason, whose case DES says it will review',
+      ],
+      applyUrl: 'https://des.az.gov/services/employment/unemployment-individual',
+      phone: '1-877-600-2722',
+    },
+    {
+      id: 'az-excise-tax-credit',
+      name: 'Credit for Increased Excise Taxes',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'az-ador',
+      summary:
+        'A refundable Arizona income tax credit for people with low income. The Arizona Department of Revenue tax credits page says the credit is $25 for the taxpayer and for each dependent exemption allowed, and that it cannot exceed $100 per household. The 2025 Form 140ET instructions say federal adjusted gross income must be $12,500 or less if single or married filing separately, or $25,000 or less if married filing jointly or head of household. Those instructions also say the person must have been an Arizona resident during 2025, must not be claimed as a dependent, must have a Social Security number valid for employment, and must not have been sentenced to jail or prison for at least 60 days of 2025. Form 140ET is for people who are not required to file an Arizona return and do not qualify for the property tax credit. Arizona does not publish a state earned income tax credit. This is a screening draft, not a decision. The Department of Revenue decides the claim.',
+      whoMayQualify: [
+        'Arizona residents who are not claimed as a dependent',
+        'Households within the federal adjusted gross income limits in the 2025 Form 140ET instructions',
+        'People who were not sentenced to prison or jail for at least 60 days of the tax year, as those instructions state',
+      ],
+      applyUrl: 'https://azdor.gov/forms/tax-credits-forms/credit-increased-excise-taxes',
+      phone: null,
+    },
+    {
+      id: 'az-family-income-tax-credit',
+      name: 'Family Income Tax Credit',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'az-ador',
+      summary:
+        'A nonrefundable Arizona income tax credit. The Department of Revenue tax credits page says a person may claim it if income does not exceed the maximum for that filing status, and that the credit can reduce tax but cannot be refunded. The page says e-file software figures the credit. This is a screening draft, not a decision. The Department of Revenue decides the claim.',
+      whoMayQualify: [
+        'Arizona filers whose income does not exceed the maximum the Department of Revenue publishes for their filing status',
+      ],
+      applyUrl: 'https://azdor.gov/individuals/income-tax-filing-assistance/tax-credits',
+      phone: null,
+    },
+    {
+      id: 'az-property-tax-credit',
+      name: 'Property Tax Credit',
+      scope: 'state',
+      city: null,
+      category: 'housing',
+      agencyId: 'az-ador',
+      summary:
+        'A refundable credit for Arizona property tax or rent. The 2025 Form 140PTC instructions say the claimant must have been an Arizona resident for all of 2025, must have been 65 or older by December 31, 2025 or received Title 16 Supplemental Security Income, and must have paid property tax or rent on a main home in Arizona. Those instructions say household income must have been less than $3,751 if the person lived alone, or less than $5,501 if others lived in the home. The Department of Revenue tax credits page states the same income figures. The instructions say the claim is due April 15, 2026, or by an extended due date, and that only one claimant per household is allowed. This is a screening draft, not a decision. The Department of Revenue decides the claim.',
+      whoMayQualify: [
+        'Full-year Arizona residents who were 65 or older, or who received Supplemental Security Income',
+        'People who paid Arizona property tax or rent on their main home',
+        'Households under the income limits in the 2025 Form 140PTC instructions',
+      ],
+      applyUrl: 'https://azdor.gov/individuals/income-tax-filing-assistance/tax-credits',
+      phone: null,
+    },
+    {
+      id: 'az-quality-first',
+      name: 'Quality First Scholarships',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'az-ftf',
+      summary:
+        'Scholarships that help families pay for early care and preschool. The First Things First page "Paying for Child Care" says a limited number of scholarships are for children from birth through age 5 at child care and preschool programs enrolled in Quality First. Programs give scholarships to eligible families first come, first served. The page says scholarships are tied to family income and are for parents who may be working, looking for work, or in training or education, and that other requirements apply. Scholarships are not available in every Quality First program, and they come from the provider, not directly from First Things First. The page lists the Quality First Scholarships team at Valley of the Sun United Way, 1-866-973-0012. This is a screening draft, not a decision. The child care program decides who receives a scholarship.',
+      whoMayQualify: [
+        'Children from birth through age 5',
+        'Low-income families, with scholarships tied to family income, as the First Things First page states',
+        'Parents who are working, looking for work, or improving work skills through training or education',
+      ],
+      applyUrl: 'https://www.firstthingsfirst.org/resources/quality-first/paying-for-child-care/',
+      phone: '1-866-973-0012',
+    },
+    {
+      id: 'az-head-start',
+      name: 'Head Start and Early Head Start',
+      scope: 'state',
+      city: null,
+      category: 'childcare',
+      agencyId: 'az-ftf',
+      summary:
+        'Free early learning for young children in low-income families. The First Things First page "Paying for Child Care" says Head Start is for 3- and 4-year-olds and Early Head Start is for infants and toddlers, for families at or below the federal poverty level. The page says programs also include nutrition, health, mental health, disability, and social services, and that children with disabilities are welcome. It says some programs enroll a percentage of children from families above the poverty guidelines, and that Head Start staff determine eligibility. Contact the local program. This is a screening draft, not a decision. The local Head Start program decides.',
+      whoMayQualify: [
+        'Infants and toddlers for Early Head Start, and children ages 3 and 4 for Head Start',
+        'Families at or below the federal poverty level, as the First Things First page states',
+        'Some children from families above the poverty guidelines, when a local program enrolls them',
+        'Children with disabilities',
+      ],
+      applyUrl: 'https://www.firstthingsfirst.org/resources/quality-first/paying-for-child-care/',
+      phone: null,
+    },
+    {
+      id: 'az-weatherization',
+      name: 'Weatherization Assistance Program',
+      scope: 'state',
+      city: null,
+      category: 'utilities',
+      agencyId: 'az-adoh',
+      summary:
+        'Home energy-efficiency work for income-eligible households. The Arizona Department of Housing weatherization page says the work can include insulation, air sealing, heating and cooling tune-ups, duct sealing, and low-flow fixtures. It says homeowners and renters with landlord permission can apply, and that the home must be the primary Arizona residence. Single-family homes, townhomes, duplexes, apartments, and stationary mobile homes can qualify. The page says to download the income qualification limits and to call the provider for the county, because local partners take applications. This is a screening draft, not a decision. The Department of Housing decides who qualifies.',
+      whoMayQualify: [
+        'Homeowners and renters, with landlord permission, whose income is within the weatherization limits the Department of Housing publishes',
+        'Households whose Arizona home is their primary residence',
+      ],
+      applyUrl: 'https://housing.az.gov/general-public/weatherization-assistance-program',
+      phone: null,
+    },
+    {
+      id: 'az-arizona-is-home',
+      name: 'Arizona Is Home',
+      scope: 'state',
+      city: null,
+      category: 'housing',
+      agencyId: 'az-adoh',
+      summary:
+        'Down payment assistance for first-time homebuyers. The Arizona Department of Housing "Arizona is Home" page says the program continues for Maricopa and Pima counties. It defines a first-time buyer as someone who has not owned real estate in the last 3 years. It says homebuyers at or below 120% of area median income can receive down payment assistance as a silent second mortgage that is due on sale if the home is sold before the end of the loan term. The department phone on that page is 602-771-1000. This is a screening draft, not a decision. The Department of Housing decides who qualifies.',
+      whoMayQualify: [
+        'First-time homebuyers who have not owned real estate in the last 3 years',
+        'Buyers at or below 120% of area median income',
+        'Buyers purchasing in Maricopa County or Pima County, as the Department of Housing page describes this continuation',
+      ],
+      applyUrl: 'https://housing.az.gov/general-public/programs-homebuyers',
+      phone: '602-771-1000',
+    },
+    {
+      id: 'az-home-repair',
+      name: 'Emergency Repairs and Housing Rehabilitation',
+      scope: 'state',
+      city: null,
+      category: 'housing',
+      agencyId: 'az-adoh',
+      summary:
+        'Home repair help for low-income owner-occupants, funded by the Arizona Department of Housing through local governments and nonprofits. The department\'s emergency repairs page says emergency repair can correct a hazard when that is needed to avoid displacement, and that single-purpose work can include accessibility for a person with a disability or lead-based paint removal. Rehabilitation can cover owner-occupied single-family homes, condominiums, and certain manufactured homes that are the owner\'s primary residence. The page says rental properties and homes that are not the owner\'s primary residence are not eligible. Contact the local agency listed by the department. This is a screening draft, not a decision. The local program decides.',
+      whoMayQualify: [
+        'Low-income homeowners who live in the home as their primary residence',
+        'Owners who need a hazardous condition corrected, including accessibility work for a person with a disability, as the department\'s emergency repair page describes',
+      ],
+      applyUrl: 'https://housing.az.gov/emergency-repairs-and-housing-rehabilitation',
+      phone: null,
+    },
+    {
+      id: 'az-short-term-crisis',
+      name: 'Short-Term Crisis Services',
+      scope: 'state',
+      city: null,
+      category: 'housing',
+      agencyId: 'az-des',
+      summary:
+        'Emergency help for low-income families through a local Community Action Agency. The DES Short-Term Crisis Services page says assistance can include rent or mortgage payments to prevent homelessness, emergency shelter, utility payments and deposits, rental deposits, and special needs tied to keeping or getting a job. The page says gross household income cannot exceed 125% of the federal poverty guidelines, or 150% if the household has a person age 60 or older or a person with a disability. It says help is limited to once in a 12-month period and is not guaranteed. A dependent child must live in the home. Apply at the local Community Action Agency. This is a screening draft, not a decision. The Community Action Agency decides.',
+      whoMayQualify: [
+        'Arizona residents at the time of application',
+        'Households with a child under 18 who is a U.S. citizen or a qualified legal resident',
+        'Households with gross income not over 125% of the federal poverty guidelines, or 150% when a senior age 60 or older or a person with a disability lives in the home',
+        'Families that can show an emergency the DES page lists, such as lost income, domestic violence, or a threat to health and safety',
+      ],
+      applyUrl: 'https://des.az.gov/services/basic-needs/shelter-housing/short-term-crisis-services',
+      phone: null,
+    },
+    {
+      id: 'az-domestic-violence',
+      name: 'Domestic Violence Program',
+      scope: 'state',
+      city: null,
+      category: 'shelter',
+      agencyId: 'az-des',
+      summary:
+        'Shelter, temporary housing, community help, and legal aid for people facing domestic abuse. The DES domestic violence page lists a 24-hour hotline at 800-799-7233 and 800-787-3224 (TTY), a Maricopa County shelter line at 480-890-3039, and a program information line at 602-542-0435 on weekdays. The page says 602-542-0435 is not a shelter or emergency number. DES contracts with local shelter and advocacy programs and publishes a directory of those contractors. This is a screening draft, not a decision. The shelter program decides who it can house.',
+      whoMayQualify: [
+        'People facing domestic abuse, and their families, as the DES domestic violence page describes',
+      ],
+      applyUrl: 'https://des.az.gov/domestic-violence',
+      phone: '800-799-7233',
+    },
+    {
+      id: 'az-victim-compensation',
+      name: 'Crime Victim Compensation',
+      scope: 'state',
+      city: null,
+      category: 'cash',
+      agencyId: 'az-acjc',
+      summary:
+        'Financial help for certain costs after a crime. The Arizona Criminal Justice Commission says it administers the program and that county programs investigate claims. The commission\'s compensation page says eligibility does not require that an offender be arrested or convicted, and that the program is the payer of last resort. The Attorney General\'s crime victim page says, generally, the crime occurred in Arizona, it was reported within 72 hours, the loss was a direct result of the crime, the person had a physical injury or extreme mental distress, and the application is filed within two years. That page says compensable costs can include medical and dental bills, counseling, lost wages, and funeral costs, and that property loss is not covered. Apply online through the commission or the county where the crime occurred. The county board decides. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'A victim of a crime in Arizona, or a derivative victim, who meets the Attorney General\'s general criteria',
+        'People with a physical injury or extreme mental distress and an economic loss not paid by another source',
+        'Applicants who file in the county where the crime occurred',
+      ],
+      applyUrl: 'https://www.azcjc.gov/Programs/Victim-Services/Compensation-Program',
+      phone: null,
+    },
+    {
+      id: 'az-vocational-rehab',
+      name: 'Vocational Rehabilitation',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
+      agencyId: 'az-des',
+      summary:
+        'Employment services for people with disabilities, from the DES Rehabilitation Services Administration. The DES Vocational Rehabilitation page says services are to prepare for work, get a job, or keep a job. It says a person may qualify with a physical or mental disability that makes it hard to get or keep a job, when vocational rehabilitation services are needed and can help reach a job goal. Apply by calling a local office or emailing a referral form to azrsa@azdes.gov. The general line on that page is 1-800-563-1221. This is a screening draft, not a decision. RSA decides who qualifies.',
+      whoMayQualify: [
+        'People with a physical or mental disability',
+        'People whose disability makes it hard to get or keep a job',
+        'People who need vocational rehabilitation services to prepare for, find, keep, or return to work',
+      ],
+      applyUrl: 'https://des.az.gov/services/employment/rehabilitation-services/vocational-rehabilitation-vr',
+      phone: '1-800-563-1221',
+    },
+    {
+      id: 'az-arizona-at-work',
+      name: 'ARIZONA@WORK',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
+      agencyId: 'az-des',
+      summary:
+        'Job search and training through the DES workforce system. The DES job seekers page says general employment services, including resume help, interview preparation, and job search, are free and open to all job seekers, in person, online, or at 1-833-762-8196. The DES WIOA page says ARIZONA@WORK also offers career planning, training, registered apprenticeship, and supportive services. That page says veterans and eligible spouses who meet program eligibility receive priority of service, and that covered persons in the Adult program must also meet income or skill requirements for priority for individualized career or training services. This is a screening draft, not a decision. The local ARIZONA@WORK office decides training eligibility.',
+      whoMayQualify: [
+        'Job seekers and employers for basic employment services, which the DES job seekers page says are open to all',
+        'Adults, dislocated workers, and youth who meet WIOA rules for individualized or training services',
+        'Veterans and eligible spouses, who the WIOA page says receive priority of service when they meet program eligibility',
+      ],
+      applyUrl: 'https://des.az.gov/services/employment/job-seekers',
+      phone: '1-833-762-8196',
+    },
+    {
+      id: 'az-scsep',
+      name: 'Senior Community Service Employment Program',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
+      agencyId: 'az-des',
+      summary:
+        'Paid community-service training for older workers, also called the Mature Worker Program. The DES SCSEP page says a person must be 55 or older, live in Arizona, be unemployed, be eligible to work, have income at or less than 125% of the federal poverty level, and have at least one barrier to employment. Training is usually about 20 hours a week at a nonprofit or government host agency, paid at the higher of the federal, state, or local minimum wage. The page says enrollment slots are limited and there may be a waiting list. Call the grantee for the county listed on that page. This is a screening draft, not a decision. The grantee decides who is enrolled.',
+      whoMayQualify: [
+        'People age 55 or older who live in Arizona',
+        'People who are unemployed and legally eligible to work',
+        'People with income at or less than 125% of the federal poverty level',
+        'People with a barrier to employment, such as low literacy, limited English, a disability, homelessness, or poor job prospects, as the DES page lists',
+      ],
+      applyUrl: 'https://des.az.gov/services/older-adults/senior-community-service-employment-program',
+      phone: null,
+    },
+    {
+      id: 'az-promise',
+      name: 'Arizona Promise Program',
+      scope: 'state',
+      city: null,
+      category: 'education',
+      agencyId: 'az-abor',
+      summary:
+        'A scholarship that covers remaining tuition and mandatory fees at Arizona\'s public universities after other grants and scholarships. The Arizona Board of Regents promise page says housing, meal plans, parking, and books are not covered. The Board of Regents FAFSA page says a student must be an Arizona resident, graduate high school with at least a 2.5 GPA, complete the FAFSA by April 1 of senior year and qualify for any federal Pell Grant, and enroll as a first-time, full-time, on-campus degree-seeking student at Arizona State University, Northern Arizona University, or the University of Arizona in the fall right after high school. The promise page says there is no separate scholarship application. The university decides the award. This is a screening draft, not a decision.',
+      whoMayQualify: [
+        'Arizona residents who graduate high school with a 2.5 GPA or higher',
+        'Students who qualify for a federal Pell Grant and file the FAFSA',
+        'First-time, full-time, on-campus students at ASU, NAU, or the University of Arizona, as the Board of Regents FAFSA page describes',
+      ],
+      applyUrl: 'https://www.azregents.edu/programs/arizona-promise-program',
+      phone: null,
+    },
+    {
+      id: 'az-veteran-benefits',
+      name: 'Veteran Benefits Counseling',
+      scope: 'state',
+      city: null,
+      category: 'veterans',
+      agencyId: 'az-advs',
+      summary:
+        'Free help with federal and state veterans benefits from the Arizona Department of Veterans\' Services. The Veteran Benefits Counselors page says counselors give information and help to veterans, dependents, and survivors, and that they are accredited by the U.S. Department of Veterans Affairs and the American Legion. The page says they can help with compensation and pension claims, appeals, survivor benefits, discharge upgrades, military records, and state veteran benefits. Schedule at 602-535-1215 or online. This is a screening draft, not a decision. The Department of Veterans\' Services decides what claim help it can give. The VA decides the claim.',
+      whoMayQualify: [
+        'Veterans',
+        'Dependents and survivors of veterans',
+      ],
+      applyUrl: 'https://dvs.az.gov/services/veteran-benefits-counselors-vbcs',
+      phone: '602-535-1215',
+    },
+    {
+      id: 'az-veteran-homes',
+      name: 'Arizona State Veteran Homes',
+      scope: 'state',
+      city: null,
+      category: 'veterans',
+      agencyId: 'az-advs',
+      summary:
+        'Skilled nursing and rehabilitative care at state veterans homes in Flagstaff, Phoenix, Tucson, and Yuma. The Department of Veterans\' Services admissions section says an applicant is eligible if the applicant is an honorably separated veteran or the spouse of a veteran, needs skilled nursing care as a physician determines, and has documented evidence of no tuberculosis. Call the admissions coordinator at the home. This is a screening draft, not a decision. The home decides admission.',
+      whoMayQualify: [
+        'Honorably separated veterans',
+        'Spouses of veterans',
+        'People who need skilled nursing care, as a physician determines',
+        'Applicants with documented evidence that they do not have tuberculosis',
+      ],
+      applyUrl: 'https://dvs.az.gov/services/arizona-state-veteran-homes',
+      phone: null,
+    },
+    {
+      id: 'az-hcbs',
+      name: 'Home and Community Based Services for Older Adults',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
+      agencyId: 'az-des',
+      summary:
+        'In-home help arranged by Area Agencies on Aging with DES. The DES Home and Community Based Services page lists adult day care, adult day health care, meals, a home health aide, housekeeping, personal care, respite, transportation, and a visiting nurse. It says a person must be 60 or older, or age 18 to 60 with a disability, and functionally impaired in activities such as eating, bathing, dressing, grooming, using the bathroom, or moving. Case managers at the Area Agency on Aging determine eligibility. This is a screening draft, not a decision. The Area Agency on Aging decides who qualifies.',
+      whoMayQualify: [
+        'Adults age 60 or older who are functionally impaired',
+        'Adults age 18 to 60 with a disability who are functionally impaired',
+      ],
+      applyUrl: 'https://des.az.gov/home-community-services',
+      phone: null,
+    },
+    {
+      id: 'az-senior-legal',
+      name: 'Legal Assistance for Older Adults',
+      scope: 'state',
+      city: null,
+      category: 'social_services',
+      agencyId: 'az-des',
+      summary:
+        'Legal information, advice, help, and advocacy for older adults. The DES Older Adults page says Arizona\'s Legal Assistance Program provides those services for people age 60 and older. Local help is arranged through the Area Agency on Aging. This is a screening draft, not a decision. The legal assistance program decides what help it can give.',
+      whoMayQualify: [
+        'People age 60 and older, as the DES Older Adults page states',
+      ],
+      applyUrl: 'https://des.az.gov/services/older-adults',
+      phone: null,
+    },
+    {
+      id: 'az-reduced-fare',
+      name: 'Valley Metro Reduced Fare',
+      scope: 'state',
+      city: null,
+      category: 'community',
+      agencyId: 'az-valley-metro',
+      summary:
+        'A lower fare on Valley Metro local bus and light rail in the Phoenix region, which includes Phoenix and Mesa. The Valley Metro reduced fare page says reduced fares are for youth ages 6 to 18, seniors age 65 and older, people with disabilities, and Medicare card holders, and that the rider needs valid proof of eligibility. A reduced-fare Copper card or the Valley Metro app is required for reduced Smart Fare pricing. The page says the $4 Copper card issuance charge is waived until further notice, and that there is no cost to use reduced fare in the app. Apply online or in person. This reduced fare is for the Valley Metro system, not for every Arizona city. This is a screening draft, not a decision. Valley Metro decides the reduced-fare account.',
+      whoMayQualify: [
+        'Youth ages 6 to 18',
+        'Seniors age 65 and older',
+        'People with a disability',
+        'Medicare card holders',
+      ],
+      applyUrl: 'https://www.valleymetro.org/fares/reduced-fare-program/',
+      phone: null,
+    },
+    {
       id: 'az-phoenix-emergency-assistance',
       name: 'Emergency Housing and Utilities Assistance',
       scope: 'city',
@@ -191,7 +953,7 @@ const azCatalog = {
       category: 'housing',
       agencyId: 'az-phoenix-human-services',
       summary:
-        'The City of Phoenix Human Services Department offers crisis help through three family services centers. When funding is available, services can include eviction prevention, move-in assistance, and emergency utility assistance. The city says eligibility can vary and appointments are limited. Apply by calling the intake line or in the Human Services Community Services Program portal.',
+        'The City of Phoenix Human Services Department offers crisis help through three family services centers. When funding is available, services can include eviction prevention, move-in assistance, and emergency utility assistance. The city says eligibility can vary and appointments are limited. Apply by calling the intake line or in the Human Services Community Services Program portal. This is a screening draft, not a decision. The city decides who qualifies.',
       whoMayQualify: [
         'Phoenix residents in a crisis, with some exemptions the city says may apply',
         'Applicants who can show identity, residency, the rent or utility obligation, household income, and who lives in the home',
@@ -207,7 +969,7 @@ const azCatalog = {
       category: 'utilities',
       agencyId: 'az-phoenix-human-services',
       summary:
-        'City of Phoenix program, administered by the Human Services Department, that helps income-qualified households pay a City Services bill for water, sewer, and trash. The Water Services Department says to schedule an appointment at 602-534-2433, starting at 7 a.m. on Monday, or apply online through the City of Phoenix Family Services Centers. Appointments are limited.',
+        'City of Phoenix program, administered by the Human Services Department, that helps income-qualified households pay a City Services bill for water, sewer, and trash. The Water Services Department says to schedule an appointment at 602-534-2433, starting at 7 a.m. on Monday, or apply online through the City of Phoenix Family Services Centers. Appointments are limited. This is a screening draft, not a decision. The city decides who qualifies.',
       whoMayQualify: [
         'Phoenix residents who have a City of Phoenix City Services bill',
         'Households at or below 200% of the federal poverty level',
@@ -223,13 +985,59 @@ const azCatalog = {
       category: 'housing',
       agencyId: 'az-phoenix-housing',
       summary:
-        'The City of Phoenix Housing Department administers the federal Housing Choice Voucher program. Participants pay at least 30% of monthly income toward rent to a private landlord, and the program pays the rest of the eligible rent. The city says the Phoenix Housing Choice Voucher waiting list is closed.',
+        'The City of Phoenix Housing Department administers the federal Housing Choice Voucher program. Participants pay at least 30% of monthly income toward rent to a private landlord, and the program pays the rest of the eligible rent. The city says the Phoenix Housing Choice Voucher waiting list is closed. This is a screening draft, not a decision. The housing authority decides who qualifies when the list is open.',
       whoMayQualify: [
         'Low-income individuals and families seeking help with rent in Phoenix',
         'Applicants who meet the income limits and other rules the housing authority publishes when the waiting list is open',
       ],
       applyUrl: 'https://www.phoenix.gov/administration/departments/housing/section-8-housing.html',
       phone: '602-534-1974',
+    },
+    {
+      id: 'az-phoenix-hopwa',
+      name: 'Housing Opportunities for Persons With AIDS',
+      scope: 'city',
+      city: 'Phoenix',
+      category: 'housing',
+      agencyId: 'az-phoenix-human-services',
+      summary:
+        'Short-term housing help for Phoenix residents living with HIV. The City of Phoenix Human Services crisis assistance page says Housing Opportunities for Persons With AIDS can help with move-in costs and with preventing eviction, foreclosure, or a utility disconnection. Apply by calling the appointment intake line or through the Human Services Community Services Program portal. This is a screening draft, not a decision. The city decides who qualifies.',
+      whoMayQualify: [
+        'People living with HIV or AIDS who need short-term help to move in, avoid eviction or foreclosure, or stop a utility disconnection, as the city crisis assistance page describes',
+      ],
+      applyUrl: 'https://www.phoenix.gov/administration/departments/humanservices/programs-services/crisis-assistance.html',
+      phone: '602-534-2433',
+    },
+    {
+      id: 'az-phoenix-repairs',
+      name: 'Phoenix Housing Repairs Program',
+      scope: 'city',
+      city: 'Phoenix',
+      category: 'housing',
+      agencyId: 'az-phoenix-nsd',
+      summary:
+        'A no-cost, fully forgivable deferred loan for owner-occupied home repairs. The City of Phoenix Neighborhood Services housing repairs page says the city can arrange repairs for faulty electrical panels, broken air conditioners, defective plumbing, or damaged structures. That page labels its income table "HUD 2024 Household Income Limits - Effective 6/1/2026" and lists $62,950 for one person, $89,900 for four people, and $118,700 for eight people, with $7,200 for each additional member. Start with the household assessment form. The page lists 602-534-4444. This is a screening draft, not a decision. The city decides who qualifies.',
+      whoMayQualify: [
+        'Phoenix homeowners who need the repairs the city page lists',
+        'Households within the income limits posted on the Phoenix Housing Repairs page',
+      ],
+      applyUrl: 'https://www.phoenix.gov/administration/departments/nsd/housing-repairs/housing-rehabilitation.html',
+      phone: '602-534-4444',
+    },
+    {
+      id: 'az-phoenix-shelter',
+      name: 'Phoenix Homeless Shelter Access',
+      scope: 'city',
+      city: 'Phoenix',
+      category: 'shelter',
+      agencyId: 'az-phoenix-ohs',
+      summary:
+        'City-funded shelter, outreach, heat relief, homelessness prevention, and supportive housing. The Phoenix Office of Homeless Solutions page describes those services and city shelter projects. The city Housing Department community resources page lists the Brian Garcia Welcome Center at 602-229-5155 for single adults, and it lists other entry points for families, youth, and veterans. This is a screening draft, not a decision. The shelter operator decides who gets a bed.',
+      whoMayQualify: [
+        'People in Phoenix who are experiencing homelessness and contact a coordinated entry point the city publishes',
+      ],
+      applyUrl: 'https://www.phoenix.gov/administration/departments/housing/resident-programs/community-resources.html',
+      phone: '602-229-5155',
     },
     {
       id: 'az-tucson-hcv',
@@ -239,13 +1047,76 @@ const azCatalog = {
       category: 'housing',
       agencyId: 'az-tucson-housing',
       summary:
-        'The City of Tucson Housing and Community Development Department administers the Housing Choice Voucher program for affordable rental housing in Tucson. The city says the participant’s share of rent is generally around 30% of monthly gross income. The city says the housing waiting list is closed and is not accepting new applications.',
+        'The City of Tucson Housing and Community Development Department administers the Housing Choice Voucher program for affordable rental housing in Tucson. The city says the participant’s share of rent is generally around 30% of monthly gross income. The city says the housing waiting list is closed and is not accepting new applications. This is a screening draft, not a decision. The city decides who qualifies when the list is open.',
       whoMayQualify: [
         'Low-income families or individuals seeking a rent subsidy in Tucson',
         'Applicants who meet the income limits and screening rules the city publishes when the waiting list is open',
       ],
       applyUrl: 'https://www.tucsonaz.gov/Departments/Housing-and-Community-Development/Housing-Assistance/Apply-for-Housing-Waitlist',
       phone: '520-791-4171',
+    },
+    {
+      id: 'az-tucson-housing-first',
+      name: 'Tucson Housing First',
+      scope: 'city',
+      city: 'Tucson',
+      category: 'shelter',
+      agencyId: 'az-tucson-housing',
+      summary:
+        'City of Tucson shelter, housing navigation, and permanent supportive housing. The Housing First page says emergency shelter is at four city-owned sites for individual adults, couples, and families, housing about 200 people a night, and lists 520-559-6829 to find a shelter bed. Housing navigators help people reach subsidies, including supportive housing and vouchers. Permanent supportive housing on that page is for people with disabilities who have been homeless for a long time. The page says Housing First does not require a job or treatment as a condition of housing. This is a screening draft, not a decision. The city decides placement.',
+      whoMayQualify: [
+        'Individuals and families experiencing homelessness in Tucson',
+        'People with disabilities and long periods of homelessness, for the permanent supportive housing the city page describes',
+      ],
+      applyUrl: 'https://www.tucsonaz.gov/Departments/Housing-and-Community-Development/Homelessness/Housing-First',
+      phone: '520-559-6829',
+    },
+    {
+      id: 'az-tucson-showers',
+      name: 'Tucson Mobile Showers',
+      scope: 'city',
+      city: 'Tucson',
+      category: 'community',
+      agencyId: 'az-tucson-housing',
+      summary:
+        'Showers for people who are unsheltered. The City of Tucson Housing First page says mobile showers are offered four days a week at meal sites, drop-in centers, and other places people experiencing homelessness use. The department contact on that page is (520) 791-4171, and 311 connects people to resources. This is a screening draft, not a decision. The city decides where and when showers are offered.',
+      whoMayQualify: [
+        'Unsheltered people in Tucson, as the city Housing First page describes the mobile shower program',
+      ],
+      applyUrl: 'https://www.tucsonaz.gov/Departments/Housing-and-Community-Development/Homelessness/Housing-First',
+      phone: '520-791-4171',
+    },
+    {
+      id: 'az-tucson-outreach',
+      name: 'Tucson Street Outreach Supplies',
+      scope: 'city',
+      city: 'Tucson',
+      category: 'community',
+      agencyId: 'az-tucson-housing',
+      summary:
+        'Basic supplies from City of Tucson street outreach. The Housing First page says outreach workers can provide first aid supplies, clothing, food, and warm- and cold-weather supplies, and then connect people to shelter and other services. The page says to contact 311. This is a screening draft, not a decision. The city decides what outreach can provide.',
+      whoMayQualify: [
+        'Unsheltered individuals and families in Tucson',
+      ],
+      applyUrl: 'https://www.tucsonaz.gov/Departments/Housing-and-Community-Development/Homelessness/Housing-First',
+      phone: '520-791-4171',
+    },
+    {
+      id: 'az-tucson-water-cares',
+      name: 'Tucson Water CARES',
+      scope: 'city',
+      city: 'Tucson',
+      category: 'utilities',
+      agencyId: 'az-tucson-water',
+      summary:
+        'A monthly discount on Tucson water, sewer, and garbage bills, plus limited emergency help. The Tucson Water financial assistance page says approved customers can receive the discount for up to three years. It says household income must fall within the federal poverty guidelines in the city\'s income guidelines. It also says customers already on Section 8, SNAP, Medicaid or ACA-expanded Medicaid, TANF, WIC, or Head Start or Early Head Start can automatically qualify for a 40% discount. The same page says emergency hardship relief can provide up to a $150 bill credit for a job loss, serious illness or injury, or the loss of an income earner, for residential single-family and duplex or triplex customers. Call 520-791-5443 or apply online. This is a screening draft, not a decision. Tucson Water decides.',
+      whoMayQualify: [
+        'Tucson Water customers whose household income is within the city income guidelines',
+        'Customers on Section 8, SNAP, Medicaid, TANF, WIC, or Head Start, whom the page says can automatically qualify for a 40% discount',
+        'Residential customers with a documented emergency hardship, for the bill credit the page describes',
+      ],
+      applyUrl: 'https://www.tucsonaz.gov/Departments/Water/Your-Water-Bill/Financial-Assistance',
+      phone: '520-791-5443',
     },
     {
       id: 'az-mesa-hcv',
@@ -255,13 +1126,60 @@ const azCatalog = {
       category: 'housing',
       agencyId: 'az-mesa-housing',
       summary:
-        'Mesa Housing Authority administers the Section 8 Housing Choice Voucher program. The housing authority pays a portion of the rent to the landlord, and the household pays the rest based on income. The city says the Section 8 waiting-list application is closed.',
+        'Mesa Housing Authority administers the Section 8 Housing Choice Voucher program. The housing authority pays a portion of the rent to the landlord, and the household pays the rest based on income. The city says the Section 8 waiting-list application is closed. This is a screening draft, not a decision. The housing authority decides who qualifies when the list is open.',
       whoMayQualify: [
         'Low-income families or individuals seeking a rent subsidy in Mesa',
         'Applicants whose income is within the limits the housing authority posts when the waiting list is open',
       ],
       applyUrl: 'https://www.mesaaz.gov/Resident-Resources/Housing/Application-Wait-List',
       phone: '480-644-3536',
+    },
+    {
+      id: 'az-mesa-senior-water',
+      name: 'Mesa Limited Income Senior Rate',
+      scope: 'city',
+      city: 'Mesa',
+      category: 'utilities',
+      agencyId: 'az-mesa-utilities',
+      summary:
+        'A 30% discount on the Mesa water service rate for seniors with limited income. The City of Mesa Limited Income Senior Rate page says the discount applies to the fixed water service charge, not to other water rate components. It says a typical 3/4-inch service drops from $32.97 a month to $23.08, a savings of $9.89. The page says the applicant must be 60 or older, the utility account holder, and a permanent full-time resident, with income at or below 200% of the federal poverty level. Its 2025 table lists a maximum monthly income of $2,510 for a household of one and lists larger households through 12 people. The discount is not retroactive, and the customer must reapply after five years. Call 480-644-2221. This is a screening draft, not a decision. The city decides.',
+      whoMayQualify: [
+        'Mesa utility account holders age 60 or older who live full time at the service address',
+        'Households at or below 200% of the federal poverty level on the city\'s 2025 table',
+      ],
+      applyUrl: 'https://www.mesaaz.gov/Utilities/Limited-Income-Senior-Rate-Program',
+      phone: '480-644-2221',
+    },
+    {
+      id: 'az-mesa-sea',
+      name: 'Mesa Summer Electric Assistance',
+      scope: 'city',
+      city: 'Mesa',
+      category: 'utilities',
+      agencyId: 'az-mesa-utilities',
+      summary:
+        'A summer discount for City of Mesa electric customers, not Salt River Project customers. The Mesa Summer Electric Assistance page says the program drops the monthly service charge and the usage charge for the first 80 kilowatt hours in July, August, and September. It says participants can expect to save about $23.50 on each of those bills, and about $70 for full participation, depending on approval date and use. The page says 2026 applications were accepted from April 1, 2026 through August 1, 2026, and that applying by May 28, 2026 produced the most benefit. It says late applications are not credited retroactively and that a person who missed the year must apply for the next year\'s program. Income must be verified. Call 480-644-6907. This is a screening draft, not a decision. The city decides.',
+      whoMayQualify: [
+        'Income-qualified residential customers who get electric service from the City of Mesa, not from SRP',
+        'Customers who apply during the window the city posts for that summer',
+      ],
+      applyUrl: 'https://www.mesaaz.gov/Utilities/Energy/Electric/Summer-Electric-Assistance-SEA-Program',
+      phone: '480-644-6907',
+    },
+    {
+      id: 'az-mesa-deposits',
+      name: 'Mesa Security and Utility Deposit Program',
+      scope: 'city',
+      city: 'Mesa',
+      category: 'housing',
+      agencyId: 'az-mesa-utilities',
+      summary:
+        'Help with refundable move-in and utility deposits. The City of Mesa Community Resources and Support Programs page says financial assistance may be available to eligible low-income households for the refundable portion of a security deposit and a utility deposit. It says applicants must meet income and program requirements and that assistance depends on funding. This is a screening draft, not a decision. The city decides.',
+      whoMayQualify: [
+        'Low-income Mesa households that meet the income and program requirements the city posts',
+      ],
+      applyUrl: 'https://www.mesaaz.gov/Resident-Resources/Community-Support-Programs',
+      phone: null,
     },
     {
       id: 'az-chandler-hcv',
@@ -271,7 +1189,7 @@ const azCatalog = {
       category: 'housing',
       agencyId: 'az-chandler-housing',
       summary:
-        'The City of Chandler Housing and Redevelopment Division administers public housing and the Housing Choice Voucher program inside Chandler city limits. Voucher participants pay 30% of income toward rent. The city says the Housing Choice Voucher, public housing, and affordable-housing waiting lists are closed.',
+        'The City of Chandler Housing and Redevelopment Division administers public housing and the Housing Choice Voucher program inside Chandler city limits. Voucher participants pay 30% of income toward rent. The city says the Housing Choice Voucher, public housing, and affordable-housing waiting lists are closed. This is a screening draft, not a decision. The city decides who qualifies when a list is open.',
       whoMayQualify: [
         'Individuals, families, and elderly or disabled people whose income does not exceed the posted limits',
         'People who meet citizenship or eligible-immigrant rules and the city’s other screening rules when a waiting list is open',
@@ -283,4 +1201,4 @@ const azCatalog = {
   ],
 };
 
-export default azCatalog;
+export default catalog;
