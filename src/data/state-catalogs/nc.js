@@ -1,7 +1,9 @@
 /**
  * North Carolina city catalog. Screening draft, not a decision.
- * Drafted 2026-12-13 from pages the cities, counties, housing
+ * Drafted 2026-12-15 from pages the cities, counties, housing
  * authorities, and local child care referral desks publish.
+ * Fayetteville was added on that date, with later city applications
+ * that were not already listed.
  *
  * State headline programs stay in src/data/nc-programs.js.
  * This file does not repeat Medicaid, SNAP, Work First, the state
@@ -9,10 +11,10 @@
  * A listing is not an approval. The office decides.
  */
 
-const ncCityCatalog = {
+const catalog = {
   stateCode: 'NC',
   stateName: 'North Carolina',
-  drafted: '2026-12-13',
+  drafted: '2026-12-15',
   agencies: [
     {
       id: 'inlivian',
@@ -181,6 +183,38 @@ const ncCityCatalog = {
       city: 'Winston-Salem',
       website: 'https://childcareresourcecenter.org',
       phone: '336-245-4900',
+    },
+    {
+      id: 'fmha',
+      name: 'Fayetteville Metropolitan Housing Authority',
+      scope: 'city',
+      city: 'Fayetteville',
+      website: 'https://www.fmhanc.org',
+      phone: '910-483-3648',
+    },
+    {
+      id: 'fayetteville-ecd',
+      name: 'City of Fayetteville Economic and Community Development',
+      scope: 'city',
+      city: 'Fayetteville',
+      website: 'https://www.fayettevillenc.gov/City-Departments/Economic-Community-Development',
+      phone: '910-433-1329',
+    },
+    {
+      id: 'ccpfc',
+      name: 'Partnership for Children of Cumberland County',
+      scope: 'city',
+      city: 'Fayetteville',
+      website: 'https://ccpfc.org/families/finding-child-care/',
+      phone: '1-877-230-3024',
+    },
+    {
+      id: 'winston-salem-lending',
+      name: 'City of Winston-Salem Neighborhood Services Lending',
+      scope: 'city',
+      city: 'Winston-Salem',
+      website: 'https://www.cityofws.org/276/Lending',
+      phone: '336-734-1284',
     },
   ],
   programs: [
@@ -644,7 +678,182 @@ const ncCityCatalog = {
       applyUrl: 'https://childcareresourcecenter.org/families/child-care-database/',
       phone: '336-245-4900',
     },
+    {
+      id: 'nc-charlotte-house-charlotte',
+      name: 'House Charlotte down payment help',
+      scope: 'city',
+      city: 'Charlotte',
+      category: 'housing',
+      agencyId: 'charlotte-hns',
+      summary:
+        'The City of Charlotte page says House Charlotte offers deferred and forgivable loans for an eligible first-time homebuyer, and that a qualified buyer may receive up to $80,000 for down payment, closing costs, and interest-rate buy-downs. The city table prints $93,900 beside the track at or below 80 percent of median income and $129,150 beside the track from 80.01 percent through 110 percent. An approved lender submits the request. Call the House Charlotte team at 704-705-3999. The city decides.',
+      whoMayQualify: [
+        'First-time homebuyers the city table places on a median-income track',
+        'Buyers purchasing inside the City of Charlotte neighborhood areas the page lists',
+        'Buyers who complete the homebuyer education the program requires',
+      ],
+      applyUrl: 'https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Resources-for-Homeowners-Renters/Homeownership',
+      phone: '704-705-3999',
+    },
+    {
+      id: 'nc-raleigh-homeowner-repair',
+      name: 'Raleigh homeowner repair loans',
+      scope: 'city',
+      city: 'Raleigh',
+      category: 'housing',
+      agencyId: 'raleigh-housing',
+      summary:
+        'The City of Raleigh publishes three homeowner repair loans that are separate from the Wake County repair programs. Substantial rehabilitation is not accepting new applications. Limited repair is typically up to $20,000, and Raleigh Home Revitalization is typically up to $30,000 in targeted areas. Preserving Home takes those two applications. Call Preserving Home at 919-336-5200, or the city housing line at 919-996-4330. The city decides.',
+      whoMayQualify: [
+        'Owner-occupants inside the City of Raleigh whose household income is within the chart on the city page',
+        'Substantial rehabilitation, when it is open: a homeowner age 62 or older or with a disability who has owned the home at least five years',
+        'Limited repair: owned the home at least five years',
+        'Home revitalization: owned the home at least ten years and the house is in a targeted area',
+      ],
+      applyUrl: 'https://raleighnc.gov/housing/services/homeowner-rehab-and-repair-programs',
+      phone: '919-336-5200',
+    },
+    {
+      id: 'nc-durham-public-housing',
+      name: 'Durham Housing Authority public housing',
+      scope: 'city',
+      city: 'Durham',
+      category: 'housing',
+      agencyId: 'dha',
+      summary:
+        'Durham Housing Authority public housing is separate from the Housing Choice Voucher. The authority says public housing is accepting applications and that each community keeps its own waiting list. Apply in person at the community where you want to live. The help center line is 919-683-1551. Ask that office whether the list you want is open. The authority decides.',
+      whoMayQualify: [
+        'Low-income households that meet the income, family-size, citizenship, and screening rules DHA posts',
+        'Applicants age 18 or older, or emancipated',
+      ],
+      applyUrl: 'https://www.durhamhousingauthority.org/public-housing',
+      phone: '919-683-1551',
+    },
+    {
+      id: 'nc-durham-minor-repair',
+      name: 'Durham minor home repair',
+      scope: 'city',
+      city: 'Durham',
+      category: 'housing',
+      agencyId: 'durham-hns',
+      summary:
+        'The City of Durham funds a minor repair program that Habitat for Humanity of Durham reviews. It is for an urgent repair that threatens life, safety, or access, such as a roof, heat, plumbing, or a ramp. The owner must be 62 or older, or disabled with SSI or SSDI, and must have lived in the home at least one year. The city posts a 2026 chart for income under 50 percent of area median income, starting at $44,500 for one person. Manufactured homes are not eligible. Call Habitat at 919-682-0516. The city decides.',
+      whoMayQualify: [
+        'Owner-occupants in Durham city and county limits who are 62 or older, or disabled with SSI or SSDI',
+        'Households under 50 percent of area median income on the chart the city posts',
+      ],
+      applyUrl: 'https://www.durhamnc.gov/489/Repair-Rehabilitation-Program',
+      phone: '919-682-0516',
+    },
+    {
+      id: 'nc-winston-salem-home-repair',
+      name: 'Winston-Salem home repair loans',
+      scope: 'city',
+      city: 'Winston-Salem',
+      category: 'housing',
+      agencyId: 'winston-salem-lending',
+      summary:
+        'The city lending page takes applications for home repairs that are not remodeling. The emergency repair loan is one urgent repair, up to $15,000, at zero percent interest, with 20 percent of the balance forgiven each year for five years. The TURN loan is up to $65,000 in designated areas. Household income must be under 80 percent of area median income on the chart the city posts. The page says the 2026 windows are June 1 through June 30 and December 1 through December 31. Call 336-734-1284 for the eligibility interview. Submitting an application does not guarantee help. The city decides.',
+      whoMayQualify: [
+        'Owner-occupants inside Winston-Salem city limits who have lived in the home at least one year',
+        'Households under 80 percent of area median income on the city chart',
+      ],
+      applyUrl: 'https://www.cityofws.org/276/Lending',
+      phone: '336-734-1284',
+    },
+    {
+      id: 'nc-fayetteville-hcv',
+      name: 'Fayetteville Housing Choice Voucher',
+      scope: 'city',
+      city: 'Fayetteville',
+      category: 'housing',
+      agencyId: 'fmha',
+      summary:
+        'Fayetteville Metropolitan Housing Authority says the Housing Choice Voucher waiting list is closed. The voucher helps a very low-income household, including an older adult or a person with a disability, rent a private unit when the owner agrees. Call 910-483-3648 before anyone tries to apply. The authority decides when the list opens.',
+      whoMayQualify: [
+        'Very low-income households only when FMHA says the waiting list is open',
+      ],
+      applyUrl: 'https://www.fmhanc.org/hcv-section-8',
+      phone: '910-483-3648',
+    },
+    {
+      id: 'nc-fayetteville-public-housing',
+      name: 'Fayetteville public housing applications',
+      scope: 'city',
+      city: 'Fayetteville',
+      category: 'housing',
+      agencyId: 'fmha',
+      summary:
+        'FMHA says it is accepting public housing applications only. Beginning November 19, 2025, the online applicant portal is open on the third Wednesday of each month from 9:00 a.m. to 5:00 p.m. The Housing Choice Voucher list is a separate, closed list. Call 910-483-3648 to confirm the next Wednesday before applying. The authority decides.',
+      whoMayQualify: [
+        'Households applying for public housing during a Wednesday window FMHA says is open',
+      ],
+      applyUrl: 'https://www.fmhanc.org/housing-programs',
+      phone: '910-483-3648',
+    },
+    {
+      id: 'nc-fayetteville-emergency-repair',
+      name: 'Fayetteville emergency home repair',
+      scope: 'city',
+      city: 'Fayetteville',
+      category: 'housing',
+      agencyId: 'fayetteville-ecd',
+      summary:
+        'The City of Fayetteville emergency repair program is for an urgent health or safety repair in an owner-occupied house. Fayetteville Urban Ministry reviews the application through the Nehemiah Project. The city says the owner must have lived in the home at least 12 months, live inside the city, and have household income at or below 80 percent of area median income. The city chart starts at $45,850 for one person and $65,500 for four. The home cannot be in foreclosure. Call 910-483-5944. The city decides.',
+      whoMayQualify: [
+        'Owner-occupants inside the City of Fayetteville for at least 12 months',
+        'Households at or below 80 percent of area median income on the city chart',
+      ],
+      applyUrl: 'https://www.fayettevillenc.gov/City-Departments/Economic-Community-Development/Housing-Opportunities/Emergency-Home-Repair-Program',
+      phone: '910-483-5944',
+    },
+    {
+      id: 'nc-fayetteville-ucap-ws',
+      name: 'Fayetteville water and sewer connection help',
+      scope: 'city',
+      city: 'Fayetteville',
+      category: 'utilities',
+      agencyId: 'fayetteville-ecd',
+      summary:
+        'The Utility Connection Assistance Program for water and sewer helps an owner-occupant in an approved utility-extension area with the public assessment and some private connection costs. The city says the household must be at or below 120 percent of area median income, have no more than $50,000 in liquid assets, be current on taxes, and not have received this help before. A July 27, 2026 city release says an approved household can have the $5,000 assessment paid and up to $1,000 toward eligible plumber costs. Call 910-433-1590 to schedule. The city decides.',
+      whoMayQualify: [
+        'Owner-occupants in a City Council-approved utility extension area',
+        'Households at or below 120 percent of area median income with no more than $50,000 in liquid assets',
+      ],
+      applyUrl: 'https://www.fayettevillenc.gov/City-Departments/Economic-Community-Development/Utility-Connection-Assistance-Program-Water-Sewer',
+      phone: '910-433-1590',
+    },
+    {
+      id: 'nc-fayetteville-coordinated-entry',
+      name: 'Fayetteville and Cumberland coordinated entry',
+      scope: 'city',
+      city: 'Fayetteville',
+      category: 'housing',
+      agencyId: 'fayetteville-ecd',
+      summary:
+        'The City of Fayetteville tells people who are homeless or about to lose housing to start with Coordinated Entry, which Cumberland HealthNET manages with the Fayetteville-Cumberland Continuum of Care. Call 910-483-6869. In person, the city lists the Fayetteville Cares Day Resource Center at 128 S. King Street, weekdays 9 a.m. to 5 p.m. The city says a call does not guarantee housing or shelter. Coordinated Entry is not an emergency line. Call 911 for an immediate emergency. Cumberland HealthNET decides what is available.',
+      whoMayQualify: [
+        'People in Fayetteville or Cumberland County who are homeless or at risk of losing housing',
+      ],
+      applyUrl: 'https://www.fayettevillenc.gov/City-Departments/Economic-Community-Development/Homelessness',
+      phone: '910-483-6869',
+    },
+    {
+      id: 'nc-fayetteville-child-care-referral',
+      name: 'Fayetteville child care referral desk',
+      scope: 'city',
+      city: 'Fayetteville',
+      category: 'childcare',
+      agencyId: 'ccpfc',
+      summary:
+        'The Partnership for Children of Cumberland County offers a free child care referral for families in Cumberland County, including Fayetteville. Call 1-877-230-3024. The office line is 910-867-9700. A referral is not the state child care subsidy and not a guaranteed slot. The partnership decides which listings to share. The county subsidy office decides any payment.',
+      whoMayQualify: [
+        'Families looking for licensed child care in Cumberland County',
+      ],
+      applyUrl: 'https://ccpfc.org/families/finding-child-care/',
+      phone: '1-877-230-3024',
+    },
   ],
 };
 
-export default ncCityCatalog;
+export default catalog;
